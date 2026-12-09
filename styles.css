@@ -47,20 +47,20 @@ header{display:flex; justify-content:space-between; align-items:center; gap:10px
 .chip b{color:var(--ink)}
 .chip.hot{color:var(--acc2); border-color:#2b4a2a}
 
-.toolbar{display:flex; gap:7px; align-items:center; margin-bottom:8px}
-.dayfilter{display:flex; gap:5px; overflow-x:auto; scrollbar-width:none; flex:1; padding:1px 0}
-.dayfilter::-webkit-scrollbar{display:none}
+.toolbar{margin-bottom:8px}
+.dayfilter{display:flex; flex-wrap:wrap; gap:5px; padding:1px 0}
 .fchip{flex-shrink:0; border:1px solid var(--line); background:var(--panel); color:var(--dim);
   border-radius:9px; padding:6px 9px; font-size:.64rem; font-weight:900; cursor:pointer; white-space:nowrap}
 .fchip b{color:var(--ink)}
 .fchip.on{background:var(--acc); border-color:var(--acc); color:#091014}
 .fchip.on b{color:#091014}
 .fchip.zero{opacity:.38}
+.searchrow{display:flex; gap:7px; align-items:center; margin-bottom:10px}
 select{background:var(--panel); border:1px solid var(--line); color:var(--ink); border-radius:9px;
-  padding:7px 8px; font-size:.66rem; font-weight:700; max-width:145px}
+  padding:7px 8px; font-size:.66rem; font-weight:700; max-width:132px; flex-shrink:0}
 select:focus,input:focus{outline:1px solid var(--acc); outline-offset:0}
-#search{width:100%; background:var(--panel); border:1px solid var(--line); color:var(--ink);
-  border-radius:10px; padding:9px 11px; font-size:.75rem; margin-bottom:10px}
+#search{flex:1; min-width:0; background:var(--panel); border:1px solid var(--line); color:var(--ink);
+  border-radius:10px; padding:9px 11px; font-size:.75rem}
 #search::placeholder{color:#53686f}
 #search::-webkit-search-cancel-button{filter:invert(.6)}
 
