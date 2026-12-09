@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T20:32:09+00:00",
+ "generated": "2026-12-09T21:01:57+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1283,7 +1283,7 @@
    "age": "3YO plus",
    "going": "Standard to slow",
    "runners_total": 11,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Midnight's Dream",
@@ -1295,8 +1295,8 @@
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-01",
       "days": 8,
@@ -1314,9 +1314,9 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.5,
       "dec": 8.0
      }
     },
@@ -1324,14 +1324,14 @@
      "horse": "Tactical Plan",
      "trainer": "Martin Dunne",
      "jockey": "H Crouch",
-     "odds": "8/1",
+     "odds": "7/2",
      "cloth": 4,
      "form": "408544",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-11-30",
       "days": 9,
@@ -1349,10 +1349,10 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.5,
+      "dec": 4.5
      }
     }
    ]
@@ -1360,15 +1360,15 @@
  ],
  "bank": {
   "start": 8.73,
-  "end": 7.66,
-  "pnl": -1.07,
-  "settled": 13,
+  "end": 7.5,
+  "pnl": -1.23,
+  "settled": 15,
   "wins": 0,
-  "pending": 17,
-  "staked": 1.07,
+  "pending": 15,
+  "staked": 1.23,
   "returned": 0.0,
   "roi": -100.0,
-  "next_stake": 0.08,
+  "next_stake": 0.07,
   "next": {
    "horse": "Public Affection",
    "time": "12:24",
