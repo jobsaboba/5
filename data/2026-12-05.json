@@ -1,27 +1,353 @@
 {
  "app": "5",
  "date": "2026-12-05",
- "generated": "2026-12-09T08:42:21+00:00",
+ "generated": "2026-12-09T09:18:37+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
-  "max_days": 5,
+  "max_days": 9,
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 8,
-  "races": 5,
-  "meetings": 1,
+  "horses": 18,
+  "races": 12,
+  "meetings": 6,
   "doubtful": 0,
   "by_day": {
    "1": 1,
    "2": 0,
    "3": 5,
    "4": 1,
-   "5": 1
+   "5": 1,
+   "6": 0,
+   "7": 5,
+   "8": 2,
+   "9": 3
   }
  },
  "races": [
+  {
+   "time": "11:37",
+   "meeting": "Navan",
+   "country": "IRE",
+   "name": "Mervyn Gray Construction Maiden Hurdle (Div 1)",
+   "distance": "2m",
+   "class": "",
+   "age": "4YO only",
+   "going": "Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places",
+   "runners_total": 18,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "In Gusto",
+     "trainer": "Gerard O'Leary",
+     "jockey": "Philip Donovan",
+     "odds": "100/1",
+     "cloth": 5,
+     "form": "0",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-26",
+      "days": 9,
+      "meeting": "Thurles",
+      "time": "15:06",
+      "distance": "2m 66y",
+      "race": "Racing Here Again On 3rd December Maiden Hurdle",
+      "class": "",
+      "going": "Good to Yielding",
+      "odds": "150/1",
+      "pos": 14,
+      "runners": 18,
+      "result": "14th",
+      "comment": "Always towards rear"
+     }
+    },
+    {
+     "horse": "Railwayview Lady",
+     "trainer": "G P Cromwell",
+     "jockey": "Conor Stone-Walsh",
+     "odds": "20/1",
+     "cloth": 15,
+     "form": "5R",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-26",
+      "days": 9,
+      "meeting": "Thurles",
+      "time": "14:31",
+      "distance": "2m 66y",
+      "race": "Irish Stallion Farms EBF Mares Maiden Hurdle",
+      "class": "",
+      "going": "Good (Good to Yielding places)",
+      "odds": "12/1",
+      "pos": 0,
+      "runners": 17,
+      "result": "RR",
+      "comment": "Refused to race"
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:18",
+   "meeting": "Wetherby",
+   "country": "ENG",
+   "name": "racingtv.com Novices' Hurdle (GBB Race)",
+   "distance": "2m",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good-good to soft in places",
+   "runners_total": 8,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Pfingstberg",
+     "trainer": "M Walford",
+     "jockey": "Jamie Hamilton",
+     "odds": "33/1",
+     "cloth": 6,
+     "form": "6",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-28",
+      "days": 7,
+      "meeting": "Doncaster",
+      "time": "12:08",
+      "distance": "2m 128y",
+      "race": "Howcroft Group Novices' Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good",
+      "odds": "40/1",
+      "pos": 6,
+      "runners": 6,
+      "result": "6th",
+      "comment": "Hung left throughout, prominent, dropped to rear after 3 out, soon pushed along, jumped left 2 out, soon tailed off"
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:40",
+   "meeting": "Chepstow",
+   "country": "WAL",
+   "name": "DAGEM Power Novices' Hurdle (GBB Race) (Div 1)",
+   "distance": "2m 3f 100y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Hurdle: good; chase: good to soft-good in places",
+   "runners_total": 9,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Maucourt D'airy",
+     "trainer": "Ella Pickard",
+     "jockey": "Ben Godfrey",
+     "odds": "66/1",
+     "cloth": 4,
+     "form": "4-85",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-26",
+      "days": 9,
+      "meeting": "Taunton",
+      "time": "12:20",
+      "distance": "2m 104y",
+      "race": "Remembering Hendrix 'National Hunt' Novices' Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good to Firm",
+      "odds": "125/1",
+      "pos": 5,
+      "runners": 6,
+      "result": "5th",
+      "comment": "Always behind"
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:45",
+   "meeting": "Navan",
+   "country": "IRE",
+   "name": "Tote Download The Tote App Maiden Hurdle",
+   "distance": "2m",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places",
+   "runners_total": 29,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Tatum",
+     "trainer": "N Meade",
+     "jockey": "Donagh Meyler",
+     "odds": "100/1",
+     "cloth": 26,
+     "form": "0",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-28",
+      "days": 7,
+      "meeting": "Fairyhouse",
+      "time": "14:40",
+      "distance": "2m",
+      "race": "Kettles Country House Hotel Maiden Hurdle",
+      "class": "",
+      "going": "Yielding",
+      "odds": "100/1",
+      "pos": 14,
+      "runners": 25,
+      "result": "14th",
+      "comment": "Rear of mid-division, no impression from 3 out, never a factor"
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:10",
+   "meeting": "Sandown",
+   "country": "ENG",
+   "name": "Pertemps Network Handicap Hurdle (GBB Race)",
+   "distance": "2m 7f 103y",
+   "class": "2",
+   "age": "4YO plus",
+   "going": "Chase: good to soft-soft in places; hurdle: soft-heavy in places",
+   "runners_total": 10,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Supremely West",
+     "trainer": "D Skelton",
+     "jockey": "Harry Skelton",
+     "odds": "10/1",
+     "cloth": 2,
+     "form": "4614-P6",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-27",
+      "days": 8,
+      "meeting": "Newbury",
+      "time": "15:00",
+      "distance": "3m 57y",
+      "race": "Coral Long Distance Hurdle (Grade 2) (GBB Race)",
+      "class": "1",
+      "going": "Good to Soft (Good in places)",
+      "odds": "66/1",
+      "pos": 6,
+      "runners": 8,
+      "result": "6th",
+      "comment": "Mid-division, outpaced 3 out, no impression"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:40",
+   "meeting": "Aintree",
+   "country": "ENG",
+   "name": "William Hill Grand Sefton Handicap Chase (National Course) (GBB Race)",
+   "distance": "2m 5f 19y",
+   "class": "2",
+   "age": "6YO plus",
+   "going": "Good-good to soft in places; grand national: good to soft-good in places",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Moon D'orange",
+     "trainer": "Christian Williams",
+     "jockey": "David Noonan",
+     "odds": "28/1",
+     "cloth": 12,
+     "form": "37-0740",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 12,
+     "result": "12th",
+     "last_run": {
+      "date": "2026-11-28",
+      "days": 7,
+      "meeting": "Newbury",
+      "time": "13:10",
+      "distance": "2m 6f 93y",
+      "race": "Coral Sir Peter O'Sullevan Memorial Handicap Chase (GBB Race)",
+      "class": "2",
+      "going": "Good (Good to Soft in places)",
+      "odds": "33/1",
+      "pos": 12,
+      "runners": 17,
+      "result": "12th",
+      "comment": "Not always fluent, midfield, ridden and weakened before 4 out"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:55",
+   "meeting": "Chepstow",
+   "country": "WAL",
+   "name": "C&B Home Improvements Handicap Chase (GBB Race)",
+   "distance": "2m 3f 98y",
+   "class": "3",
+   "age": "4YO plus",
+   "going": "Hurdle: good; chase: good to soft-good in places",
+   "runners_total": 10,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "A Moments Madness",
+     "trainer": "F O'Brien",
+     "jockey": "Mr Albi Tufnell",
+     "odds": "12/1",
+     "cloth": 5,
+     "form": "421/30-R",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-28",
+      "days": 7,
+      "meeting": "Bangor-on-Dee",
+      "time": "14:45",
+      "distance": "2m 1f 77y",
+      "race": "Follow Dave Win 60th Birthday Handicap Chase (GBB Race)",
+      "class": "4",
+      "going": "Soft (Good to Soft in places)",
+      "odds": "12/1",
+      "pos": 0,
+      "runners": 9,
+      "result": "RO",
+      "comment": "Mid-division, blundered 2nd and rider lost irons, not fluent next, soon ran out"
+     }
+    }
+   ]
+  },
   {
    "time": "17:20",
    "meeting": "Newcastle",
@@ -60,6 +386,34 @@
       "runners": 9,
       "result": "6th",
       "comment": "Went to post early wearing red hood, led, pushed along well over 1f out, headed over 1f out and weakened"
+     }
+    },
+    {
+     "horse": "Ancient State",
+     "trainer": "Adam Kirby",
+     "jockey": "Shay Farmer",
+     "odds": "6/1",
+     "cloth": 6,
+     "form": "145263",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-28",
+      "days": 7,
+      "meeting": "Southwell",
+      "time": "19:30",
+      "distance": "4f 214y",
+      "race": "Midnite Built Different Handicap",
+      "class": "2",
+      "going": "Standard",
+      "odds": "7/2",
+      "pos": 3,
+      "runners": 6,
+      "result": "3rd",
+      "comment": "Prominent, hung left to far side from over 2f out, kept on, held inside final furlong"
      }
     }
    ]
@@ -312,6 +666,34 @@
       "runners": 10,
       "result": "6th",
       "comment": "In touch, closed over 3f out, went second over 2f out, soon led, headed entering final furlong, weakened inside final 110 yards"
+     }
+    },
+    {
+     "horse": "Tasever",
+     "trainer": "P Morris",
+     "jockey": "Mr Jack Loughnane",
+     "odds": "3/1",
+     "cloth": 6,
+     "form": "040777",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": {
+      "date": "2026-11-27",
+      "days": 8,
+      "meeting": "Southwell",
+      "time": "15:45",
+      "distance": "1m 13y",
+      "race": "All-Weather Championship Is Back Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "10/1",
+      "pos": 7,
+      "runners": 13,
+      "result": "7th",
+      "comment": "Tracked leader, ridden over 2f out, ran on same pace over 1f out"
      }
     }
    ]
