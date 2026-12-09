@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T13:01:43+00:00",
+ "generated": "2026-12-09T13:31:32+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -176,7 +176,7 @@
      "horse": "Calshot Spit",
      "trainer": "Miss S West",
      "jockey": "Rose Dawes",
-     "odds": "4/1",
+     "odds": "10/3",
      "cloth": 1,
      "form": "18/9224",
      "days": 8,
@@ -204,7 +204,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 5.0
+      "dec": 4.33
      }
     }
    ]
