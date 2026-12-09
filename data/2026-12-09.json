@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T14:31:45+00:00",
+ "generated": "2026-12-09T15:01:49+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -421,7 +421,7 @@
      "horse": "Seven Questions",
      "trainer": "R M H Cowell",
      "jockey": "Jack Dace",
-     "odds": "8/1",
+     "odds": "9/2",
      "cloth": 5,
      "form": "048754",
      "days": 2,
@@ -449,14 +449,14 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 9.0
+      "dec": 5.5
      }
     },
     {
      "horse": "Intervention",
      "trainer": "M Appleby",
      "jockey": "Tom Kiely-Marshall",
-     "odds": "3/1",
+     "odds": "4/1",
      "cloth": 9,
      "form": "301271",
      "days": 6,
@@ -484,7 +484,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 4.0
+      "dec": 5.0
      }
     }
    ]
