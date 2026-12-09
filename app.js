@@ -83,7 +83,7 @@ function renderSummary(day) {
 
 function renderDayFilter(day) {
   const counts = (day.counts && day.counts.by_day) || {};
-  const max = (day.rule && day.rule.max_days) || 5;
+  const max = (day.rule && day.rule.max_days) || 9;
   let html = `<button class="fchip ${state.day ? "" : "on"}" data-day=""
     aria-pressed="${state.day ? "false" : "true"}">All <b>${(day.counts || {}).horses || 0}</b></button>`;
   for (let n = 1; n <= max; n++) {
@@ -216,7 +216,7 @@ function render() {
     const filters = state.day || state.course || query;
     box.innerHTML = filters
       ? `<div class="none">No runners match these filters.</div>`
-      : `<div class="none"><b>None today.</b><br>No horse on the UK &amp; Ireland cards ran in the last five days.</div>`;
+      : `<div class="none"><b>None today.</b><br>No horse on the UK &amp; Ireland cards ran in the last nine days.</div>`;
   } else {
     box.innerHTML = races.map(raceHtml).join("");
   }

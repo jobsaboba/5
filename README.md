@@ -3,14 +3,13 @@
 **Live app:** <https://jobsaboba.github.io/5/>
 
 Every horse on **today's UK and Ireland racecards** whose previous run was
-**five days ago or less** — 1–5 days inclusive. A horse that ran yesterday is
-in; a horse that last ran six days ago is out.
+**nine days ago or less** — 1–9 days inclusive. A horse that ran yesterday is
+in; a horse that last ran ten days ago is out.
 
 ## What the app shows
 
 - Every qualifying runner, race by race, in off time order.
-- A **days badge** coloured by freshness: 1–2 days hot, 3 days warm, 4–5 days
-  cool.
+- A **days badge** coloured by freshness: 1–2 days hot, 3 days warm, 4–9 days cool.
 - The horse's **last run**: finish, course, distance, date and price, taken
   from the same Sporting Life racecard. Hovering the line shows the race
   comment.
@@ -18,7 +17,7 @@ in; a horse that last ran six days ago is out.
   the afternoon progresses, today's finishing position.
 - **Doubtful** runners are included and clearly marked. Declared
   non-runners and withdrawn horses are excluded.
-- The day filter (1d–5d), course filter and search box narrow the list
+- The day filter (1d–9d), course filter and search box narrow the list
   without changing the underlying card.
 - The date strip keeps every day from launch. The first seven days were
   backfilled so there is history to browse; one tab is added per day after
@@ -30,7 +29,7 @@ in; a horse that last ran six days ago is out.
 since the horse's previous run. The app keeps every runner where:
 
 ```
-1 <= last_ran_days <= 5
+1 <= last_ran_days <= 9
 ```
 
 The last-run detail is only attached when the card's previous result actually

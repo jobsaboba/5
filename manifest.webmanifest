@@ -1,7 +1,7 @@
 {
   "name": "5 — Quick Turnarounds",
   "short_name": "5",
-  "description": "Every horse racing today in the UK and Ireland that ran within the last five days.",
+  "description": "Every horse racing today in the UK and Ireland that ran within the last nine days.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
