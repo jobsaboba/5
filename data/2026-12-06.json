@@ -1,0 +1,152 @@
+{
+ "app": "5",
+ "date": "2026-12-06",
+ "generated": "2026-12-09T08:42:22+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 5,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 3,
+  "races": 3,
+  "meetings": 2,
+  "doubtful": 0,
+  "by_day": {
+   "1": 0,
+   "2": 0,
+   "3": 1,
+   "4": 0,
+   "5": 2
+  }
+ },
+ "races": [
+  {
+   "time": "12:15",
+   "meeting": "Huntingdon",
+   "country": "ENG",
+   "name": "Sky Bet For The Fans Conditional Jockeys' Handicap Hurdle",
+   "distance": "2m 4f 145y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Good-good to soft in places",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Nobody Told Me",
+     "trainer": "D Skelton",
+     "jockey": "Harry Atkins",
+     "odds": "8/13",
+     "cloth": 6,
+     "form": "543-111",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 3,
+      "meeting": "Leicester",
+      "time": "15:08",
+      "distance": "1m 7f 113y",
+      "race": "Next Meeting At leicesterraces Wednesday 9th December Handicap Hurdle",
+      "class": "5",
+      "going": "Soft (G/S places (Straight) Good, G/F places (R))",
+      "odds": "2/5",
+      "pos": 1,
+      "runners": 4,
+      "result": "1st",
+      "comment": "Held up in third, closed from 4 out, led before 2 out, clear last, easily"
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:55",
+   "meeting": "Cork",
+   "country": "IRE",
+   "name": "BAR 1 Betting Maiden Hurdle (Div 2)",
+   "distance": "2m 1f 75y",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Yielding to soft-yielding in places",
+   "runners_total": 23,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "The Poitin Maker",
+     "trainer": "D Duggan",
+     "jockey": "Niall Moore",
+     "odds": "100/1",
+     "cloth": 9,
+     "form": "UPP/0",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-01",
+      "days": 5,
+      "meeting": "Clonmel",
+      "time": "13:20",
+      "distance": "2m 3f 60y",
+      "race": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
+      "class": "",
+      "going": "Yielding to Soft",
+      "odds": "200/1",
+      "pos": 10,
+      "runners": 18,
+      "result": "10th",
+      "comment": "Mid-division, pushed along towards rear halfway, weakened and completely tailed off"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:30",
+   "meeting": "Cork",
+   "country": "IRE",
+   "name": "BAR 1 Betting Hilly Way Chase (Grade 2)",
+   "distance": "2m 200y",
+   "class": "1",
+   "age": "5YO plus",
+   "going": "Yielding to soft-yielding in places",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Aleish Lass",
+     "trainer": "M Winters",
+     "jockey": "Mike O'Connor",
+     "odds": "200/1",
+     "cloth": 6,
+     "form": "05P-020",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-01",
+      "days": 5,
+      "meeting": "Clonmel",
+      "time": "13:50",
+      "distance": "2m 3f 60y",
+      "race": "William Hill Challenge Series Handicap Hurdle (0-100) (Div 1)",
+      "class": "",
+      "going": "Yielding to Soft",
+      "odds": "5/1",
+      "pos": 10,
+      "runners": 15,
+      "result": "10th",
+      "comment": "Mid-division, ridden and no impression entering straight, no extra before 2 out"
+     }
+    }
+   ]
+  }
+ ]
+}

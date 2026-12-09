@@ -1,0 +1,194 @@
+{
+ "app": "5",
+ "date": "2026-12-04",
+ "generated": "2026-12-09T08:42:21+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 5,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 4,
+  "races": 4,
+  "meetings": 2,
+  "doubtful": 1,
+  "by_day": {
+   "1": 1,
+   "2": 3,
+   "3": 0,
+   "4": 0,
+   "5": 0
+  }
+ },
+ "races": [
+  {
+   "time": "14:26",
+   "meeting": "Exeter",
+   "country": "ENG",
+   "name": "Weatherbys & Birdie Calendars Handicap Hurdle",
+   "distance": "2m 2f 111y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Good-good to firm in places",
+   "runners_total": 11,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Look Don't Stare",
+     "trainer": "H Dickin",
+     "jockey": "",
+     "odds": "25/1",
+     "cloth": 5,
+     "form": "997-784",
+     "days": 1,
+     "runs_window": 1,
+     "status": "DOUBTFUL",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 1,
+      "meeting": "Wincanton",
+      "time": "14:52",
+      "distance": "1m 7f 50y",
+      "race": "Nigel Phillips Memorial Novices' Handicap Hurdle",
+      "class": "5",
+      "going": "Good to Firm",
+      "odds": "22/1",
+      "pos": 4,
+      "runners": 6,
+      "result": "4th",
+      "comment": "Held up behind leaders, ridden before 2 out, weakened after 2 out"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:45",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Midnite It's Actually Pretty Good Handicap",
+   "distance": "2m 56y",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Sycamore Gap",
+     "trainer": "Grant Tuer",
+     "jockey": "Oliver Stammers",
+     "odds": "4/1",
+     "cloth": 8,
+     "form": "891314",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 2,
+      "meeting": "Southwell",
+      "time": "13:55",
+      "distance": "1m 6f 21y",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "3/1",
+      "pos": 4,
+      "runners": 9,
+      "result": "4th",
+      "comment": "Steadied in rear, pushed along over 2f out and soon switched left for headway, took fourth and no impression final 110yds"
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:15",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "AWC Season 14 Has Begun Handicap (Div 1)",
+   "distance": "1m 5y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Victory Sound",
+     "trainer": "M D I Usher",
+     "jockey": "Rhys Elliott",
+     "odds": "5/2",
+     "cloth": 5,
+     "form": "532616",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 2,
+      "meeting": "Newcastle",
+      "time": "17:50",
+      "distance": "7f 14y",
+      "race": "AWC Season 14 Has Begun Handicap (Div 1)",
+      "class": "5",
+      "going": "Standard",
+      "odds": "13/8",
+      "pos": 6,
+      "runners": 10,
+      "result": "6th",
+      "comment": "In touch, closed over 3f out, went second over 2f out, soon led, headed entering final furlong, weakened inside final 110 yards"
+     }
+    }
+   ]
+  },
+  {
+   "time": "18:45",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Midnite Built Different Handicap",
+   "distance": "6f",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Penny Mountain",
+     "trainer": "Gary Rutherford",
+     "jockey": "Greg Fairley",
+     "odds": "25/1",
+     "cloth": 9,
+     "form": "355006",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 2,
+      "meeting": "Newcastle",
+      "time": "19:20",
+      "distance": "6f",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "66/1",
+      "pos": 6,
+      "runners": 14,
+      "result": "6th",
+      "comment": "Chased leaders, ridden 2f out, no threat from over 1f out, kept on"
+     }
+    }
+   ]
+  }
+ ]
+}

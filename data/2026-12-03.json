@@ -1,0 +1,278 @@
+{
+ "app": "5",
+ "date": "2026-12-03",
+ "generated": "2026-12-09T08:42:20+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 5,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 6,
+  "races": 6,
+  "meetings": 4,
+  "doubtful": 0,
+  "by_day": {
+   "1": 1,
+   "2": 2,
+   "3": 2,
+   "4": 0,
+   "5": 1
+  }
+ },
+ "races": [
+  {
+   "time": "13:07",
+   "meeting": "Wincanton",
+   "country": "ENG",
+   "name": "McCreery Military Forces Amateur Jockeys' Handicap Hurdle",
+   "distance": "2m 3f 179y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good to firm",
+   "runners_total": 4,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Thankyouandplease",
+     "trainer": "S Hosie",
+     "jockey": "Maj Will Kellard",
+     "odds": "10/3",
+     "cloth": 2,
+     "form": "2U2-034",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 1,
+     "result": "1st",
+     "last_run": {
+      "date": "2026-11-30",
+      "days": 3,
+      "meeting": "Plumpton",
+      "time": "12:45",
+      "distance": "2m 3f 166y",
+      "race": "Southern Cranes & Access Conditional Jockeys' Handicap Chase",
+      "class": "5",
+      "going": "Good to Soft (Good in places)",
+      "odds": "10/3",
+      "pos": 4,
+      "runners": 7,
+      "result": "4th",
+      "comment": "Mid-division, dropped towards rear 9th, not fluent 3 out, ridden after 3 out, kept on one pace from 2 out"
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:08",
+   "meeting": "Leicester",
+   "country": "ENG",
+   "name": "Next Meeting At leicesterraces Wednesday 9th December Handicap Hurdle",
+   "distance": "1m 7f 113y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Home straight: good to soft-soft in places; remainder: good to firm-good in places",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Blazing Gaden",
+     "trainer": "D J Jeffreys",
+     "jockey": "Nick Slatter",
+     "odds": "33/1",
+     "cloth": 6,
+     "form": "0665-P5",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-01",
+      "days": 2,
+      "meeting": "Wolverhampton",
+      "time": "16:15",
+      "distance": "1m 142y",
+      "race": "AWC Season 14 Has Begun Apprentice Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "100/1",
+      "pos": 8,
+      "runners": 12,
+      "result": "8th",
+      "comment": "Mid-division, lost place 5f out, well beaten final 2f"
+     }
+    }
+   ]
+  },
+  {
+   "time": "18:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "AWC Season 14 Has Begun Handicap (Div 1)",
+   "distance": "1m 13y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Mythical Isle",
+     "trainer": "P Morris",
+     "jockey": "Rhys Elliott",
+     "odds": "15/8",
+     "cloth": 6,
+     "form": "562321",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-30",
+      "days": 3,
+      "meeting": "Wolverhampton",
+      "time": "19:30",
+      "distance": "1m 142y",
+      "race": "AWC Season 14 Has Begun Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "6/1",
+      "pos": 1,
+      "runners": 12,
+      "result": "1st",
+      "comment": "Chased leaders, steadied slightly over 5f out, headway into second over 1f out, led inside final furlong, soon clear"
+     }
+    }
+   ]
+  },
+  {
+   "time": "18:45",
+   "meeting": "Chelmsford City",
+   "country": "ENG",
+   "name": "Midnite Built Different Handicap",
+   "distance": "5f",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Baldomero",
+     "trainer": "M Appleby",
+     "jockey": "C J Whiteley",
+     "odds": "3/1",
+     "cloth": 4,
+     "form": "442562",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-28",
+      "days": 5,
+      "meeting": "Southwell",
+      "time": "19:30",
+      "distance": "4f 214y",
+      "race": "Midnite Built Different Handicap",
+      "class": "2",
+      "going": "Standard",
+      "odds": "9/2",
+      "pos": 2,
+      "runners": 6,
+      "result": "2nd",
+      "comment": "Went to post early wearing red hood, mid-division, pushed along over 2f out and kept on, chased winner inside final furlong, no impression"
+     }
+    }
+   ]
+  },
+  {
+   "time": "19:00",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "AWC Season 14 Has Begun Handicap (Div 2)",
+   "distance": "1m 13y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Typeface",
+     "trainer": "Ian Williams",
+     "jockey": "Edward Greatrex",
+     "odds": "13/2",
+     "cloth": 7,
+     "form": "343210",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-12-01",
+      "days": 2,
+      "meeting": "Wolverhampton",
+      "time": "16:15",
+      "distance": "1m 142y",
+      "race": "AWC Season 14 Has Begun Apprentice Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "4/1",
+      "pos": 12,
+      "runners": 12,
+      "result": "12th",
+      "comment": "Held up in touch, lost place over 5f out, no impression over 2f out"
+     }
+    }
+   ]
+  },
+  {
+   "time": "20:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Midnite Its Actually Pretty Good Handicap",
+   "distance": "6f 16y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Our Planet",
+     "trainer": "James Owen",
+     "jockey": "Cieren Fallon",
+     "odds": "6/5",
+     "cloth": 4,
+     "form": "078117",
+     "days": 1,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 1,
+      "meeting": "Southwell",
+      "time": "13:25",
+      "distance": "4f 214y",
+      "race": "Midnite Ain't Your Grandad's Bookie Apprentice Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "10/11",
+      "pos": 7,
+      "runners": 8,
+      "result": "7th",
+      "comment": "Wore red hood to post, rear mid-division, pushed along approaching 2f out, no impression"
+     }
+    }
+   ]
+  }
+ ]
+}

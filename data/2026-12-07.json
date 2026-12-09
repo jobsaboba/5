@@ -1,0 +1,222 @@
+{
+ "app": "5",
+ "date": "2026-12-07",
+ "generated": "2026-12-09T08:42:22+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 5,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 5,
+  "races": 4,
+  "meetings": 2,
+  "doubtful": 0,
+  "by_day": {
+   "1": 0,
+   "2": 1,
+   "3": 1,
+   "4": 2,
+   "5": 1
+  }
+ },
+ "races": [
+  {
+   "time": "14:07",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "ARC All Weather Bonus Handicap",
+   "distance": "7f 1y",
+   "class": "3",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Dapper Guest",
+     "trainer": "G G Margarson",
+     "jockey": "Jack Callan",
+     "odds": "7/1",
+     "cloth": 4,
+     "form": "110046",
+     "days": 4,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 4,
+      "meeting": "Chelmsford City",
+      "time": "19:15",
+      "distance": "7f",
+      "race": "AWC Season 14 Has Begun Handicap",
+      "class": "4",
+      "going": "Standard",
+      "odds": "9/2",
+      "pos": 6,
+      "runners": 10,
+      "result": "6th",
+      "comment": "Held up in mid-division, ridden over 1f out, never dangerous"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:37",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap",
+   "distance": "6f 1y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "My Mate Mackley",
+     "trainer": "Adam Kirby",
+     "jockey": "Charles Bishop",
+     "odds": "7/1",
+     "cloth": 6,
+     "form": "411660",
+     "days": 4,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 4,
+      "meeting": "Southwell",
+      "time": "20:00",
+      "distance": "6f 16y",
+      "race": "Midnite:Built For 2026 Not 2006 Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "13/2",
+      "pos": 10,
+      "runners": 13,
+      "result": "10th",
+      "comment": "Prominent, shaken up over 2f out, weakened over 1f out"
+     }
+    },
+    {
+     "horse": "Stock Market",
+     "trainer": "A W Carroll",
+     "jockey": "Darragh O'Sullivan",
+     "odds": "4/1",
+     "cloth": 1,
+     "form": "330254",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 5,
+      "meeting": "Newcastle",
+      "time": "19:20",
+      "distance": "6f",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "18/1",
+      "pos": 4,
+      "runners": 14,
+      "result": "4th",
+      "comment": "Held up towards rear, headway towards far side over 1f out, stayed on same pace final 110 yards"
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:07",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite A Next Generation Betting App Handicap",
+   "distance": "5f 6y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Beaumadier",
+     "trainer": "D M Loughnane",
+     "jockey": "Hope Regan",
+     "odds": "7/4",
+     "cloth": 1,
+     "form": "581041",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 3,
+      "meeting": "Newcastle",
+      "time": "16:45",
+      "distance": "5f",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "4",
+      "going": "Standard",
+      "odds": "20/1",
+      "pos": 1,
+      "runners": 10,
+      "result": "1st",
+      "comment": "Led, shaken up over 2f out, headed over 1f out, soon briefly outpaced, kept on strongly towards finish, rallied post, just prevailed"
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:00",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "AWC 1M Bonus Nursery",
+   "distance": "1m 142y",
+   "class": "6",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Eagle Storm",
+     "trainer": "J Candlish",
+     "jockey": "Harry Vigors",
+     "odds": "6/5",
+     "cloth": 2,
+     "form": "836111",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": {
+      "date": "2026-12-05",
+      "days": 2,
+      "meeting": "Newcastle",
+      "time": "16:20",
+      "distance": "7f 14y",
+      "race": "All-Weather Championship Is Back Nursery",
+      "class": "6",
+      "going": "Standard",
+      "odds": "15/8",
+      "pos": 1,
+      "runners": 14,
+      "result": "1st",
+      "comment": "Held up behind leaders, headway going to join leader over 2f out, ridden over 1f out, led over 1f out, stayed on strongly"
+     }
+    }
+   ]
+  }
+ ]
+}

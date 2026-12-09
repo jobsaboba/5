@@ -1,0 +1,320 @@
+{
+ "app": "5",
+ "date": "2026-12-05",
+ "generated": "2026-12-09T08:42:21+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 5,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 8,
+  "races": 5,
+  "meetings": 1,
+  "doubtful": 0,
+  "by_day": {
+   "1": 1,
+   "2": 0,
+   "3": 5,
+   "4": 1,
+   "5": 1
+  }
+ },
+ "races": [
+  {
+   "time": "17:20",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap",
+   "distance": "5f",
+   "class": "3",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Marching Mac",
+     "trainer": "P S McEntee",
+     "jockey": "Grace McEntee",
+     "odds": "12/1",
+     "cloth": 2,
+     "form": "581146",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 3,
+      "meeting": "Southwell",
+      "time": "17:30",
+      "distance": "6f 16y",
+      "race": "Midnite A Next Generation Betting App Handicap",
+      "class": "2",
+      "going": "Standard",
+      "odds": "66/1",
+      "pos": 6,
+      "runners": 9,
+      "result": "6th",
+      "comment": "Went to post early wearing red hood, led, pushed along well over 1f out, headed over 1f out and weakened"
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:50",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Midnite It's Actually Pretty Good Handicap",
+   "distance": "6f",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Woolridge",
+     "trainer": "S Dixon",
+     "jockey": "K T O'Neill",
+     "odds": "12/1",
+     "cloth": 11,
+     "form": "813041",
+     "days": 1,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 1,
+      "meeting": "Newcastle",
+      "time": "18:45",
+      "distance": "6f",
+      "race": "Midnite Built Different Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "11/1",
+      "pos": 1,
+      "runners": 13,
+      "result": "1st",
+      "comment": "Made all, ridden over 2f out, kept on well when faced sustained challenge on all sides inside final furlong, readily"
+     }
+    }
+   ]
+  },
+  {
+   "time": "18:20",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "5f",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Powernap",
+     "trainer": "J Bedi",
+     "jockey": "K T O'Neill",
+     "odds": "20/1",
+     "cloth": 8,
+     "form": "854980",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-30",
+      "days": 5,
+      "meeting": "Wolverhampton",
+      "time": "17:00",
+      "distance": "5f 21y",
+      "race": "Midnite A Next Generation Betting App Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "16/1",
+      "pos": 10,
+      "runners": 10,
+      "result": "10th",
+      "comment": "Prominent on outside, weakened over 1f out"
+     }
+    }
+   ]
+  },
+  {
+   "time": "18:50",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 1)",
+   "distance": "7f 14y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Pit Boss",
+     "trainer": "L Bailey",
+     "jockey": "Miss Pippa Brown",
+     "odds": "12/1",
+     "cloth": 6,
+     "form": "083649",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 3,
+      "meeting": "Newcastle",
+      "time": "18:50",
+      "distance": "6f",
+      "race": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "14/1",
+      "pos": 9,
+      "runners": 11,
+      "result": "9th",
+      "comment": "Slow away, towards rear, switched right 2f out, switched left and trying to close when short of room from over 1f out, eased"
+     }
+    },
+    {
+     "horse": "Tomorrow Day",
+     "trainer": "M D I Usher",
+     "jockey": "Mr Fletcher Yarham",
+     "odds": "2/1",
+     "cloth": 5,
+     "form": "213415",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 3,
+      "meeting": "Southwell",
+      "time": "16:00",
+      "distance": "7f 14y",
+      "race": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "5/4",
+      "pos": 5,
+      "runners": 11,
+      "result": "5th",
+      "comment": "Chased leaders, pushed along well over 2f out, plugged on, no progress"
+     }
+    },
+    {
+     "horse": "Lessay",
+     "trainer": "P Morris",
+     "jockey": "Mr Jack Loughnane",
+     "odds": "4/1",
+     "cloth": 4,
+     "form": "485632",
+     "days": 4,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-01",
+      "days": 4,
+      "meeting": "Wolverhampton",
+      "time": "18:15",
+      "distance": "7f 36y",
+      "race": "AWC Finals Day At Newcastle 26th March Handicap (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "10/3",
+      "pos": 2,
+      "runners": 9,
+      "result": "2nd",
+      "comment": "Slowly into stride, mid-division, headway 2f out, edged left and went second 1f out, no impression on winner"
+     }
+    }
+   ]
+  },
+  {
+   "time": "19:20",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 2)",
+   "distance": "7f 14y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "South Kensington",
+     "trainer": "Adam Kirby",
+     "jockey": "Mr Liam McGaffin",
+     "odds": "12/1",
+     "cloth": 1,
+     "form": "201548",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 4,
+     "result": "4th",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 3,
+      "meeting": "Newcastle",
+      "time": "17:50",
+      "distance": "7f 14y",
+      "race": "AWC Season 14 Has Begun Handicap (Div 1)",
+      "class": "5",
+      "going": "Standard",
+      "odds": "15/2",
+      "pos": 8,
+      "runners": 10,
+      "result": "8th",
+      "comment": "In touch, outpaced over 2f out, soon weakened"
+     }
+    },
+    {
+     "horse": "Victory Sound",
+     "trainer": "M D I Usher",
+     "jockey": "Mr Fletcher Yarham",
+     "odds": "10/3",
+     "cloth": 4,
+     "form": "532616",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 3,
+      "meeting": "Newcastle",
+      "time": "17:50",
+      "distance": "7f 14y",
+      "race": "AWC Season 14 Has Begun Handicap (Div 1)",
+      "class": "5",
+      "going": "Standard",
+      "odds": "13/8",
+      "pos": 6,
+      "runners": 10,
+      "result": "6th",
+      "comment": "In touch, closed over 3f out, went second over 2f out, soon led, headed entering final furlong, weakened inside final 110 yards"
+     }
+    }
+   ]
+  }
+ ]
+}

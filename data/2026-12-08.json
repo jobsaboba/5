@@ -1,0 +1,320 @@
+{
+ "app": "5",
+ "date": "2026-12-08",
+ "generated": "2026-12-09T08:42:22+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 5,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 7,
+  "races": 7,
+  "meetings": 3,
+  "doubtful": 0,
+  "by_day": {
+   "1": 0,
+   "2": 0,
+   "3": 1,
+   "4": 1,
+   "5": 5
+  }
+ },
+ "races": [
+  {
+   "time": "13:00",
+   "meeting": "Punchestown",
+   "country": "IRE",
+   "name": "Matchbook 50/50 Series Irish EBF Maiden Hurdle",
+   "distance": "2m 3f 35y",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Good to yielding",
+   "runners_total": 17,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Blueys Unicorse",
+     "trainer": "D M Christie",
+     "jockey": "Gavin Brouder",
+     "odds": "66/1",
+     "cloth": 1,
+     "form": "21/20-0",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-05",
+      "days": 3,
+      "meeting": "Navan",
+      "time": "12:45",
+      "distance": "2m",
+      "race": "Tote Download The Tote App Maiden Hurdle",
+      "class": "",
+      "going": "Good to Yielding (Yielding in places)",
+      "odds": "125/1",
+      "pos": 10,
+      "runners": 26,
+      "result": "10th",
+      "comment": "Mid division, no impression from halfway, completely tailed off"
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:25",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "All-Weather Championship Is Back Amateur Jockeys' Handicap",
+   "distance": "7f 14y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Al Suil Eile",
+     "trainer": "D Shaw",
+     "jockey": "Miss Stephanie Dorey",
+     "odds": "14/1",
+     "cloth": 13,
+     "form": "645056",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 5,
+      "meeting": "Southwell",
+      "time": "18:30",
+      "distance": "1m 13y",
+      "race": "AWC Season 14 Has Begun Handicap (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "25/1",
+      "pos": 6,
+      "runners": 10,
+      "result": "6th",
+      "comment": "Raced in rear, shaken up over 2f out, switched left for clear run over 1f out, minor headway to pass beaten rivals inside final furlong, soon no extra"
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:55",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+   "distance": "4f 214y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Opal Storm",
+     "trainer": "B Rothwell",
+     "jockey": "Faye McManoman",
+     "odds": "16/1",
+     "cloth": 7,
+     "form": "571849",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 5,
+      "meeting": "Southwell",
+      "time": "16:30",
+      "distance": "4f 214y",
+      "race": "Midnite Built Different Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "20/1",
+      "pos": 9,
+      "runners": 12,
+      "result": "9th",
+      "comment": "Wore hood to post, raced in rear, ridden over 2f out, kept on same pace over 1f out"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap",
+   "distance": "1m 3f 23y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Tiberio Force",
+     "trainer": "S Whitaker",
+     "jockey": "Barry McHugh",
+     "odds": "66/1",
+     "cloth": 8,
+     "form": "913700",
+     "days": 4,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 4,
+      "meeting": "Newcastle",
+      "time": "15:15",
+      "distance": "1m 2f 42y",
+      "race": "Midnite: Built For 2026 Not 2006 Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "66/1",
+      "pos": 12,
+      "runners": 14,
+      "result": "12th",
+      "comment": "Raced in rear of mid-division throughout, never a factor"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:40",
+   "meeting": "Punchestown",
+   "country": "IRE",
+   "name": "Overround Live, Brought To You By Matchbook Handicap Hurdle (0-100) (Div 1)",
+   "distance": "3m 23y",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Good to yielding",
+   "runners_total": 20,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Esticky End",
+     "trainer": "Tom McGuinness",
+     "jockey": "Dylan Robinson",
+     "odds": "33/1",
+     "cloth": 12,
+     "form": "110PP8",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 5,
+      "meeting": "Thurles",
+      "time": "14:25",
+      "distance": "2m 51y",
+      "race": "Thurles Novice Handicap Hurdle (0-100)",
+      "class": "",
+      "going": "Good to Yielding (Good in places)",
+      "odds": "66/1",
+      "pos": 8,
+      "runners": 15,
+      "result": "8th",
+      "comment": "Towards rear, progress into mid division after 3 out, no impression when carried head akwardly approaching last, kept on one pace"
+     }
+    }
+   ]
+  },
+  {
+   "time": "16:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite Built Different Handicap (Div 1)",
+   "distance": "6f 20y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Cosmic Clarets",
+     "trainer": "S Dixon",
+     "jockey": "K T O'Neill",
+     "odds": "6/1",
+     "cloth": 3,
+     "form": "662573",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 5,
+      "meeting": "Southwell",
+      "time": "20:00",
+      "distance": "6f 16y",
+      "race": "Midnite:Built For 2026 Not 2006 Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "18/1",
+      "pos": 3,
+      "runners": 13,
+      "result": "3rd",
+      "comment": "Prominent, ridden over 2f out, headway to lead over 1f out, headed inside final furlong, kept on towards finish"
+     }
+    }
+   ]
+  },
+  {
+   "time": "20:00",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "5f 21y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Alondra",
+     "trainer": "S Dixon",
+     "jockey": "K T O'Neill",
+     "odds": "8/1",
+     "cloth": 9,
+     "form": "84107D",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 5,
+      "meeting": "Southwell",
+      "time": "16:30",
+      "distance": "4f 214y",
+      "race": "Midnite Built Different Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "18/1",
+      "pos": 2,
+      "runners": 12,
+      "result": "2nd",
+      "comment": "Close up with leaders, ridden over 2f out, switched left for clear run and good headway inside final furlong, disqualified for interference, finished second, placed third"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "app": "5",
+ "date": "2026-12-09",
+ "generated": "2026-12-09T08:42:23+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 5,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 8,
+  "races": 6,
+  "meetings": 3,
+  "doubtful": 1,
+  "by_day": {
+   "1": 0,
+   "2": 3,
+   "3": 1,
+   "4": 0,
+   "5": 4
+  }
+ },
+ "races": [
+  {
+   "time": "12:54",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+   "distance": "1m 4f",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 15,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Metallic",
+     "trainer": "Ollie Sangster",
+     "jockey": "George Wood",
+     "odds": "10/1",
+     "cloth": 10,
+     "form": "800007",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-07",
+      "days": 2,
+      "meeting": "Wolverhampton",
+      "time": "20:00",
+      "distance": "1m 142y",
+      "race": "AWC Season 14 Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "7/2",
+      "pos": 7,
+      "runners": 12,
+      "result": "7th",
+      "comment": "Tracked leader, shaken up over 2f out, weakened inside final furlong"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:15",
+   "meeting": "Leicester",
+   "country": "ENG",
+   "name": "Weatherbys & Birdie Calendars Handicap Hurdle",
+   "distance": "2m 4f 110y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Good; home straight: good to soft",
+   "runners_total": 5,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Nobody Told Me",
+     "trainer": "D Skelton",
+     "jockey": "Harry Skelton",
+     "odds": "4/7",
+     "cloth": 3,
+     "form": "43-1111",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-06",
+      "days": 3,
+      "meeting": "Huntingdon",
+      "time": "12:15",
+      "distance": "2m 4f 145y",
+      "race": "Sky Bet For The Fans Conditional Jockeys' Handicap Hurdle",
+      "class": "4",
+      "going": "Good (Good to Soft in places)",
+      "odds": "7/4",
+      "pos": 1,
+      "runners": 6,
+      "result": "1st",
+      "comment": "Held up in rear, in touch with leaders 3 out, ridden and headway to lead 2 out, two lengths clear last, kept on well"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:24",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite It's Actually Pretty Good Handicap",
+   "distance": "5f 6y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Mick's Spirit",
+     "trainer": "C Allen",
+     "jockey": "",
+     "odds": "8/1",
+     "cloth": 3,
+     "form": "464665",
+     "days": 2,
+     "runs_window": 1,
+     "status": "DOUBTFUL",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-07",
+      "days": 2,
+      "meeting": "Lingfield",
+      "time": "15:07",
+      "distance": "5f 6y",
+      "race": "Midnite A Next Generation Betting App Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "8/1",
+      "pos": 5,
+      "runners": 5,
+      "result": "5th",
+      "comment": "Prominent on outer, pushed along over 2f out, dropped away well over 1f out"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:54",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap",
+   "distance": "6f",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Seven Questions",
+     "trainer": "R M H Cowell",
+     "jockey": "Jack Dace",
+     "odds": "8/1",
+     "cloth": 5,
+     "form": "048754",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-07",
+      "days": 2,
+      "meeting": "Wolverhampton",
+      "time": "19:30",
+      "distance": "6f 20y",
+      "race": "Midnite Built Different Handicap",
+      "class": "3",
+      "going": "Standard",
+      "odds": "11/1",
+      "pos": 4,
+      "runners": 9,
+      "result": "4th",
+      "comment": "Went early to post, prominent, ridden over 2f out, led 1f out, soon headed, kept on inside final furlong"
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:35",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Happy Christmas From All At Dundalk Stadium Handicap (0-60) (Div 1)",
+   "distance": "1m 2f 150y",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Doctor Grace",
+     "trainer": "A McGuinness",
+     "jockey": "Cillian Rowan",
+     "odds": "8/1",
+     "cloth": 4,
+     "form": "904138",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 5,
+      "meeting": "Dundalk",
+      "time": "20:00",
+      "distance": "1m 4f",
+      "race": "Now Racing Every Wednesday At Dundalk Apprentice Handicap (0-60)",
+      "class": "",
+      "going": "Standard",
+      "odds": "10/1",
+      "pos": 8,
+      "runners": 14,
+      "result": "8th",
+      "comment": "Dwelt and towards rear, ridden 2f out, kept on one pace final furlong"
+     }
+    },
+    {
+     "horse": "Local Lad",
+     "trainer": "Gerard O'Leary",
+     "jockey": "Danny O'Leary",
+     "odds": "5/1",
+     "cloth": 1,
+     "form": "000065",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 5,
+      "meeting": "Dundalk",
+      "time": "18:30",
+      "distance": "1m",
+      "race": "Caroline Coleman-McLernon Memorial Handicap (0-60) (Div 1)",
+      "class": "",
+      "going": "Standard",
+      "odds": "6/1",
+      "pos": 5,
+      "runners": 14,
+      "result": "5th",
+      "comment": "Mid-division, ridden 2f out, stayed on and closer behind leaders 1f out, kept on one pace final furlong"
+     }
+    },
+    {
+     "horse": "Montevetro",
+     "trainer": "D Hogan",
+     "jockey": "J M Sheridan",
+     "odds": "11/4",
+     "cloth": 6,
+     "form": "908072",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 5,
+      "meeting": "Dundalk",
+      "time": "20:00",
+      "distance": "1m 4f",
+      "race": "Now Racing Every Wednesday At Dundalk Apprentice Handicap (0-60)",
+      "class": "",
+      "going": "Standard",
+      "odds": "12/1",
+      "pos": 2,
+      "runners": 14,
+      "result": "2nd",
+      "comment": "Tracked leaders, 3rd halfway, ridden to challenge 2f out, soon disputed, headed 1f out, kept on same pace"
+     }
+    }
+   ]
+  },
+  {
+   "time": "18:15",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Irish Stallion Farms EBF Maiden",
+   "distance": "7f",
+   "class": "",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 15,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Se Per Caso",
+     "trainer": "J P O'Brien",
+     "jockey": "Chris Hayes",
+     "odds": "66/1",
+     "cloth": 9,
+     "form": "00",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 5,
+      "meeting": "Dundalk",
+      "time": "17:30",
+      "distance": "1m",
+      "race": "Irishinjuredjockeys.com Maiden",
+      "class": "",
+      "going": "Standard",
+      "odds": "200/1",
+      "pos": 13,
+      "runners": 14,
+      "result": "13th",
+      "comment": "Always towards rear"
+     }
+    }
+   ]
+  }
+ ]
+}
