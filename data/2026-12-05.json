@@ -64,6 +64,14 @@
       "runners": 18,
       "result": "14th",
       "comment": "Always towards rear"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 101.0,
+      "next": true
      }
     },
     {
@@ -92,6 +100,13 @@
       "runners": 17,
       "result": "RR",
       "comment": "Refused to race"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 21.0
      }
     }
    ]
@@ -134,6 +149,13 @@
       "runners": 6,
       "result": "6th",
       "comment": "Hung left throughout, prominent, dropped to rear after 3 out, soon pushed along, jumped left 2 out, soon tailed off"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 34.0
      }
     }
    ]
@@ -176,6 +198,13 @@
       "runners": 6,
       "result": "5th",
       "comment": "Always behind"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 67.0
      }
     }
    ]
@@ -218,6 +247,13 @@
       "runners": 25,
       "result": "14th",
       "comment": "Rear of mid-division, no impression from 3 out, never a factor"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 101.0
      }
     }
    ]
@@ -260,6 +296,13 @@
       "runners": 8,
       "result": "6th",
       "comment": "Mid-division, outpaced 3 out, no impression"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 11.0
      }
     }
    ]
@@ -302,6 +345,13 @@
       "runners": 17,
       "result": "12th",
       "comment": "Not always fluent, midfield, ridden and weakened before 4 out"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "lost",
+      "pnl": -0.1,
+      "bank": 9.75,
+      "dec": 29.0
      }
     }
    ]
@@ -344,6 +394,13 @@
       "runners": 9,
       "result": "RO",
       "comment": "Mid-division, blundered 2nd and rider lost irons, not fluent next, soon ran out"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 13.0
      }
     }
    ]
@@ -386,6 +443,13 @@
       "runners": 9,
       "result": "6th",
       "comment": "Went to post early wearing red hood, led, pushed along well over 1f out, headed over 1f out and weakened"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 13.0
      }
     },
     {
@@ -414,6 +478,13 @@
       "runners": 6,
       "result": "3rd",
       "comment": "Prominent, hung left to far side from over 2f out, kept on, held inside final furlong"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 7.0
      }
     }
    ]
@@ -456,6 +527,13 @@
       "runners": 13,
       "result": "1st",
       "comment": "Made all, ridden over 2f out, kept on well when faced sustained challenge on all sides inside final furlong, readily"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 13.0
      }
     }
    ]
@@ -498,6 +576,13 @@
       "runners": 10,
       "result": "10th",
       "comment": "Prominent on outside, weakened over 1f out"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 21.0
      }
     }
    ]
@@ -540,6 +625,13 @@
       "runners": 11,
       "result": "9th",
       "comment": "Slow away, towards rear, switched right 2f out, switched left and trying to close when short of room from over 1f out, eased"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 13.0
      }
     },
     {
@@ -568,6 +660,13 @@
       "runners": 11,
       "result": "5th",
       "comment": "Chased leaders, pushed along well over 2f out, plugged on, no progress"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.0
      }
     },
     {
@@ -596,6 +695,13 @@
       "runners": 9,
       "result": "2nd",
       "comment": "Slowly into stride, mid-division, headway 2f out, edged left and went second 1f out, no impression on winner"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 5.0
      }
     }
    ]
@@ -638,6 +744,13 @@
       "runners": 10,
       "result": "8th",
       "comment": "In touch, outpaced over 2f out, soon weakened"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "lost",
+      "pnl": -0.1,
+      "bank": 9.45,
+      "dec": 13.0
      }
     },
     {
@@ -666,6 +779,13 @@
       "runners": 10,
       "result": "6th",
       "comment": "In touch, closed over 3f out, went second over 2f out, soon led, headed entering final furlong, weakened inside final 110 yards"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "lost",
+      "pnl": -0.1,
+      "bank": 9.45,
+      "dec": 4.33
      }
     },
     {
@@ -694,9 +814,35 @@
       "runners": 13,
       "result": "7th",
       "comment": "Tracked leader, ridden over 2f out, ran on same pace over 1f out"
+     },
+     "bet": {
+      "stake": 0.1,
+      "status": "lost",
+      "pnl": -0.1,
+      "bank": 9.45,
+      "dec": 4.0
      }
     }
    ]
   }
- ]
+ ],
+ "bank": {
+  "start": 9.85,
+  "end": 9.45,
+  "pnl": -0.4,
+  "settled": 4,
+  "wins": 0,
+  "pending": 14,
+  "staked": 0.4,
+  "returned": 0.0,
+  "roi": -100.0,
+  "next_stake": 0.09,
+  "next": {
+   "horse": "In Gusto",
+   "time": "11:37",
+   "meeting": "Navan",
+   "odds": "100/1",
+   "stake": 0.1
+  }
+ }
 }

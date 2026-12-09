@@ -64,6 +64,14 @@
       "runners": 6,
       "result": "5th",
       "comment": "Novicey jumping, held up in rear, ridden and weakened before 2 out"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 51.0,
+      "next": true
      }
     }
    ]
@@ -106,6 +114,13 @@
       "runners": 4,
       "result": "1st",
       "comment": "Held up in third, closed from 4 out, led before 2 out, clear last, easily"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 1.62
      }
     }
    ]
@@ -148,6 +163,13 @@
       "runners": 18,
       "result": "10th",
       "comment": "Mid-division, pushed along towards rear halfway, weakened and completely tailed off"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 101.0
      }
     }
    ]
@@ -190,6 +212,13 @@
       "runners": 12,
       "result": "6th",
       "comment": "Held up in mid-division, some headway after 3 out, no impression, well held 2 out"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "lost",
+      "pnl": -0.09,
+      "bank": 9.36,
+      "dec": 126.0
      }
     }
    ]
@@ -232,9 +261,35 @@
       "runners": 15,
       "result": "10th",
       "comment": "Mid-division, ridden and no impression entering straight, no extra before 2 out"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 201.0
      }
     }
    ]
   }
- ]
+ ],
+ "bank": {
+  "start": 9.45,
+  "end": 9.36,
+  "pnl": -0.09,
+  "settled": 1,
+  "wins": 0,
+  "pending": 4,
+  "staked": 0.09,
+  "returned": 0.0,
+  "roi": -100.0,
+  "next_stake": 0.09,
+  "next": {
+   "horse": "Jubilate",
+   "time": "12:05",
+   "meeting": "Kelso",
+   "odds": "50/1",
+   "stake": 0.09
+  }
+ }
 }

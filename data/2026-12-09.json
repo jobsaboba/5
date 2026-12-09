@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T09:18:38+00:00",
+ "generated": "2026-12-09T13:01:43+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,10 +9,10 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 34,
+  "horses": 30,
   "races": 20,
   "meetings": 5,
-  "doubtful": 2,
+  "doubtful": 1,
   "by_day": {
    "1": 0,
    "2": 3,
@@ -21,8 +21,8 @@
    "5": 4,
    "6": 3,
    "7": 8,
-   "8": 4,
-   "9": 11
+   "8": 2,
+   "9": 9
   }
  },
  "races": [
@@ -64,6 +64,14 @@
       "runners": 9,
       "result": "2nd",
       "comment": "Wore red hood to post, handy in second, pushed along over 2f out, ran on but always held"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 2.75,
+      "next": true
      }
     }
    ]
@@ -106,6 +114,13 @@
       "runners": 12,
       "result": "7th",
       "comment": "Tracked leader, shaken up over 2f out, weakened inside final furlong"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 11.0
      }
     },
     {
@@ -134,6 +149,13 @@
       "runners": 11,
       "result": "11th",
       "comment": "Edged right and bumped start, always towards rar"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 21.0
      }
     }
    ]
@@ -176,6 +198,13 @@
       "runners": 12,
       "result": "4th",
       "comment": "Chased leaders, mid-division after 5 furlongs, ridden and headway 2f out, went fourth over 110yds out, not trouble leaders"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 5.0
      }
     }
    ]
@@ -218,6 +247,13 @@
       "runners": 3,
       "result": "1st",
       "comment": "Chased leader, challenged 3rd, led before next, shaken up to assert before last, easily"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.0
      }
     }
    ]
@@ -260,6 +296,13 @@
       "runners": 13,
       "result": "12th",
       "comment": "Front mid-division, lost position on outer 3f out, soon beaten"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 51.0
      }
     }
    ]
@@ -302,6 +345,13 @@
       "runners": 6,
       "result": "1st",
       "comment": "Held up in rear, in touch with leaders 3 out, ridden and headway to lead 2 out, two lengths clear last, kept on well"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 1.57
      }
     }
    ]
@@ -344,6 +394,13 @@
       "runners": 5,
       "result": "5th",
       "comment": "Prominent on outer, pushed along over 2f out, dropped away well over 1f out"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 9.0
      }
     }
    ]
@@ -386,6 +443,13 @@
       "runners": 9,
       "result": "4th",
       "comment": "Went early to post, prominent, ridden over 2f out, led 1f out, soon headed, kept on inside final furlong"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 9.0
      }
     },
     {
@@ -414,6 +478,13 @@
       "runners": 6,
       "result": "1st",
       "comment": "Tracked leaders on inside, closed over 1f out, led inside final furlong, ran on well"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 4.0
      }
     }
    ]
@@ -456,6 +527,13 @@
       "runners": 14,
       "result": "13th",
       "comment": "Slowly away, always behind, never a factor"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 11.0
      }
     }
    ]
@@ -469,7 +547,7 @@
    "class": "5",
    "age": "3YO plus",
    "going": "Good",
-   "runners_total": 11,
+   "runners_total": 10,
    "settled": false,
    "runners": [
     {
@@ -498,34 +576,13 @@
       "runners": 6,
       "result": "1st",
       "comment": "Towards rear, taken wide to make headway 2 out, hung right and led before last, asserted run-in, won going away"
-     }
-    },
-    {
-     "horse": "Alidam",
-     "trainer": "J Candlish",
-     "jockey": "Mr Jamie Neild",
-     "odds": "3/1",
-     "cloth": 1,
-     "form": "039-021",
-     "days": 8,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-01",
-      "days": 8,
-      "meeting": "Sedgefield",
-      "time": "13:30",
-      "distance": "2m 5f 28y",
-      "race": "Winning Connections Conference Hire Novices' Handicap Chase",
-      "class": "5",
-      "going": "Good (Good to Firm in places)",
-      "odds": "2/1",
-      "pos": 1,
-      "runners": 7,
-      "result": "1st",
-      "comment": "Held up in rear, not fluent 3rd, pushed along after 4th, headway 3 out, chased leader 2 out, ran on well after last, led inside final 110yds, won going away"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 4.5
      }
     }
    ]
@@ -568,6 +625,13 @@
       "runners": 14,
       "result": "8th",
       "comment": "Dwelt and towards rear, ridden 2f out, kept on one pace final furlong"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 9.0
      }
     },
     {
@@ -596,6 +660,13 @@
       "runners": 14,
       "result": "5th",
       "comment": "Mid-division, ridden 2f out, stayed on and closer behind leaders 1f out, kept on one pace final furlong"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 6.0
      }
     },
     {
@@ -624,6 +695,13 @@
       "runners": 14,
       "result": "2nd",
       "comment": "Tracked leaders, 3rd halfway, ridden to challenge 2f out, soon disputed, headed 1f out, kept on same pace"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.75
      }
     }
    ]
@@ -666,6 +744,13 @@
       "runners": 10,
       "result": "3rd",
       "comment": "Midfield, headway over 3f out, ridden over 1f out, plugged on but never able to challenge leaders inside final furlong"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 6.0
      }
     }
    ]
@@ -679,37 +764,9 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard to slow",
-   "runners_total": 14,
+   "runners_total": 13,
    "settled": false,
    "runners": [
-    {
-     "horse": "Knightmare",
-     "trainer": "P D Evans",
-     "jockey": "",
-     "odds": "25/1",
-     "cloth": 11,
-     "form": "255580",
-     "days": 9,
-     "runs_window": 1,
-     "status": "DOUBTFUL",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-11-30",
-      "days": 9,
-      "meeting": "Wolverhampton",
-      "time": "19:30",
-      "distance": "1m 142y",
-      "race": "AWC Season 14 Has Begun Handicap",
-      "class": "6",
-      "going": "Standard",
-      "odds": "25/1",
-      "pos": 10,
-      "runners": 12,
-      "result": "10th",
-      "comment": "Took keen hold, prominent, led over 6f out, headed over 1f out, soon weakened"
-     }
-    },
     {
      "horse": "Mbappe",
      "trainer": "D M Loughnane",
@@ -736,6 +793,13 @@
       "runners": 12,
       "result": "7th",
       "comment": "Chased leaders, ridden over 1f out, weakened inside final furlong"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 17.0
      }
     },
     {
@@ -764,6 +828,13 @@
       "runners": 12,
       "result": "3rd",
       "comment": "Held up towards rear, headway over 1f out, hung left inside final furlong, soon switched right and kept on, went third near finish"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 9.0
      }
     },
     {
@@ -792,6 +863,13 @@
       "runners": 13,
       "result": "1st",
       "comment": "Rear mid-division, smooth headway on inner over 2f out, pushed along over 1f out and pressed leader, led final 110yds, readily"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.0
      }
     }
    ]
@@ -805,7 +883,7 @@
    "class": "",
    "age": "2YO only",
    "going": "Standard",
-   "runners_total": 14,
+   "runners_total": 13,
    "settled": false,
    "runners": [
     {
@@ -834,6 +912,13 @@
       "runners": 12,
       "result": "6th",
       "comment": "Prominent, ridden in 3rd 2f out, soon no impression"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 13.0
      }
     },
     {
@@ -862,6 +947,13 @@
       "runners": 9,
       "result": "9th",
       "comment": "Always towards rear, never a factor"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 34.0
      }
     }
    ]
@@ -904,6 +996,13 @@
       "runners": 14,
       "result": "14th",
       "comment": "Slowly away, always in rear"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 67.0
      }
     },
     {
@@ -932,6 +1031,13 @@
       "runners": 9,
       "result": "7th",
       "comment": "Towards rear, always behind"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 101.0
      }
     }
    ]
@@ -974,6 +1080,13 @@
       "runners": 14,
       "result": "13th",
       "comment": "Always towards rear"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 67.0
      }
     }
    ]
@@ -1016,6 +1129,13 @@
       "runners": 14,
       "result": "10th",
       "comment": "Rear mid-division, pushed along over 2f out, no response"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 101.0
      }
     }
    ]
@@ -1058,6 +1178,13 @@
       "runners": 14,
       "result": "7th",
       "comment": "In rear, ridden in 10th 2f out, kept on one pace final furlong"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 21.0
      }
     },
     {
@@ -1086,6 +1213,13 @@
       "runners": 14,
       "result": "9th",
       "comment": "Mid-division, ridden 2f out, 9th 1f out, no impression"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 26.0
      }
     }
    ]
@@ -1099,7 +1233,7 @@
    "class": "5",
    "age": "3YO plus",
    "going": "Standard to slow",
-   "runners_total": 12,
+   "runners_total": 11,
    "settled": false,
    "runners": [
     {
@@ -1128,34 +1262,13 @@
       "runners": 10,
       "result": "8th",
       "comment": "Took keen hold, led, headed 2f out, weakened entering final furlong"
-     }
-    },
-    {
-     "horse": "Generous Rascal",
-     "trainer": "Dylan Cunha",
-     "jockey": "S M Levey",
-     "odds": "7/2",
-     "cloth": 1,
-     "form": "750271",
-     "days": 9,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-11-30",
-      "days": 9,
-      "meeting": "Kempton",
-      "time": "18:15",
-      "distance": "6f",
-      "race": "Try Unibet's New Improved Acca Boosts Handicap",
-      "class": "6",
-      "going": "Standard / Slow",
-      "odds": "2/1",
-      "pos": 1,
-      "runners": 10,
-      "result": "1st",
-      "comment": "Wore red hood to post, slowly away, mid-division on inner, headway over 2f out, pushed along well over 1f out, led narrowly over 1f out, ran on gamely, always holding on"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 21.0
      }
     }
    ]
@@ -1169,37 +1282,9 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard to slow",
-   "runners_total": 14,
+   "runners_total": 13,
    "settled": false,
    "runners": [
-    {
-     "horse": "Cooramook",
-     "trainer": "D M Loughnane",
-     "jockey": "Hope Regan",
-     "odds": "7/2",
-     "cloth": 1,
-     "form": "220491",
-     "days": 8,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-01",
-      "days": 8,
-      "meeting": "Wolverhampton",
-      "time": "18:45",
-      "distance": "7f 36y",
-      "race": "AWC Finals Day At Newcastle 26th March Handicap (Div 2)",
-      "class": "6",
-      "going": "Standard",
-      "odds": "16/1",
-      "pos": 1,
-      "runners": 9,
-      "result": "1st",
-      "comment": "Pressed leader, led 2f out, hard pressed inside final furlong, held on"
-     }
-    },
     {
      "horse": "Midnight's Dream",
      "trainer": "J Parr",
@@ -1226,6 +1311,13 @@
       "runners": 9,
       "result": "7th",
       "comment": "Took keen hold, held up in touch on outside, effort and pushed along over 2f out, outpaced and no impression over 1f out"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 8.0
      }
     },
     {
@@ -1254,9 +1346,35 @@
       "runners": 10,
       "result": "4th",
       "comment": "Mid-division, pushed along 2f out, stayed on final 110yds, never threatened"
+     },
+     "bet": {
+      "stake": 0.09,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 9.0
      }
     }
    ]
   }
- ]
+ ],
+ "bank": {
+  "start": 8.73,
+  "end": 8.73,
+  "pnl": 0.0,
+  "settled": 0,
+  "wins": 0,
+  "pending": 30,
+  "staked": 0.0,
+  "returned": 0.0,
+  "roi": 0.0,
+  "next_stake": 0.09,
+  "next": {
+   "horse": "Public Affection",
+   "time": "12:24",
+   "meeting": "Lingfield",
+   "odds": "7/4",
+   "stake": 0.09
+  }
+ }
 }
