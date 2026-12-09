@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T13:31:32+00:00",
+ "generated": "2026-12-09T14:01:43+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -170,7 +170,7 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Calshot Spit",
@@ -182,8 +182,8 @@
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-01",
       "days": 8,
@@ -201,9 +201,9 @@
      },
      "bet": {
       "stake": 0.09,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.09,
+      "bank": 8.64,
       "dec": 4.33
      }
     }
@@ -219,20 +219,20 @@
    "age": "4YO plus",
    "going": "Good; home straight: good to soft",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Fortis Et Liber",
      "trainer": "D Skelton",
      "jockey": "Harry Skelton",
-     "odds": "2/1",
+     "odds": "5/2",
      "cloth": 2,
      "form": "2R2721",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-03",
       "days": 6,
@@ -250,10 +250,10 @@
      },
      "bet": {
       "stake": 0.09,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.0
+      "status": "lost",
+      "pnl": -0.09,
+      "bank": 8.55,
+      "dec": 3.5
      }
     }
    ]
@@ -274,7 +274,7 @@
      "horse": "Miss Ayala",
      "trainer": "M D I Usher",
      "jockey": "Tyler Heard",
-     "odds": "50/1",
+     "odds": "200/1",
      "cloth": 11,
      "form": "5-56660",
      "days": 9,
@@ -302,7 +302,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 51.0
+      "dec": 201.0
      }
     }
    ]
@@ -1360,14 +1360,14 @@
  ],
  "bank": {
   "start": 8.73,
-  "end": 8.73,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 8.55,
+  "pnl": -0.18,
+  "settled": 2,
   "wins": 0,
-  "pending": 30,
-  "staked": 0.0,
+  "pending": 28,
+  "staked": 0.18,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.09,
   "next": {
    "horse": "Public Affection",
