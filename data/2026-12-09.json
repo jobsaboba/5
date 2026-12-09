@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T14:01:43+00:00",
+ "generated": "2026-12-09T14:31:45+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -268,7 +268,7 @@
    "age": "3YO only",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Miss Ayala",
@@ -280,8 +280,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-11-30",
       "days": 9,
@@ -299,9 +299,9 @@
      },
      "bet": {
       "stake": 0.09,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.09,
+      "bank": 8.46,
       "dec": 201.0
      }
     }
@@ -347,7 +347,7 @@
       "comment": "Held up in rear, in touch with leaders 3 out, ridden and headway to lead 2 out, two lengths clear last, kept on well"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -396,7 +396,7 @@
       "comment": "Prominent on outer, pushed along over 2f out, dropped away well over 1f out"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -445,7 +445,7 @@
       "comment": "Went early to post, prominent, ridden over 2f out, led 1f out, soon headed, kept on inside final furlong"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -480,7 +480,7 @@
       "comment": "Tracked leaders on inside, closed over 1f out, led inside final furlong, ran on well"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -529,7 +529,7 @@
       "comment": "Slowly away, always behind, never a factor"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -578,7 +578,7 @@
       "comment": "Towards rear, taken wide to make headway 2 out, hung right and led before last, asserted run-in, won going away"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -627,7 +627,7 @@
       "comment": "Dwelt and towards rear, ridden 2f out, kept on one pace final furlong"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -662,7 +662,7 @@
       "comment": "Mid-division, ridden 2f out, stayed on and closer behind leaders 1f out, kept on one pace final furlong"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -697,7 +697,7 @@
       "comment": "Tracked leaders, 3rd halfway, ridden to challenge 2f out, soon disputed, headed 1f out, kept on same pace"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -746,7 +746,7 @@
       "comment": "Midfield, headway over 3f out, ridden over 1f out, plugged on but never able to challenge leaders inside final furlong"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -795,7 +795,7 @@
       "comment": "Chased leaders, ridden over 1f out, weakened inside final furlong"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -830,7 +830,7 @@
       "comment": "Held up towards rear, headway over 1f out, hung left inside final furlong, soon switched right and kept on, went third near finish"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -865,7 +865,7 @@
       "comment": "Rear mid-division, smooth headway on inner over 2f out, pushed along over 1f out and pressed leader, led final 110yds, readily"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -914,7 +914,7 @@
       "comment": "Prominent, ridden in 3rd 2f out, soon no impression"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -949,7 +949,7 @@
       "comment": "Always towards rear, never a factor"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -998,7 +998,7 @@
       "comment": "Slowly away, always in rear"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1033,7 +1033,7 @@
       "comment": "Towards rear, always behind"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1082,7 +1082,7 @@
       "comment": "Always towards rear"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1131,7 +1131,7 @@
       "comment": "Rear mid-division, pushed along over 2f out, no response"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1180,7 +1180,7 @@
       "comment": "In rear, ridden in 10th 2f out, kept on one pace final furlong"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1215,7 +1215,7 @@
       "comment": "Mid-division, ridden 2f out, 9th 1f out, no impression"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1264,7 +1264,7 @@
       "comment": "Took keen hold, led, headed 2f out, weakened entering final furlong"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1313,7 +1313,7 @@
       "comment": "Took keen hold, held up in touch on outside, effort and pushed along over 2f out, outpaced and no impression over 1f out"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1348,7 +1348,7 @@
       "comment": "Mid-division, pushed along 2f out, stayed on final 110yds, never threatened"
      },
      "bet": {
-      "stake": 0.09,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1360,15 +1360,15 @@
  ],
  "bank": {
   "start": 8.73,
-  "end": 8.55,
-  "pnl": -0.18,
-  "settled": 2,
+  "end": 8.46,
+  "pnl": -0.27,
+  "settled": 3,
   "wins": 0,
-  "pending": 28,
-  "staked": 0.18,
+  "pending": 27,
+  "staked": 0.27,
   "returned": 0.0,
   "roi": -100.0,
-  "next_stake": 0.09,
+  "next_stake": 0.08,
   "next": {
    "horse": "Public Affection",
    "time": "12:24",
