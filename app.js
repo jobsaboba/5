@@ -166,8 +166,7 @@ function runnerHtml(runner) {
 function raceHtml(race) {
   const country = race.country
     ? `<span class="country ${race.country === "IRE" ? "ire" : ""}">${esc(race.country)}</span>` : "";
-  const meta = [race.distance, race.class ? `Cl ${race.class}` : "",
-    race.runners_total ? `${race.runners_total} runners` : ""]
+  const meta = [race.distance, race.class ? `Cl ${race.class}` : ""]
     .filter(Boolean).join(" · ");
   const sub = [`${race.runners.length} of ${race.runners_total || "?"} runners`,
     race.going].filter(Boolean).map(esc).join(" · ");
