@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T19:02:02+00:00",
+ "generated": "2026-12-09T20:02:01+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1282,7 +1282,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard to slow",
-   "runners_total": 12,
+   "runners_total": 11,
    "settled": false,
    "runners": [
     {
