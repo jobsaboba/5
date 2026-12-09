@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T15:32:06+00:00",
+ "generated": "2026-12-09T18:02:12+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -765,20 +765,20 @@
    "age": "3YO plus",
    "going": "Standard to slow",
    "runners_total": 13,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Mbappe",
      "trainer": "D M Loughnane",
      "jockey": "Billy Loughnane",
-     "odds": "16/1",
+     "odds": "3/1",
      "cloth": 9,
      "form": "657047",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-11-30",
       "days": 9,
@@ -796,24 +796,24 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 17.0
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.98,
+      "dec": 4.0
      }
     },
     {
      "horse": "Mooretown Lad",
      "trainer": "A Wintle",
      "jockey": "Finley Marsh",
-     "odds": "8/1",
+     "odds": "7/1",
      "cloth": 12,
      "form": "275023",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-11-30",
       "days": 9,
@@ -831,24 +831,24 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.98,
+      "dec": 8.0
      }
     },
     {
      "horse": "Superstorm",
      "trainer": "Hayley Burton",
      "jockey": "Marco Ghiani",
-     "odds": "2/1",
+     "odds": "7/2",
      "cloth": 1,
      "form": "124691",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-11-30",
       "days": 9,
@@ -866,10 +866,10 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.0
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.98,
+      "dec": 4.5
      }
     }
    ]
@@ -884,20 +884,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 13,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "James Anthony",
      "trainer": "D Commins",
      "jockey": "Adam Browne-Souza",
-     "odds": "12/1",
+     "odds": "7/1",
      "cloth": 4,
      "form": "086",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 11,
+     "result": "11th",
      "last_run": {
       "date": "2026-12-02",
       "days": 7,
@@ -915,10 +915,10 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 13.0
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.82,
+      "dec": 8.0
      }
     },
     {
@@ -931,8 +931,8 @@
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-02",
       "days": 7,
@@ -950,9 +950,9 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.82,
       "dec": 34.0
      }
     }
@@ -1282,7 +1282,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard to slow",
-   "runners_total": 13,
+   "runners_total": 12,
    "settled": false,
    "runners": [
     {
@@ -1360,12 +1360,12 @@
  ],
  "bank": {
   "start": 8.73,
-  "end": 8.22,
-  "pnl": -0.51,
-  "settled": 6,
+  "end": 7.82,
+  "pnl": -0.91,
+  "settled": 11,
   "wins": 0,
-  "pending": 24,
-  "staked": 0.51,
+  "pending": 19,
+  "staked": 0.91,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.08,
