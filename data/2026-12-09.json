@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T20:02:01+00:00",
+ "generated": "2026-12-09T20:32:09+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1234,20 +1234,20 @@
    "age": "3YO plus",
    "going": "Standard to slow",
    "runners_total": 11,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Jackabi",
      "trainer": "M Comley",
      "jockey": "Alfie Redman",
-     "odds": "20/1",
+     "odds": "100/1",
      "cloth": 11,
      "form": "514908",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 11,
+     "result": "11th",
      "last_run": {
       "date": "2026-12-02",
       "days": 7,
@@ -1265,10 +1265,10 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 21.0
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.66,
+      "dec": 101.0
      }
     }
    ]
@@ -1288,7 +1288,7 @@
     {
      "horse": "Midnight's Dream",
      "trainer": "J Parr",
-     "jockey": "Billy Loughnane",
+     "jockey": "Daniel Muscutt",
      "odds": "7/1",
      "cloth": 2,
      "form": "351127",
@@ -1360,12 +1360,12 @@
  ],
  "bank": {
   "start": 8.73,
-  "end": 7.74,
-  "pnl": -0.99,
-  "settled": 12,
+  "end": 7.66,
+  "pnl": -1.07,
+  "settled": 13,
   "wins": 0,
-  "pending": 18,
-  "staked": 0.99,
+  "pending": 17,
+  "staked": 1.07,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.08,
