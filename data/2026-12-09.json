@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-09",
- "generated": "2026-12-09T15:01:49+00:00",
+ "generated": "2026-12-09T15:32:06+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -415,7 +415,7 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Seven Questions",
@@ -427,8 +427,8 @@
      "days": 2,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-07",
       "days": 2,
@@ -446,9 +446,9 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 8.3,
       "dec": 5.5
      }
     },
@@ -462,8 +462,8 @@
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-03",
       "days": 6,
@@ -481,9 +481,9 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 8.3,
       "dec": 5.0
      }
     }
@@ -548,7 +548,7 @@
    "age": "3YO plus",
    "going": "Good",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Masterminding",
@@ -560,8 +560,8 @@
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-02",
       "days": 7,
@@ -579,9 +579,9 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 8.22,
       "dec": 4.5
      }
     }
@@ -1360,12 +1360,12 @@
  ],
  "bank": {
   "start": 8.73,
-  "end": 8.46,
-  "pnl": -0.27,
-  "settled": 3,
+  "end": 8.22,
+  "pnl": -0.51,
+  "settled": 6,
   "wins": 0,
-  "pending": 27,
-  "staked": 0.27,
+  "pending": 24,
+  "staked": 0.51,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.08,
