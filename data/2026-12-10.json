@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-10",
- "generated": "2026-12-10T13:31:45+00:00",
+ "generated": "2026-12-10T14:31:36+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -184,20 +184,20 @@
    "age": "3YO plus",
    "going": "Good to firm-good in places",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Ellerton",
      "trainer": "J Tizzard",
      "jockey": "Lorcan Williams",
-     "odds": "6/1",
+     "odds": "10/3",
      "cloth": 7,
      "form": "2P1233",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-03",
       "days": 7,
@@ -215,24 +215,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.0
+      "status": "won",
+      "pnl": 0.23,
+      "bank": 7.52,
+      "dec": 4.33
      }
     },
     {
      "horse": "Lightning Flash",
      "trainer": "N & W Twiston-Davies",
      "jockey": "Amber Jackson-Fennell",
-     "odds": "15/8",
+     "odds": "9/4",
      "cloth": 4,
      "form": "3-34161",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-03",
       "days": 7,
@@ -250,10 +250,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.88
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 7.52,
+      "dec": 3.25
      }
     }
    ]
@@ -268,20 +268,20 @@
    "age": "3YO plus",
    "going": "Good-good to soft in places",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Evaluation",
      "trainer": "A Nicol",
      "jockey": "B S Hughes",
-     "odds": "9/4",
+     "odds": "1/1",
      "cloth": 2,
      "form": "324-232",
      "days": 4,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-06",
       "days": 4,
@@ -298,11 +298,11 @@
       "comment": "Mid-division, closer after omitted 3 out, went second between final 2 flights, strongly pressed leader run-in and every chance, beaten on nod"
      },
      "bet": {
-      "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.25
+      "stake": 0.08,
+      "status": "won",
+      "pnl": 0.08,
+      "bank": 7.6,
+      "dec": 2.0
      }
     }
    ]
@@ -347,7 +347,7 @@
       "comment": "Towards rear, headway to chase leaders 3 out, ridden to lead before 2 out, soon in command and pushed clear before last, eased run-in, comfortably"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -396,7 +396,7 @@
       "comment": "Held up in third after 1st, not fluent 4 out, chased winner from 3 out, mistake 2 out, held when mistake last"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -431,7 +431,7 @@
       "comment": "Wore hood to start, led, hit 3rd, ridden when headed last, rallied run-in, kept on but always held by winner towards finish"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -480,7 +480,7 @@
       "comment": "In touch behind leaders, effort over 2f out, third and outpaced over 1f out, no extra inside final furlong"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -529,7 +529,7 @@
       "comment": "Prominent, went second inside final furlong, ran on towards finish, just held"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -578,7 +578,7 @@
       "comment": "In rear, pushed along halfway, never involved"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -613,7 +613,7 @@
       "comment": "Dwelt, chased leaders, pushed along well over 2f out and dropped away"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -662,7 +662,7 @@
       "comment": "Mid-division, pushed along and weakened 2f out"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -711,7 +711,7 @@
       "comment": "Raced in fourth, ridden over 2f out, ran on same pace inside final furlong"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -760,7 +760,7 @@
       "comment": "Went early to post, shaken up over 1f out, headway to lead inside final furlong, kept on towards finish, readily"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -795,7 +795,7 @@
       "comment": "Chased leaders, pushed along over 2f out, stayed on, not pace to challenge"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.08,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -807,15 +807,15 @@
  ],
  "bank": {
   "start": 7.5,
-  "end": 7.36,
-  "pnl": -0.14,
-  "settled": 2,
-  "wins": 0,
-  "pending": 15,
-  "staked": 0.14,
-  "returned": 0.0,
-  "roi": -100.0,
-  "next_stake": 0.07,
+  "end": 7.6,
+  "pnl": 0.1,
+  "settled": 5,
+  "wins": 2,
+  "pending": 12,
+  "staked": 0.36,
+  "returned": 0.46,
+  "roi": 27.8,
+  "next_stake": 0.08,
   "next": {
    "horse": "Crest of Arms",
    "time": "13:35",
