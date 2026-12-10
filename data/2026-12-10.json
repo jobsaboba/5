@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-10",
- "generated": "2026-12-10T17:01:26+00:00",
+ "generated": "2026-12-10T17:31:36+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -499,20 +499,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 11,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Pride's Queen",
      "trainer": "M Botti",
      "jockey": "H Crouch",
-     "odds": "4/1",
+     "odds": "12/1",
      "cloth": 6,
      "form": "053252",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-01",
       "days": 9,
@@ -530,10 +530,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 7.22,
+      "dec": 13.0
      }
     }
    ]
@@ -807,14 +807,14 @@
  ],
  "bank": {
   "start": 7.5,
-  "end": 7.29,
-  "pnl": -0.21,
-  "settled": 9,
+  "end": 7.22,
+  "pnl": -0.28,
+  "settled": 10,
   "wins": 2,
-  "pending": 8,
-  "staked": 0.67,
+  "pending": 7,
+  "staked": 0.74,
   "returned": 0.46,
-  "roi": -31.3,
+  "roi": -37.8,
   "next_stake": 0.07,
   "next": {
    "horse": "Crest of Arms",
