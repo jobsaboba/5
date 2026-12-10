@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-10",
- "generated": "2026-12-10T13:01:56+00:00",
+ "generated": "2026-12-10T13:31:45+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -85,20 +85,20 @@
    "age": "4YO plus",
    "going": "Good to firm-good in places",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Finisk Wings",
      "trainer": "J D Frost",
      "jockey": "Rex Dingle",
-     "odds": "66/1",
+     "odds": "125/1",
      "cloth": 1,
      "form": "FPF/0",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-04",
       "days": 6,
@@ -116,11 +116,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 67.0,
-      "next": true
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 7.36,
+      "dec": 126.0
      }
     }
    ]
@@ -169,7 +168,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 1.91
+      "dec": 1.91,
+      "next": true
      }
     }
    ]
@@ -807,20 +807,20 @@
  ],
  "bank": {
   "start": 7.5,
-  "end": 7.43,
-  "pnl": -0.07,
-  "settled": 1,
+  "end": 7.36,
+  "pnl": -0.14,
+  "settled": 2,
   "wins": 0,
-  "pending": 16,
-  "staked": 0.07,
+  "pending": 15,
+  "staked": 0.14,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.07,
   "next": {
-   "horse": "Finisk Wings",
-   "time": "13:05",
+   "horse": "Crest of Arms",
+   "time": "13:35",
    "meeting": "Taunton",
-   "odds": "66/1",
+   "odds": "10/11",
    "stake": 0.07
   }
  }
