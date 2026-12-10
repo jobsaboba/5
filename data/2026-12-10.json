@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-10",
- "generated": "2026-12-10T15:31:54+00:00",
+ "generated": "2026-12-10T17:01:26+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -450,20 +450,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Raider",
      "trainer": "G Boughey",
      "jockey": "Mr Jack Loughnane",
-     "odds": "3/1",
+     "odds": "4/1",
      "cloth": 2,
      "form": "5883",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-03",
       "days": 7,
@@ -481,10 +481,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 7.29,
+      "dec": 5.0
      }
     }
    ]
@@ -807,14 +807,14 @@
  ],
  "bank": {
   "start": 7.5,
-  "end": 7.36,
-  "pnl": -0.14,
-  "settled": 8,
+  "end": 7.29,
+  "pnl": -0.21,
+  "settled": 9,
   "wins": 2,
-  "pending": 9,
-  "staked": 0.6,
+  "pending": 8,
+  "staked": 0.67,
   "returned": 0.46,
-  "roi": -23.3,
+  "roi": -31.3,
   "next_stake": 0.07,
   "next": {
    "horse": "Crest of Arms",
