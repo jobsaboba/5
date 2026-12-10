@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-10",
- "generated": "2026-12-10T17:31:36+00:00",
+ "generated": "2026-12-10T19:02:04+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -548,20 +548,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 11,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Ice River",
      "trainer": "James Horton",
      "jockey": "George Wood",
-     "odds": "25/1",
+     "odds": "20/1",
      "cloth": 7,
      "form": "5",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-01",
       "days": 9,
@@ -579,24 +579,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 26.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 7.08,
+      "dec": 21.0
      }
     },
     {
      "horse": "Joseph Banks",
      "trainer": "E A L Dunlop",
      "jockey": "L Morris",
-     "odds": "100/1",
+     "odds": "250/1",
      "cloth": 3,
      "form": "05",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 9,
+     "result": "9th",
      "last_run": {
       "date": "2026-12-01",
       "days": 9,
@@ -614,10 +614,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 101.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 7.08,
+      "dec": 251.0
      }
     }
    ]
@@ -807,14 +807,14 @@
  ],
  "bank": {
   "start": 7.5,
-  "end": 7.22,
-  "pnl": -0.28,
-  "settled": 10,
+  "end": 7.08,
+  "pnl": -0.42,
+  "settled": 12,
   "wins": 2,
-  "pending": 7,
-  "staked": 0.74,
+  "pending": 5,
+  "staked": 0.88,
   "returned": 0.46,
-  "roi": -37.8,
+  "roi": -47.7,
   "next_stake": 0.07,
   "next": {
    "horse": "Crest of Arms",
