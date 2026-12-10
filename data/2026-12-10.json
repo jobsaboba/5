@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-10",
- "generated": "2026-12-10T07:05:07+00:00",
+ "generated": "2026-12-10T13:01:56+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -36,20 +36,20 @@
    "age": "3YO only",
    "going": "Good to firm-good in places",
    "runners_total": 4,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Poppy's Mist",
      "trainer": "Tim Vaughan",
      "jockey": "Sean Houlihan",
-     "odds": "25/1",
+     "odds": "80/1",
      "cloth": 4,
      "form": "7U",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-03",
       "days": 7,
@@ -67,11 +67,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 26.0,
-      "next": true
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 7.43,
+      "dec": 81.0
      }
     }
    ]
@@ -120,7 +119,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 67.0
+      "dec": 67.0,
+      "next": true
      }
     }
    ]
@@ -498,7 +498,7 @@
    "class": "6",
    "age": "2YO only",
    "going": "Standard",
-   "runners_total": 13,
+   "runners_total": 11,
    "settled": false,
    "runners": [
     {
@@ -807,20 +807,20 @@
  ],
  "bank": {
   "start": 7.5,
-  "end": 7.5,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 7.43,
+  "pnl": -0.07,
+  "settled": 1,
   "wins": 0,
-  "pending": 17,
-  "staked": 0.0,
+  "pending": 16,
+  "staked": 0.07,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.07,
   "next": {
-   "horse": "Poppy's Mist",
-   "time": "12:35",
+   "horse": "Finisk Wings",
+   "time": "13:05",
    "meeting": "Taunton",
-   "odds": "25/1",
+   "odds": "66/1",
    "stake": 0.07
   }
  }
