@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-10",
- "generated": "2026-12-10T15:02:20+00:00",
+ "generated": "2026-12-10T15:31:54+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -366,20 +366,20 @@
    "age": "3YO plus",
    "going": "Good to firm-good in places",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Rhythm Of Life",
      "trainer": "Nick Scholfield",
      "jockey": "Harry Reed",
-     "odds": "6/1",
+     "odds": "11/1",
      "cloth": 3,
      "form": "344442",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-03",
       "days": 7,
@@ -397,24 +397,24 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.0
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.36,
+      "dec": 12.0
      }
     },
     {
      "horse": "Yanka Blue",
      "trainer": "B J Murphy",
      "jockey": "R T Dunne",
-     "odds": "7/1",
+     "odds": "7/2",
      "cloth": 7,
      "form": "443942",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-02",
       "days": 8,
@@ -432,10 +432,10 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 8.0
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.36,
+      "dec": 4.5
      }
     }
    ]
@@ -480,7 +480,7 @@
       "comment": "In touch behind leaders, effort over 2f out, third and outpaced over 1f out, no extra inside final furlong"
      },
      "bet": {
-      "stake": 0.08,
+      "stake": 0.07,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -529,7 +529,7 @@
       "comment": "Prominent, went second inside final furlong, ran on towards finish, just held"
      },
      "bet": {
-      "stake": 0.08,
+      "stake": 0.07,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -578,7 +578,7 @@
       "comment": "In rear, pushed along halfway, never involved"
      },
      "bet": {
-      "stake": 0.08,
+      "stake": 0.07,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -613,7 +613,7 @@
       "comment": "Dwelt, chased leaders, pushed along well over 2f out and dropped away"
      },
      "bet": {
-      "stake": 0.08,
+      "stake": 0.07,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -662,7 +662,7 @@
       "comment": "Mid-division, pushed along and weakened 2f out"
      },
      "bet": {
-      "stake": 0.08,
+      "stake": 0.07,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -711,7 +711,7 @@
       "comment": "Raced in fourth, ridden over 2f out, ran on same pace inside final furlong"
      },
      "bet": {
-      "stake": 0.08,
+      "stake": 0.07,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -760,7 +760,7 @@
       "comment": "Went early to post, shaken up over 1f out, headway to lead inside final furlong, kept on towards finish, readily"
      },
      "bet": {
-      "stake": 0.08,
+      "stake": 0.07,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -795,7 +795,7 @@
       "comment": "Chased leaders, pushed along over 2f out, stayed on, not pace to challenge"
      },
      "bet": {
-      "stake": 0.08,
+      "stake": 0.07,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -807,15 +807,15 @@
  ],
  "bank": {
   "start": 7.5,
-  "end": 7.52,
-  "pnl": 0.02,
-  "settled": 6,
+  "end": 7.36,
+  "pnl": -0.14,
+  "settled": 8,
   "wins": 2,
-  "pending": 11,
-  "staked": 0.44,
+  "pending": 9,
+  "staked": 0.6,
   "returned": 0.46,
-  "roi": 4.5,
-  "next_stake": 0.08,
+  "roi": -23.3,
+  "next_stake": 0.07,
   "next": {
    "horse": "Crest of Arms",
    "time": "13:35",
