@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-10",
- "generated": "2026-12-10T14:31:36+00:00",
+ "generated": "2026-12-10T15:02:20+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -317,20 +317,20 @@
    "age": "3YO plus",
    "going": "Good to firm-good in places",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Black Dakota",
      "trainer": "Daisy Hitchins",
      "jockey": "Robbie David",
-     "odds": "11/8",
+     "odds": "3/1",
      "cloth": 1,
      "form": "643521",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-03",
       "days": 7,
@@ -348,10 +348,10 @@
      },
      "bet": {
       "stake": 0.08,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.38
+      "status": "lost",
+      "pnl": -0.08,
+      "bank": 7.52,
+      "dec": 4.0
      }
     }
    ]
@@ -807,14 +807,14 @@
  ],
  "bank": {
   "start": 7.5,
-  "end": 7.6,
-  "pnl": 0.1,
-  "settled": 5,
+  "end": 7.52,
+  "pnl": 0.02,
+  "settled": 6,
   "wins": 2,
-  "pending": 12,
-  "staked": 0.36,
+  "pending": 11,
+  "staked": 0.44,
   "returned": 0.46,
-  "roi": 27.8,
+  "roi": 4.5,
   "next_stake": 0.08,
   "next": {
    "horse": "Crest of Arms",
