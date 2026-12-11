@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-11",
- "generated": "2026-12-11T20:31:23+00:00",
+ "generated": "2026-12-11T21:01:17+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1752,7 +1752,7 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Brother Dave",
@@ -1764,8 +1764,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-02",
       "days": 9,
@@ -1783,9 +1783,9 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.72,
       "dec": 21.0
      }
     },
@@ -1793,14 +1793,14 @@
      "horse": "Mickey Mongoose",
      "trainer": "Olly Williams",
      "jockey": "D Fentiman",
-     "odds": "10/1",
+     "odds": "12/1",
      "cloth": 12,
      "form": "064463",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-02",
       "days": 9,
@@ -1818,24 +1818,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.72,
+      "dec": 13.0
      }
     },
     {
      "horse": "Shaw Park",
      "trainer": "S Dixon",
      "jockey": "K T O'Neill",
-     "odds": "20/1",
+     "odds": "4/1",
      "cloth": 5,
      "form": "323489",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-02",
       "days": 9,
@@ -1853,10 +1853,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 21.0
+      "status": "won",
+      "pnl": 0.28,
+      "bank": 6.72,
+      "dec": 5.0
      }
     }
    ]
@@ -1864,14 +1864,14 @@
  ],
  "bank": {
   "start": 6.8,
-  "end": 6.58,
-  "pnl": -0.22,
-  "settled": 15,
-  "wins": 3,
-  "pending": 31,
-  "staked": 1.05,
-  "returned": 0.83,
-  "roi": -21.0,
+  "end": 6.72,
+  "pnl": -0.08,
+  "settled": 18,
+  "wins": 4,
+  "pending": 28,
+  "staked": 1.26,
+  "returned": 1.18,
+  "roi": -6.3,
   "next_stake": 0.07,
   "next": {
    "horse": "Built By Rossies",
