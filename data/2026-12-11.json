@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-11",
- "generated": "2026-12-11T07:05:08+00:00",
+ "generated": "2026-12-11T13:01:26+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,7 +9,7 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 48,
+  "horses": 46,
   "races": 16,
   "meetings": 4,
   "doubtful": 0,
@@ -20,8 +20,8 @@
    "4": 2,
    "5": 0,
    "6": 1,
-   "7": 18,
-   "8": 7,
+   "7": 17,
+   "8": 6,
    "9": 16
   }
  },
@@ -918,7 +918,7 @@
    "class": "6",
    "age": "4YO plus",
    "going": "Standard",
-   "runners_total": 14,
+   "runners_total": 12,
    "settled": false,
    "runners": [
     {
@@ -1059,41 +1059,6 @@
       "pnl": null,
       "bank": null,
       "dec": 9.0
-     }
-    },
-    {
-     "horse": "Mythical Isle",
-     "trainer": "P Morris",
-     "jockey": "Rhys Elliott",
-     "odds": "5/1",
-     "cloth": 8,
-     "form": "623212",
-     "days": 8,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-03",
-      "days": 8,
-      "meeting": "Southwell",
-      "time": "18:30",
-      "distance": "1m 13y",
-      "race": "AWC Season 14 Has Begun Handicap (Div 1)",
-      "class": "6",
-      "going": "Standard",
-      "odds": "13/8",
-      "pos": 2,
-      "runners": 10,
-      "result": "2nd",
-      "comment": "Towards rear, shaken up over 2f out, soon kept on, headway to lead inside final furlong, soon pressed, headed inside final 110yds, no extra"
-     },
-     "bet": {
-      "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
      }
     }
    ]
@@ -1786,44 +1751,9 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 13,
+   "runners_total": 10,
    "settled": false,
    "runners": [
-    {
-     "horse": "Habrdi",
-     "trainer": "Mrs R Carr",
-     "jockey": "J P Sullivan",
-     "odds": "3/1",
-     "cloth": 4,
-     "form": "623422",
-     "days": 7,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-04",
-      "days": 7,
-      "meeting": "Newcastle",
-      "time": "18:45",
-      "distance": "6f",
-      "race": "Midnite Built Different Handicap",
-      "class": "6",
-      "going": "Standard",
-      "odds": "5/1",
-      "pos": 2,
-      "runners": 13,
-      "result": "2nd",
-      "comment": "Wore hood to post, towards rear, ridden over 2f out, kept on strongly inside final furlong, took second close home, held by winner"
-     },
-     "bet": {
-      "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
-     }
-    },
     {
      "horse": "Brother Dave",
      "trainer": "Mrs R Carr",
@@ -1938,7 +1868,7 @@
   "pnl": 0.0,
   "settled": 0,
   "wins": 0,
-  "pending": 48,
+  "pending": 46,
   "staked": 0.0,
   "returned": 0.0,
   "roi": 0.0,
