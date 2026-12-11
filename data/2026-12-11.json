@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-11",
- "generated": "2026-12-11T14:01:38+00:00",
+ "generated": "2026-12-11T17:31:27+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -219,7 +219,7 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Solid Bond",
@@ -231,8 +231,8 @@
      "days": 4,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 9,
+     "result": "9th",
      "last_run": {
       "date": "2026-12-07",
       "days": 4,
@@ -250,9 +250,9 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.91,
       "dec": 8.0
      }
     },
@@ -260,14 +260,14 @@
      "horse": "Until Dawn",
      "trainer": "A D Brown",
      "jockey": "T Eaves",
-     "odds": "14/1",
+     "odds": "17/2",
      "cloth": 6,
      "form": "736778",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-04",
       "days": 7,
@@ -285,24 +285,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.91,
+      "dec": 9.5
      }
     },
     {
      "horse": "Popular Dream",
      "trainer": "D Shaw",
      "jockey": "Joanna Mason",
-     "odds": "12/1",
+     "odds": "4/1",
      "cloth": 1,
      "form": "945157",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-03",
       "days": 8,
@@ -320,24 +320,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 13.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.91,
+      "dec": 5.0
      }
     },
     {
      "horse": "Teardrops",
      "trainer": "A W Carroll",
      "jockey": "Darragh O'Sullivan",
-     "odds": "9/2",
+     "odds": "13/2",
      "cloth": 3,
      "form": "000331",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-02",
       "days": 9,
@@ -355,10 +355,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.5
+      "status": "won",
+      "pnl": 0.46,
+      "bank": 6.91,
+      "dec": 7.5
      }
     }
    ]
@@ -1864,14 +1864,14 @@
  ],
  "bank": {
   "start": 6.8,
-  "end": 6.66,
-  "pnl": -0.14,
-  "settled": 2,
-  "wins": 0,
-  "pending": 44,
-  "staked": 0.14,
-  "returned": 0.0,
-  "roi": -100.0,
+  "end": 6.91,
+  "pnl": 0.11,
+  "settled": 6,
+  "wins": 1,
+  "pending": 40,
+  "staked": 0.42,
+  "returned": 0.53,
+  "roi": 26.2,
   "next_stake": 0.07,
   "next": {
    "horse": "Built By Rossies",
