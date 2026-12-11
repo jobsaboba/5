@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-11",
- "generated": "2026-12-11T17:31:27+00:00",
+ "generated": "2026-12-11T19:01:20+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -919,20 +919,20 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Sovereign Class",
      "trainer": "Grant Tuer",
      "jockey": "Laura Pearson",
-     "odds": "14/1",
+     "odds": "18/1",
      "cloth": 13,
      "form": "006265",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 10,
+     "result": "10th",
      "last_run": {
       "date": "2026-12-04",
       "days": 7,
@@ -950,24 +950,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.79,
+      "dec": 19.0
      }
     },
     {
      "horse": "Spent All Me Money",
      "trainer": "H Palmer",
      "jockey": "H Crouch",
-     "odds": "9/2",
+     "odds": "5/4",
      "cloth": 9,
      "form": "000302",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-04",
       "days": 7,
@@ -985,10 +985,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.5
+      "status": "won",
+      "pnl": 0.09,
+      "bank": 6.79,
+      "dec": 2.25
      }
     },
     {
@@ -1001,8 +1001,8 @@
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-03",
       "days": 8,
@@ -1020,9 +1020,9 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.79,
       "dec": 5.0
      }
     },
@@ -1030,14 +1030,14 @@
      "horse": "King Of York",
      "trainer": "S Dixon",
      "jockey": "K T O'Neill",
-     "odds": "8/1",
+     "odds": "22/1",
      "cloth": 1,
      "form": "089671",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-03",
       "days": 8,
@@ -1055,10 +1055,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.79,
+      "dec": 23.0
      }
     }
    ]
@@ -1073,20 +1073,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 14,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Tumbling Tammy",
      "trainer": "P Magee",
      "jockey": "Julian Pietropaolo",
-     "odds": "100/1",
+     "odds": "200/1",
      "cloth": 14,
      "form": "0",
      "days": 2,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 14,
+     "result": "14th",
      "last_run": {
       "date": "2026-12-09",
       "days": 2,
@@ -1104,10 +1104,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 101.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.72,
+      "dec": 201.0
      }
     }
    ]
@@ -1864,14 +1864,14 @@
  ],
  "bank": {
   "start": 6.8,
-  "end": 6.91,
-  "pnl": 0.11,
-  "settled": 6,
-  "wins": 1,
-  "pending": 40,
-  "staked": 0.42,
-  "returned": 0.53,
-  "roi": 26.2,
+  "end": 6.72,
+  "pnl": -0.08,
+  "settled": 11,
+  "wins": 2,
+  "pending": 35,
+  "staked": 0.77,
+  "returned": 0.69,
+  "roi": -10.4,
   "next_stake": 0.07,
   "next": {
    "horse": "Built By Rossies",
