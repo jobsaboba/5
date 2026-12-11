@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-11",
- "generated": "2026-12-11T13:01:26+00:00",
+ "generated": "2026-12-11T14:01:38+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -86,20 +86,20 @@
    "age": "4YO plus",
    "going": "Hurdle: good to soft-good in places; chase: good to soft-soft in places",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Major Fortune",
      "trainer": "D Skelton",
      "jockey": "C J Todd",
-     "odds": "11/8",
+     "odds": "5/2",
      "cloth": 2,
      "form": "221-331",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-05",
       "days": 6,
@@ -117,24 +117,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.38
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.66,
+      "dec": 3.5
      }
     },
     {
      "horse": "In The Trenches",
      "trainer": "J Candlish",
      "jockey": "Sean Quinlan",
-     "odds": "6/1",
+     "odds": "33/1",
      "cloth": 8,
      "form": "47122U",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
      "pos": 0,
-     "result": "",
+     "result": "PU",
      "last_run": {
       "date": "2026-12-02",
       "days": 9,
@@ -152,10 +152,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.66,
+      "dec": 34.0
      }
     }
    ]
@@ -1864,14 +1864,14 @@
  ],
  "bank": {
   "start": 6.8,
-  "end": 6.8,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 6.66,
+  "pnl": -0.14,
+  "settled": 2,
   "wins": 0,
-  "pending": 46,
-  "staked": 0.0,
+  "pending": 44,
+  "staked": 0.14,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.07,
   "next": {
    "horse": "Built By Rossies",
