@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-12",
- "generated": "2026-12-12T17:31:48+00:00",
+ "generated": "2026-12-12T18:01:41+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -821,20 +821,20 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Intervention",
      "trainer": "M Appleby",
      "jockey": "Ashley Lewis",
-     "odds": "7/4",
+     "odds": "11/8",
      "cloth": 1,
      "form": "012713",
      "days": 3,
      "runs_window": 2,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-09",
       "days": 3,
@@ -852,24 +852,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.75
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.83,
+      "dec": 2.38
      }
     },
     {
      "horse": "Tactical Plan",
      "trainer": "Martin Dunne",
      "jockey": "Alice Bond",
-     "odds": "6/1",
+     "odds": "9/1",
      "cloth": 8,
      "form": "085444",
      "days": 3,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-09",
       "days": 3,
@@ -887,24 +887,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.83,
+      "dec": 10.0
      }
     },
     {
      "horse": "Wish This",
      "trainer": "A D Brown",
      "jockey": "T Eaves",
-     "odds": "13/2",
+     "odds": "16/1",
      "cloth": 6,
      "form": "266303",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-05",
       "days": 7,
@@ -922,24 +922,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.5
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.83,
+      "dec": 17.0
      }
     },
     {
      "horse": "Lady Delila",
      "trainer": "P Morris",
      "jockey": "Finlay Bassett",
-     "odds": "14/1",
+     "odds": "40/1",
      "cloth": 10,
      "form": "481503",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-04",
       "days": 8,
@@ -957,10 +957,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.83,
+      "dec": 41.0
      }
     }
    ]
@@ -1206,12 +1206,12 @@
  ],
  "bank": {
   "start": 6.72,
-  "end": 6.07,
-  "pnl": -0.65,
-  "settled": 10,
+  "end": 5.83,
+  "pnl": -0.89,
+  "settled": 14,
   "wins": 0,
-  "pending": 18,
-  "staked": 0.65,
+  "pending": 14,
+  "staked": 0.89,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.06,
