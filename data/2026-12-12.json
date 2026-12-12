@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-12",
- "generated": "2026-12-12T07:05:10+00:00",
+ "generated": "2026-12-12T13:01:41+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,12 +9,12 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 29,
-  "races": 15,
+  "horses": 28,
+  "races": 14,
   "meetings": 5,
   "doubtful": 1,
   "by_day": {
-   "1": 1,
+   "1": 0,
    "2": 1,
    "3": 2,
    "4": 2,
@@ -35,21 +35,21 @@
    "class": "",
    "age": "4YO plus",
    "going": "Hurdle: yielding to soft-yielding in places; chase: yielding",
-   "runners_total": 17,
-   "settled": false,
+   "runners_total": 15,
+   "settled": true,
    "runners": [
     {
      "horse": "Malbay Madness",
      "trainer": "D A McLoughlin",
      "jockey": "P J O'Hanlon",
-     "odds": "66/1",
+     "odds": "200/1",
      "cloth": 8,
      "form": "819506",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-03",
       "days": 9,
@@ -67,60 +67,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 67.0,
-      "next": true
-     }
-    }
-   ]
-  },
-  {
-   "time": "12:21",
-   "meeting": "Doncaster",
-   "country": "ENG",
-   "name": "bet365 Novices' Limited Handicap Chase (GBB Race)",
-   "distance": "2m 78y",
-   "class": "3",
-   "age": "4YO plus",
-   "going": "Good (prec inspection 7.30am)",
-   "runners_total": 6,
-   "settled": false,
-   "runners": [
-    {
-     "horse": "Sweeper System",
-     "trainer": "S Allwood",
-     "jockey": "C J Todd",
-     "odds": "5/1",
-     "cloth": 6,
-     "form": "13-5111",
-     "days": 1,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-11",
-      "days": 1,
-      "meeting": "Bangor-on-Dee",
-      "time": "14:10",
-      "distance": "2m 1f 77y",
-      "race": "Virgin Bet Handicap Chase (GBB Race)",
-      "class": "3",
-      "going": "Soft (Good to Soft in places)",
-      "odds": "4/1",
-      "pos": 1,
-      "runners": 11,
-      "result": "1st",
-      "comment": "Held up towards rear, headway but not fluent 7th, pecked 8th, ridden to lead before last, kept on well run-in"
-     },
-     "bet": {
-      "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.65,
+      "dec": 201.0
      }
     }
    ]
@@ -169,7 +119,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 11.0
+      "dec": 11.0,
+      "next": true
      }
     }
    ]
@@ -1255,20 +1206,20 @@
  ],
  "bank": {
   "start": 6.72,
-  "end": 6.72,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 6.65,
+  "pnl": -0.07,
+  "settled": 1,
   "wins": 0,
-  "pending": 29,
-  "staked": 0.0,
+  "pending": 27,
+  "staked": 0.07,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.07,
   "next": {
-   "horse": "Malbay Madness",
-   "time": "11:30",
-   "meeting": "Fairyhouse",
-   "odds": "66/1",
+   "horse": "Onefournine",
+   "time": "13:15",
+   "meeting": "Cheltenham",
+   "odds": "10/1",
    "stake": 0.07
   }
  }
