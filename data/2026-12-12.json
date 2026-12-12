@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-12",
- "generated": "2026-12-12T15:31:42+00:00",
+ "generated": "2026-12-12T16:31:51+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -604,20 +604,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Magic Runner",
      "trainer": "Mrs R Carr",
      "jockey": "J P Sullivan",
-     "odds": "7/1",
+     "odds": "15/2",
      "cloth": 7,
      "form": "689343",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-04",
       "days": 8,
@@ -635,24 +635,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 8.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 6.25,
+      "dec": 8.5
      }
     },
     {
      "horse": "Under The Sun",
      "trainer": "James Owen",
      "jockey": "L Morris",
-     "odds": "15/8",
+     "odds": "5/4",
      "cloth": 4,
      "form": "435552",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-03",
       "days": 9,
@@ -670,10 +670,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.88
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 6.25,
+      "dec": 2.25
      }
     }
    ]
@@ -688,20 +688,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Aurora Valkyrie",
      "trainer": "Phillip Makin",
      "jockey": "Rowan Scott",
-     "odds": "14/1",
+     "odds": "12/1",
      "cloth": 2,
      "form": "374060",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-05",
       "days": 7,
@@ -719,24 +719,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 6.13,
+      "dec": 13.0
      }
     },
     {
      "horse": "Mollisha",
      "trainer": "B Ellison",
      "jockey": "Alistair Rawlinson",
-     "odds": "11/4",
+     "odds": "3/1",
      "cloth": 5,
      "form": "477040",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-05",
       "days": 7,
@@ -754,10 +754,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.75
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 6.13,
+      "dec": 4.0
      }
     }
    ]
@@ -1206,12 +1206,12 @@
  ],
  "bank": {
   "start": 6.72,
-  "end": 6.37,
-  "pnl": -0.35,
-  "settled": 5,
+  "end": 6.13,
+  "pnl": -0.59,
+  "settled": 9,
   "wins": 0,
-  "pending": 23,
-  "staked": 0.35,
+  "pending": 19,
+  "staked": 0.59,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.06,
