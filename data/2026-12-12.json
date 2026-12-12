@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-12",
- "generated": "2026-12-12T18:01:41+00:00",
+ "generated": "2026-12-12T19:31:42+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1129,20 +1129,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Asian Journey",
      "trainer": "S England",
      "jockey": "Joe Bradnam",
-     "odds": "7/2",
+     "odds": "3/1",
      "cloth": 5,
      "form": "385711",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-05",
       "days": 7,
@@ -1160,10 +1160,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.5
+      "status": "won",
+      "pnl": 0.18,
+      "bank": 5.95,
+      "dec": 4.0
      }
     },
     {
@@ -1176,8 +1176,8 @@
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-05",
       "days": 7,
@@ -1195,9 +1195,9 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.95,
       "dec": 7.0
      }
     }
@@ -1206,14 +1206,14 @@
  ],
  "bank": {
   "start": 6.72,
-  "end": 5.83,
-  "pnl": -0.89,
-  "settled": 14,
-  "wins": 0,
-  "pending": 14,
-  "staked": 0.89,
-  "returned": 0.0,
-  "roi": -100.0,
+  "end": 5.95,
+  "pnl": -0.77,
+  "settled": 16,
+  "wins": 1,
+  "pending": 12,
+  "staked": 1.01,
+  "returned": 0.24,
+  "roi": -76.2,
   "next_stake": 0.06,
   "next": {
    "horse": "Onefournine",
