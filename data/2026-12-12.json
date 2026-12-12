@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-12",
- "generated": "2026-12-12T13:31:37+00:00",
+ "generated": "2026-12-12T15:31:42+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -450,20 +450,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 14,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Humble Spark",
      "trainer": "J S Goldie",
      "jockey": "Lauren Young",
-     "odds": "5/1",
+     "odds": "10/3",
      "cloth": 1,
      "form": "594713",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-05",
       "days": 7,
@@ -481,24 +481,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.37,
+      "dec": 4.33
      }
     },
     {
      "horse": "Izzari",
      "trainer": "I Jardine",
      "jockey": "Cara Tuke",
-     "odds": "25/1",
+     "odds": "12/1",
      "cloth": 10,
      "form": "418708",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 14,
+     "result": "14th",
      "last_run": {
       "date": "2026-12-05",
       "days": 7,
@@ -516,24 +516,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 26.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.37,
+      "dec": 13.0
      }
     },
     {
      "horse": "Haveyoumissedme",
      "trainer": "I Jardine",
      "jockey": "A Mullen",
-     "odds": "8/1",
+     "odds": "15/2",
      "cloth": 6,
      "form": "324827",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-04",
       "days": 8,
@@ -551,24 +551,24 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.37,
+      "dec": 8.5
      }
     },
     {
      "horse": "Golspie",
      "trainer": "P Morris",
      "jockey": "Dylan Hogan",
-     "odds": "7/2",
+     "odds": "13/2",
      "cloth": 9,
      "form": "142121",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-03",
       "days": 9,
@@ -586,10 +586,10 @@
      },
      "bet": {
       "stake": 0.07,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.5
+      "status": "lost",
+      "pnl": -0.07,
+      "bank": 6.37,
+      "dec": 7.5
      }
     }
    ]
@@ -634,7 +634,7 @@
       "comment": "Raced in rear, ridden over 2f out, switched left for clear run over 1f out, kept on well inside final furlong, took third post"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -669,7 +669,7 @@
       "comment": "Raced in rear of mid-division, shaken up over 2f out, switched right for clear run over 1f out, good headway inside final furlong, never able to challenge winner"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -718,7 +718,7 @@
       "comment": "Towards rear, ridden over 2f out, never in contention"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -753,7 +753,7 @@
       "comment": "Always towards rear, never in contention"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -802,7 +802,7 @@
       "comment": "In rear trio, switched right for smooth headway 2f out, pushed along and led under 1f out, won going away"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -851,7 +851,7 @@
       "comment": "Squeezed start, took keen hold, midfield, ridden and headway entering final furlong, soon went third, not reach leaders"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -886,7 +886,7 @@
       "comment": "Mid-division, ridden to chase leaders over 1f out, stayed on final furlong"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -921,7 +921,7 @@
       "comment": "Mid-division, closed halfway, led 2f out, pushed along and headed approaching 1f out, one pace"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -956,7 +956,7 @@
       "comment": "Prominent, ridden to lead over 2f out, kept on when faced sustained challenge inside final furlong, weakened and headed towards finish, lost second close home"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1005,7 +1005,7 @@
       "comment": "Tracked front pair, went second over 1f out and soon ridden, ran on well to lead towards finish, cosily"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1040,7 +1040,7 @@
       "comment": "Led, faced challenge and ridden approaching 1f out, headed narrowly nearing final 110yds, no extra"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1075,7 +1075,7 @@
       "comment": "Fly jumped badly start, in rear, going well and switched right approaching 1f out, strong run over 110yds out, led towards finish"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1110,7 +1110,7 @@
       "comment": "Mid-division, pushed along and headway well over 1f out, ridden pressing leaders over 110yds out, led briefly closing stages, headed towards finish"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1159,7 +1159,7 @@
       "comment": "Dwelt, towards rear, smooth headway over 2f out, pushed along and led approaching final furlong, stayed on well"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1194,7 +1194,7 @@
       "comment": "Mid-division, closed halfway, went close second 2f out, pushed along over 1f out, kept on, not pace of winner final 110yds"
      },
      "bet": {
-      "stake": 0.07,
+      "stake": 0.06,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1206,15 +1206,15 @@
  ],
  "bank": {
   "start": 6.72,
-  "end": 6.65,
-  "pnl": -0.07,
-  "settled": 1,
+  "end": 6.37,
+  "pnl": -0.35,
+  "settled": 5,
   "wins": 0,
-  "pending": 27,
-  "staked": 0.07,
+  "pending": 23,
+  "staked": 0.35,
   "returned": 0.0,
   "roi": -100.0,
-  "next_stake": 0.07,
+  "next_stake": 0.06,
   "next": {
    "horse": "Onefournine",
    "time": "13:15",
