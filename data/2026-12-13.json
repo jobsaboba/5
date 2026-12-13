@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-13",
- "generated": "2026-12-13T07:05:07+00:00",
+ "generated": "2026-12-13T13:01:10+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -225,7 +225,7 @@
      "horse": "Rio Blue",
      "trainer": "D Skelton",
      "jockey": "C J Todd",
-     "odds": "33/1",
+     "odds": "300/1",
      "cloth": 12,
      "form": "58",
      "days": 9,
@@ -253,7 +253,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 34.0
+      "dec": 301.0
      }
     }
    ]
