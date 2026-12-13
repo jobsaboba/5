@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-13",
- "generated": "2026-12-13T13:01:10+00:00",
+ "generated": "2026-12-13T13:31:06+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -219,7 +219,7 @@
    "age": "3YO plus",
    "going": "Good to soft-good in places",
    "runners_total": 14,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Rio Blue",
@@ -231,8 +231,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-04",
       "days": 9,
@@ -250,9 +250,9 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.89,
       "dec": 301.0
      }
     }
@@ -268,20 +268,20 @@
    "age": "4YO plus",
    "going": "Good to firm-good in places",
    "runners_total": 13,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Posh Dude",
      "trainer": "A J Honeyball",
      "jockey": "Chad Bament",
-     "odds": "16/1",
+     "odds": "150/1",
      "cloth": 6,
      "form": "U12F/P0",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 8,
+     "result": "8th",
      "last_run": {
       "date": "2026-12-04",
       "days": 9,
@@ -299,24 +299,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 17.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.71,
+      "dec": 151.0
      }
     },
     {
      "horse": "Sienna Earth",
      "trainer": "A J Honeyball",
      "jockey": "Ben Godfrey",
-     "odds": "16/1",
+     "odds": "250/1",
      "cloth": 12,
      "form": "U4/P0",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-04",
       "days": 9,
@@ -334,24 +334,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 17.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.71,
+      "dec": 251.0
      }
     },
     {
      "horse": "Unflappable",
      "trainer": "Ben Clarke",
      "jockey": "David Noonan",
-     "odds": "15/2",
+     "odds": "22/1",
      "cloth": 13,
      "form": "33289",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 12,
+     "result": "12th",
      "last_run": {
       "date": "2026-12-04",
       "days": 9,
@@ -369,10 +369,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 8.5
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.71,
+      "dec": 23.0
      }
     }
    ]
@@ -478,14 +478,14 @@
  ],
  "bank": {
   "start": 5.95,
-  "end": 5.95,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 5.71,
+  "pnl": -0.24,
+  "settled": 4,
   "wins": 0,
-  "pending": 10,
-  "staked": 0.0,
+  "pending": 6,
+  "staked": 0.24,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.06,
   "next": {
    "horse": "The Folkes Tiara",
