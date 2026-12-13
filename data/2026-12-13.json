@@ -1,0 +1,498 @@
+{
+ "app": "5",
+ "date": "2026-12-13",
+ "generated": "2026-12-13T07:05:07+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 9,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 10,
+  "races": 7,
+  "meetings": 3,
+  "doubtful": 1,
+  "by_day": {
+   "1": 0,
+   "2": 1,
+   "3": 1,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 2,
+   "8": 2,
+   "9": 4
+  }
+ },
+ "races": [
+  {
+   "time": "11:55",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Merry Christmas From Southwell Racecourse Handicap Chase (GBB Race)",
+   "distance": "2m 4f 88y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good to soft-good in places",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "The Folkes Tiara",
+     "trainer": "D Brace",
+     "jockey": "T Walsh",
+     "odds": "25/1",
+     "cloth": 3,
+     "form": "7707-56",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-05",
+      "days": 8,
+      "meeting": "Chepstow",
+      "time": "14:55",
+      "distance": "2m 3f 98y",
+      "race": "C&B Home Improvements Handicap Chase (GBB Race)",
+      "class": "3",
+      "going": "Good to Soft (Good in places)",
+      "odds": "28/1",
+      "pos": 6,
+      "runners": 9,
+      "result": "6th",
+      "comment": "Detached in rear by many lengths start, not fluent 5th, always towards rear"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 26.0,
+      "next": true
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:02",
+   "meeting": "Carlisle",
+   "country": "ENG",
+   "name": "PricedUp Bet Novices' Hurdle (GBB Race)",
+   "distance": "2m 1f",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good to soft-good in places on chase course",
+   "runners_total": 12,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Pfingstberg",
+     "trainer": "M Walford",
+     "jockey": "Joe Williamson",
+     "odds": "14/1",
+     "cloth": 10,
+     "form": "66",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-05",
+      "days": 8,
+      "meeting": "Wetherby",
+      "time": "12:18",
+      "distance": "2m",
+      "race": "racingtv.com Novices' Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good (Good to Soft in places)",
+      "odds": "100/1",
+      "pos": 6,
+      "runners": 8,
+      "result": "6th",
+      "comment": "Held up in touch, detached after 3rd, in touch after 6th, pushed along and no impression 3 out, mistake last, no extra"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 15.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:32",
+   "meeting": "Carlisle",
+   "country": "ENG",
+   "name": "PricedUp Now With Best Odds Guaranteed Handicap Chase (GBB Race)",
+   "distance": "2m 4f 198y",
+   "class": "3",
+   "age": "4YO plus",
+   "going": "Good to soft-good in places on chase course",
+   "runners_total": 8,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Emid'io Pepe",
+     "trainer": "D Skelton",
+     "jockey": "",
+     "odds": "9/4",
+     "cloth": 1,
+     "form": "4/714-16",
+     "days": 2,
+     "runs_window": 1,
+     "status": "DOUBTFUL",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-11",
+      "days": 2,
+      "meeting": "Cheltenham",
+      "time": "13:50",
+      "distance": "1m 7f 199y",
+      "race": "DPD Novices' Limited Handicap Chase (GBB Race)",
+      "class": "3",
+      "going": "Good (Good to Soft in places)",
+      "odds": "11/8",
+      "pos": 6,
+      "runners": 6,
+      "result": "6th",
+      "comment": "Midfield, in touch with leaders 3 out, ridden when mistake 2 out, weakened run-in"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.25
+     }
+    },
+    {
+     "horse": "Marty Mcfly",
+     "trainer": "A M Thomson",
+     "jockey": "B S Hughes",
+     "odds": "10/1",
+     "cloth": 5,
+     "form": "11P-81P",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-06",
+      "days": 7,
+      "meeting": "Kelso",
+      "time": "15:15",
+      "distance": "2m 1f 14y",
+      "race": "Tamdhu Richard Landale Handicap Chase (GBB Race)",
+      "class": "2",
+      "going": "Good to Soft",
+      "odds": "25/1",
+      "pos": 0,
+      "runners": 8,
+      "result": "PU",
+      "comment": "Mid-division, pushed along before 3 out, no response and pulled up"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 11.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:55",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Conference And Events At Southwell Racecourse Maiden Hurdle (GBB Race)",
+   "distance": "1m 7f 182y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Good to soft-good in places",
+   "runners_total": 14,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Rio Blue",
+     "trainer": "D Skelton",
+     "jockey": "C J Todd",
+     "odds": "33/1",
+     "cloth": 12,
+     "form": "58",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 9,
+      "meeting": "Uttoxeter",
+      "time": "12:30",
+      "distance": "1m 7f 168y",
+      "race": "Happy 70th Birthday To Nigel Titterton Of The Voice Maiden Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good to Soft (Good in places)",
+      "odds": "80/1",
+      "pos": 8,
+      "runners": 14,
+      "result": "8th",
+      "comment": "Behind, went eighth 3 out, mistake 2 out, no impression"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 34.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:18",
+   "meeting": "Wincanton",
+   "country": "ENG",
+   "name": "Chiropractic Heigh Pain, Neigh Gain Maiden Hurdle (GBB Race)",
+   "distance": "1m 7f 50y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good to firm-good in places",
+   "runners_total": 13,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Posh Dude",
+     "trainer": "A J Honeyball",
+     "jockey": "Chad Bament",
+     "odds": "16/1",
+     "cloth": 6,
+     "form": "U12F/P0",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 9,
+      "meeting": "Exeter",
+      "time": "12:50",
+      "distance": "2m 161y",
+      "race": "weatherbysshop.co.uk British Stallion Studs EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good (Good to Firm in Places)",
+      "odds": "100/1",
+      "pos": 13,
+      "runners": 14,
+      "result": "13th",
+      "comment": "Always behind, not fluent 3rd"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 17.0
+     }
+    },
+    {
+     "horse": "Sienna Earth",
+     "trainer": "A J Honeyball",
+     "jockey": "Ben Godfrey",
+     "odds": "16/1",
+     "cloth": 12,
+     "form": "U4/P0",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 9,
+      "meeting": "Exeter",
+      "time": "12:50",
+      "distance": "2m 161y",
+      "race": "weatherbysshop.co.uk British Stallion Studs EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good (Good to Firm in Places)",
+      "odds": "250/1",
+      "pos": 12,
+      "runners": 14,
+      "result": "12th",
+      "comment": "Midfield, jumped left 2nd, not fluent 5th, soon struggling in rear, tailed off 2 out"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 17.0
+     }
+    },
+    {
+     "horse": "Unflappable",
+     "trainer": "Ben Clarke",
+     "jockey": "David Noonan",
+     "odds": "15/2",
+     "cloth": 13,
+     "form": "33289",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-04",
+      "days": 9,
+      "meeting": "Exeter",
+      "time": "12:50",
+      "distance": "2m 161y",
+      "race": "weatherbysshop.co.uk British Stallion Studs EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good (Good to Firm in Places)",
+      "odds": "150/1",
+      "pos": 9,
+      "runners": 14,
+      "result": "9th",
+      "comment": "Midfield, ridden before 3 out, not fluent 2 out, weakened approaching last"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 8.5
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:51",
+   "meeting": "Wincanton",
+   "country": "ENG",
+   "name": "Thatchers Gold Handicap Hurdle",
+   "distance": "2m 3f 179y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Good to firm-good in places",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Ellerton",
+     "trainer": "J Tizzard",
+     "jockey": "Lorcan Williams",
+     "odds": "9/4",
+     "cloth": 1,
+     "form": "P12331",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-10",
+      "days": 3,
+      "meeting": "Taunton",
+      "time": "14:05",
+      "distance": "2m 3f 1y",
+      "race": "Prestige Travel With Dave Criddle Travel Handicap Hurdle",
+      "class": "3",
+      "going": "Good to Firm (Good in places)",
+      "odds": "10/3",
+      "pos": 1,
+      "runners": 7,
+      "result": "1st",
+      "comment": "Prominent, led approaching 2 out, steadily asserted before last, won going away"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.25
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:09",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Golf And Gallop At Southwell Golf Club Conditional Jockeys' Handicap Hurdle",
+   "distance": "2m 4f 88y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Good to soft-good in places",
+   "runners_total": 11,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Greatness Awaits",
+     "trainer": "Mrs S J Humphrey",
+     "jockey": "Calum Hogan",
+     "odds": "50/1",
+     "cloth": 2,
+     "form": "45740-6",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-06",
+      "days": 7,
+      "meeting": "Huntingdon",
+      "time": "12:15",
+      "distance": "2m 4f 145y",
+      "race": "Sky Bet For The Fans Conditional Jockeys' Handicap Hurdle",
+      "class": "4",
+      "going": "Good (Good to Soft in places)",
+      "odds": "80/1",
+      "pos": 6,
+      "runners": 6,
+      "result": "6th",
+      "comment": "Took keen hold, midfield, not fluent 7th, soon ridden in last, tailed off after 3 out"
+     },
+     "bet": {
+      "stake": 0.06,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 51.0
+     }
+    }
+   ]
+  }
+ ],
+ "bank": {
+  "start": 5.95,
+  "end": 5.95,
+  "pnl": 0.0,
+  "settled": 0,
+  "wins": 0,
+  "pending": 10,
+  "staked": 0.0,
+  "returned": 0.0,
+  "roi": 0.0,
+  "next_stake": 0.06,
+  "next": {
+   "horse": "The Folkes Tiara",
+   "time": "11:55",
+   "meeting": "Southwell",
+   "odds": "25/1",
+   "stake": 0.06
+  }
+ }
+}
