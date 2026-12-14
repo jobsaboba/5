@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-14",
- "generated": "2026-12-14T15:31:27+00:00",
+ "generated": "2026-12-14T17:01:11+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1010,20 +1010,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Enola Grey",
      "trainer": "G Tutty",
      "jockey": "Kaiya Fraser",
-     "odds": "3/1",
+     "odds": "1/1",
      "cloth": 4,
      "form": "603442",
      "days": 2,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-12",
       "days": 2,
@@ -1041,10 +1041,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
+      "status": "won",
+      "pnl": 0.06,
+      "bank": 5.88,
+      "dec": 2.0
      }
     }
    ]
@@ -1136,14 +1136,14 @@
  ],
  "bank": {
   "start": 5.71,
-  "end": 5.82,
-  "pnl": 0.11,
-  "settled": 12,
-  "wins": 3,
-  "pending": 14,
-  "staked": 0.72,
-  "returned": 0.83,
-  "roi": 15.3,
+  "end": 5.88,
+  "pnl": 0.17,
+  "settled": 13,
+  "wins": 4,
+  "pending": 13,
+  "staked": 0.78,
+  "returned": 0.95,
+  "roi": 21.8,
   "next_stake": 0.06,
   "next": {
    "horse": "Espresso Milan",
