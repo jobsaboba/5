@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-14",
- "generated": "2026-12-14T17:01:11+00:00",
+ "generated": "2026-12-14T19:31:24+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1059,20 +1059,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Rye",
      "trainer": "A W Carroll",
      "jockey": "Darragh O'Sullivan",
-     "odds": "7/1",
+     "odds": "4/1",
      "cloth": 2,
      "form": "614227",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-08",
       "days": 6,
@@ -1090,24 +1090,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 8.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.76,
+      "dec": 5.0
      }
     },
     {
      "horse": "Powernap",
      "trainer": "J Bedi",
      "jockey": "K T O'Neill",
-     "odds": "7/1",
+     "odds": "13/2",
      "cloth": 8,
      "form": "549803",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 8,
+     "result": "8th",
      "last_run": {
       "date": "2026-12-05",
       "days": 9,
@@ -1125,10 +1125,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 8.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.76,
+      "dec": 7.5
      }
     }
    ]
@@ -1136,14 +1136,14 @@
  ],
  "bank": {
   "start": 5.71,
-  "end": 5.88,
-  "pnl": 0.17,
-  "settled": 13,
+  "end": 5.76,
+  "pnl": 0.05,
+  "settled": 15,
   "wins": 4,
-  "pending": 13,
-  "staked": 0.78,
+  "pending": 11,
+  "staked": 0.9,
   "returned": 0.95,
-  "roi": 21.8,
+  "roi": 5.6,
   "next_stake": 0.06,
   "next": {
    "horse": "Espresso Milan",
