@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-14",
- "generated": "2026-12-14T07:05:07+00:00",
+ "generated": "2026-12-14T13:01:21+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -170,20 +170,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Kiss Don't Tell",
      "trainer": "N P Littmoden",
      "jockey": "Edward Greatrex",
-     "odds": "11/2",
+     "odds": "9/2",
      "cloth": 1,
      "form": "086420",
      "days": 2,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-12",
       "days": 2,
@@ -201,24 +201,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.5
+      "status": "won",
+      "pnl": 0.27,
+      "bank": 5.92,
+      "dec": 5.5
      }
     },
     {
      "horse": "Alafdhal",
      "trainer": "P S McEntee",
      "jockey": "D Egan",
-     "odds": "7/1",
+     "odds": "5/1",
      "cloth": 7,
      "form": "656735",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 10,
+     "result": "10th",
      "last_run": {
       "date": "2026-12-08",
       "days": 6,
@@ -236,10 +236,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 8.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.92,
+      "dec": 6.0
      }
     }
    ]
@@ -876,7 +876,7 @@
    "class": "",
    "age": "4YO plus",
    "going": "Yielding-good to yielding in places on hurdle course",
-   "runners_total": 23,
+   "runners_total": 20,
    "settled": false,
    "runners": [
     {
@@ -1136,14 +1136,14 @@
  ],
  "bank": {
   "start": 5.71,
-  "end": 5.71,
-  "pnl": 0.0,
-  "settled": 0,
-  "wins": 0,
-  "pending": 26,
-  "staked": 0.0,
-  "returned": 0.0,
-  "roi": 0.0,
+  "end": 5.92,
+  "pnl": 0.21,
+  "settled": 2,
+  "wins": 1,
+  "pending": 24,
+  "staked": 0.12,
+  "returned": 0.33,
+  "roi": 175.0,
   "next_stake": 0.06,
   "next": {
    "horse": "Espresso Milan",
