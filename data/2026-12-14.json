@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-14",
- "generated": "2026-12-14T15:01:21+00:00",
+ "generated": "2026-12-14T15:31:27+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -877,7 +877,7 @@
    "age": "4YO plus",
    "going": "Yielding-good to yielding in places on hurdle course",
    "runners_total": 19,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Finnellatimes",
@@ -889,8 +889,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 14,
+     "result": "14th",
      "last_run": {
       "date": "2026-12-05",
       "days": 9,
@@ -908,9 +908,9 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.77,
       "dec": 151.0
      }
     },
@@ -924,8 +924,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-05",
       "days": 9,
@@ -943,9 +943,9 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.77,
       "dec": 81.0
      }
     }
@@ -961,20 +961,20 @@
    "age": "3YO plus",
    "going": "Good-good to soft in places",
    "runners_total": 4,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Imperial Trooper",
      "trainer": "J Candlish",
      "jockey": "Luke Scott",
-     "odds": "8/11",
+     "odds": "4/5",
      "cloth": 1,
      "form": "53331",
      "days": 4,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-10",
       "days": 4,
@@ -992,10 +992,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 1.73
+      "status": "won",
+      "pnl": 0.05,
+      "bank": 5.82,
+      "dec": 1.8
      }
     }
    ]
@@ -1136,14 +1136,14 @@
  ],
  "bank": {
   "start": 5.71,
-  "end": 5.89,
-  "pnl": 0.18,
-  "settled": 9,
-  "wins": 2,
-  "pending": 17,
-  "staked": 0.54,
-  "returned": 0.72,
-  "roi": 33.3,
+  "end": 5.82,
+  "pnl": 0.11,
+  "settled": 12,
+  "wins": 3,
+  "pending": 14,
+  "staked": 0.72,
+  "returned": 0.83,
+  "roi": 15.3,
   "next_stake": 0.06,
   "next": {
    "horse": "Espresso Milan",
