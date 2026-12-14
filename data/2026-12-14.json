@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-14",
- "generated": "2026-12-14T14:31:17+00:00",
+ "generated": "2026-12-14T15:01:21+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -758,20 +758,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Blue Hill",
      "trainer": "Adam Kirby",
      "jockey": "Shay Farmer",
-     "odds": "8/1",
+     "odds": "11/2",
      "cloth": 6,
      "form": "573435",
      "days": 2,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-12",
       "days": 2,
@@ -789,24 +789,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
+      "status": "won",
+      "pnl": 0.33,
+      "bank": 5.89,
+      "dec": 6.5
      }
     },
     {
      "horse": "My Boy Harry",
      "trainer": "Hayley Burton",
      "jockey": "Tyler Heard",
-     "odds": "5/1",
+     "odds": "9/1",
      "cloth": 3,
      "form": "344945",
      "days": 5,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 10,
+     "result": "10th",
      "last_run": {
       "date": "2026-12-09",
       "days": 5,
@@ -824,24 +824,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.89,
+      "dec": 10.0
      }
     },
     {
      "horse": "Mooncoin",
      "trainer": "Jack Jones",
      "jockey": "Cieren Fallon",
-     "odds": "2/1",
+     "odds": "6/4",
      "cloth": 7,
      "form": "90932",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-07",
       "days": 7,
@@ -859,10 +859,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.89,
+      "dec": 2.5
      }
     }
    ]
@@ -918,7 +918,7 @@
      "horse": "Railwayview Lady",
      "trainer": "G P Cromwell",
      "jockey": "Keith Donoghue",
-     "odds": "16/1",
+     "odds": "80/1",
      "cloth": 15,
      "form": "5R7",
      "days": 9,
@@ -946,7 +946,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 17.0
+      "dec": 81.0
      }
     }
    ]
@@ -1136,14 +1136,14 @@
  ],
  "bank": {
   "start": 5.71,
-  "end": 5.68,
-  "pnl": -0.03,
-  "settled": 6,
-  "wins": 1,
-  "pending": 20,
-  "staked": 0.36,
-  "returned": 0.33,
-  "roi": -8.3,
+  "end": 5.89,
+  "pnl": 0.18,
+  "settled": 9,
+  "wins": 2,
+  "pending": 17,
+  "staked": 0.54,
+  "returned": 0.72,
+  "roi": 33.3,
   "next_stake": 0.06,
   "next": {
    "horse": "Espresso Milan",
