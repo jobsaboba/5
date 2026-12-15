@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-15",
- "generated": "2026-12-15T07:05:04+00:00",
+ "generated": "2026-12-15T13:00:42+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -169,7 +169,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 12,
+   "runners_total": 11,
    "settled": false,
    "runners": [
     {
@@ -253,7 +253,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 12,
+   "runners_total": 11,
    "settled": false,
    "runners": [
     {
@@ -302,7 +302,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 13,
+   "runners_total": 11,
    "settled": false,
    "runners": [
     {
@@ -421,7 +421,7 @@
    "class": "6",
    "age": "4YO plus",
    "going": "Standard",
-   "runners_total": 13,
+   "runners_total": 12,
    "settled": false,
    "runners": [
     {
