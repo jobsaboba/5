@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-15",
- "generated": "2026-12-15T20:00:54+00:00",
+ "generated": "2026-12-15T20:30:48+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -422,20 +422,20 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Tortola",
      "trainer": "A Ralph",
      "jockey": "Gina Mangan",
-     "odds": "11/2",
+     "odds": "5/1",
      "cloth": 13,
      "form": "078402",
      "days": 3,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-12",
       "days": 3,
@@ -453,10 +453,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.5
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.48,
+      "dec": 6.0
      }
     }
    ]
@@ -501,7 +501,7 @@
       "comment": "Tracked leaders, moved into second over 3f out, hung left over 2f out and pushed along, led well over 1f out, ridden over 1f out, stayed on well and forged clear"
      },
      "bet": {
-      "stake": 0.06,
+      "stake": 0.05,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -536,7 +536,7 @@
       "comment": "Mid-division, effort on outside final bend, went third inside final furlong, kept on, held by front pair"
      },
      "bet": {
-      "stake": 0.06,
+      "stake": 0.05,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -571,7 +571,7 @@
       "comment": "Prominent, ridden over 2f out, headway to lead inside final furlong, kept on but headed post, just denied"
      },
      "bet": {
-      "stake": 0.06,
+      "stake": 0.05,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -583,15 +583,15 @@
  ],
  "bank": {
   "start": 5.76,
-  "end": 5.54,
-  "pnl": -0.22,
-  "settled": 6,
+  "end": 5.48,
+  "pnl": -0.28,
+  "settled": 7,
   "wins": 1,
-  "pending": 7,
-  "staked": 0.36,
+  "pending": 6,
+  "staked": 0.42,
   "returned": 0.14,
-  "roi": -61.1,
-  "next_stake": 0.06,
+  "roi": -66.7,
+  "next_stake": 0.05,
   "next": {
    "horse": "Mr Nugget",
    "time": "16:30",
