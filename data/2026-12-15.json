@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-15",
- "generated": "2026-12-15T19:00:47+00:00",
+ "generated": "2026-12-15T19:30:47+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -254,20 +254,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 11,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Barry The Worm",
      "trainer": "E Smyth-Osbourne",
      "jockey": "Finley Marsh",
-     "odds": "11/4",
+     "odds": "11/8",
      "cloth": 2,
      "form": "142234",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-09",
       "days": 6,
@@ -285,10 +285,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.75
+      "status": "won",
+      "pnl": 0.08,
+      "bank": 5.72,
+      "dec": 2.38
      }
     }
    ]
@@ -302,7 +302,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 11,
+   "runners_total": 10,
    "settled": false,
    "runners": [
     {
@@ -583,14 +583,14 @@
  ],
  "bank": {
   "start": 5.76,
-  "end": 5.64,
-  "pnl": -0.12,
-  "settled": 2,
-  "wins": 0,
-  "pending": 11,
-  "staked": 0.12,
-  "returned": 0.0,
-  "roi": -100.0,
+  "end": 5.72,
+  "pnl": -0.04,
+  "settled": 3,
+  "wins": 1,
+  "pending": 10,
+  "staked": 0.18,
+  "returned": 0.14,
+  "roi": -22.2,
   "next_stake": 0.06,
   "next": {
    "horse": "Mr Nugget",
