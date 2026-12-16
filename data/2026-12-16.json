@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-16",
- "generated": "2026-12-16T15:31:41+00:00",
+ "generated": "2026-12-16T16:01:35+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -303,20 +303,20 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Asian Journey",
      "trainer": "S England",
      "jockey": "Rhys Elliott",
-     "odds": "15/8",
+     "odds": "1/1",
      "cloth": 6,
      "form": "857111",
      "days": 4,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-12",
       "days": 4,
@@ -334,24 +334,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.88
+      "status": "won",
+      "pnl": 0.06,
+      "bank": 5.5,
+      "dec": 2.0
      }
     },
     {
      "horse": "Oxford Circus",
      "trainer": "James Owen",
      "jockey": "T Eaves",
-     "odds": "5/2",
+     "odds": "11/4",
      "cloth": 5,
      "form": "451131",
      "days": 4,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-12",
       "days": 4,
@@ -369,10 +369,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.5
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.5,
+      "dec": 3.75
      }
     }
    ]
@@ -1530,12 +1530,12 @@
   "start": 5.68,
   "end": 5.5,
   "pnl": -0.18,
-  "settled": 3,
-  "wins": 0,
-  "pending": 33,
-  "staked": 0.18,
-  "returned": 0.0,
-  "roi": -100.0,
+  "settled": 5,
+  "wins": 1,
+  "pending": 31,
+  "staked": 0.3,
+  "returned": 0.12,
+  "roi": -60.0,
   "next_stake": 0.06,
   "next": {
    "horse": "Mystic Unicorn",
