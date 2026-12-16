@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-16",
- "generated": "2026-12-16T07:05:09+00:00",
+ "generated": "2026-12-16T13:01:39+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,18 +9,18 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 40,
+  "horses": 36,
   "races": 17,
   "meetings": 4,
   "doubtful": 0,
   "by_day": {
-   "1": 1,
+   "1": 0,
    "2": 1,
    "3": 0,
    "4": 3,
    "5": 6,
    "6": 1,
-   "7": 21,
+   "7": 18,
    "8": 3,
    "9": 4
   }
@@ -35,21 +35,21 @@
    "class": "3",
    "age": "3YO only",
    "going": "Good",
-   "runners_total": 9,
-   "settled": false,
+   "runners_total": 8,
+   "settled": true,
    "runners": [
     {
      "horse": "Accelereight",
      "trainer": "Harry Derham",
      "jockey": "Harry Reed",
-     "odds": "25/1",
+     "odds": "150/1",
      "cloth": 1,
      "form": "5",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-08",
       "days": 8,
@@ -67,11 +67,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 26.0,
-      "next": true
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.62,
+      "dec": 151.0
      }
     }
    ]
@@ -120,7 +119,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 8.0
+      "dec": 8.0,
+      "next": true
      }
     },
     {
@@ -218,7 +218,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 14,
+   "runners_total": 13,
    "settled": false,
    "runners": [
     {
@@ -302,44 +302,9 @@
    "class": "5",
    "age": "4YO plus",
    "going": "Standard",
-   "runners_total": 8,
+   "runners_total": 7,
    "settled": false,
    "runners": [
-    {
-     "horse": "Danehill Star",
-     "trainer": "A W Carroll",
-     "jockey": "Myla Coppins",
-     "odds": "5/1",
-     "cloth": 1,
-     "form": "132423",
-     "days": 1,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-15",
-      "days": 1,
-      "meeting": "Wolverhampton",
-      "time": "16:30",
-      "distance": "1m 142y",
-      "race": "AWC Apprentice Handicap",
-      "class": "5",
-      "going": "Standard",
-      "odds": "3/1",
-      "pos": 3,
-      "runners": 7,
-      "result": "3rd",
-      "comment": "Led, ridden and headed over 1f out, kept on, lost second close home"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
-     }
-    },
     {
      "horse": "Asian Journey",
      "trainer": "S England",
@@ -792,7 +757,7 @@
    "class": "",
    "age": "2YO only",
    "going": "Standard",
-   "runners_total": 17,
+   "runners_total": 14,
    "settled": false,
    "runners": [
     {
@@ -1030,7 +995,7 @@
    "class": "",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 9,
+   "runners_total": 8,
    "settled": false,
    "runners": [
     {
@@ -1177,7 +1142,7 @@
    "class": "1",
    "age": "3YO plus",
    "going": "Standard to slow",
-   "runners_total": 6,
+   "runners_total": 5,
    "settled": false,
    "runners": [
     {
@@ -1226,7 +1191,7 @@
    "class": "",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 17,
+   "runners_total": 14,
    "settled": false,
    "runners": [
     {
@@ -1265,41 +1230,6 @@
      }
     },
     {
-     "horse": "Anaverna",
-     "trainer": "M Rice",
-     "jockey": "Rory Mulligan",
-     "odds": "50/1",
-     "cloth": 12,
-     "form": "00090",
-     "days": 7,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-09",
-      "days": 7,
-      "meeting": "Dundalk",
-      "time": "17:15",
-      "distance": "1m",
-      "race": "DundalkStadium.com Fillies Maiden",
-      "class": "",
-      "going": "Standard",
-      "odds": "400/1",
-      "pos": 13,
-      "runners": 14,
-      "result": "13th",
-      "comment": "Always behind, never a factor"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 51.0
-     }
-    },
-    {
      "horse": "Aughlish",
      "trainer": "C O'Connell",
      "jockey": "Colin Keane",
@@ -1335,41 +1265,6 @@
      }
     },
     {
-     "horse": "Hastily",
-     "trainer": "Tom McGuinness",
-     "jockey": "Killian Leonard",
-     "odds": "20/1",
-     "cloth": 11,
-     "form": "965917",
-     "days": 7,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-09",
-      "days": 7,
-      "meeting": "Dundalk",
-      "time": "18:45",
-      "distance": "7f",
-      "race": "Book Online At DundalkStadium.com Handicap (0-60)",
-      "class": "",
-      "going": "Standard",
-      "odds": "16/1",
-      "pos": 7,
-      "runners": 14,
-      "result": "7th",
-      "comment": "In rear, ridden 2f out, went moderate 8th 1f out, no impression"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 21.0
-     }
-    },
-    {
      "horse": "Hooves Your Daddy",
      "trainer": "J P Fahey",
      "jockey": "Camillus Byrne",
@@ -1402,41 +1297,6 @@
       "pnl": null,
       "bank": null,
       "dec": 6.0
-     }
-    },
-    {
-     "horse": "Kayamite",
-     "trainer": "C Timmons",
-     "jockey": "Reserve 3",
-     "odds": "66/1",
-     "cloth": 17,
-     "form": "803000",
-     "days": 7,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-09",
-      "days": 7,
-      "meeting": "Dundalk",
-      "time": "16:10",
-      "distance": "1m 2f 150y",
-      "race": "Happy Christmas From All At Dundalk Stadium Handicap (0-60) (Div 2)",
-      "class": "",
-      "going": "Standard",
-      "odds": "50/1",
-      "pos": 10,
-      "runners": 12,
-      "result": "10th",
-      "comment": "Mid-division, ridden 2f out, moderate 9th 1f out, no impression"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 67.0
      }
     },
     {
@@ -1668,20 +1528,20 @@
  ],
  "bank": {
   "start": 5.68,
-  "end": 5.68,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 5.62,
+  "pnl": -0.06,
+  "settled": 1,
   "wins": 0,
-  "pending": 40,
-  "staked": 0.0,
+  "pending": 35,
+  "staked": 0.06,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.06,
   "next": {
-   "horse": "Accelereight",
-   "time": "12:00",
-   "meeting": "Newbury",
-   "odds": "25/1",
+   "horse": "Mystic Unicorn",
+   "time": "13:27",
+   "meeting": "Southwell",
+   "odds": "7/1",
    "stake": 0.06
   }
  }
