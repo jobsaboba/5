@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-16",
- "generated": "2026-12-16T16:31:31+00:00",
+ "generated": "2026-12-16T17:01:39+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -674,20 +674,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Shaw Park",
      "trainer": "S Dixon",
      "jockey": "K T O'Neill",
-     "odds": "5/1",
+     "odds": "4/1",
      "cloth": 1,
      "form": "234891",
      "days": 5,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-11",
       "days": 5,
@@ -705,24 +705,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.48,
+      "dec": 5.0
      }
     },
     {
      "horse": "Ridger",
      "trainer": "Ollie Sangster",
      "jockey": "H Crouch",
-     "odds": "10/3",
+     "odds": "7/4",
      "cloth": 4,
      "form": "112232",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-08",
       "days": 8,
@@ -740,10 +740,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.33
+      "status": "won",
+      "pnl": 0.09,
+      "bank": 5.48,
+      "dec": 2.75
      }
     }
    ]
@@ -1528,14 +1528,14 @@
  ],
  "bank": {
   "start": 5.68,
-  "end": 5.44,
-  "pnl": -0.24,
-  "settled": 6,
-  "wins": 1,
-  "pending": 30,
-  "staked": 0.36,
-  "returned": 0.12,
-  "roi": -66.7,
+  "end": 5.48,
+  "pnl": -0.2,
+  "settled": 8,
+  "wins": 2,
+  "pending": 28,
+  "staked": 0.46,
+  "returned": 0.26,
+  "roi": -43.5,
   "next_stake": 0.05,
   "next": {
    "horse": "Mystic Unicorn",
