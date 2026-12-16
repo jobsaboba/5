@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-16",
- "generated": "2026-12-16T18:31:47+00:00",
+ "generated": "2026-12-16T19:02:01+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1192,20 +1192,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 14,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Alex Belardo",
      "trainer": "J C McConnell",
      "jockey": "Nicola Burns",
-     "odds": "14/1",
+     "odds": "20/1",
      "cloth": 5,
      "form": "106708",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-09",
       "days": 7,
@@ -1223,10 +1223,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.96,
+      "dec": 21.0
      }
     },
     {
@@ -1239,8 +1239,8 @@
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-09",
       "days": 7,
@@ -1258,9 +1258,9 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.96,
       "dec": 13.0
      }
     },
@@ -1268,14 +1268,14 @@
      "horse": "Hooves Your Daddy",
      "trainer": "J P Fahey",
      "jockey": "Camillus Byrne",
-     "odds": "5/1",
+     "odds": "9/2",
      "cloth": 7,
      "form": "600452",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 13,
+     "result": "13th",
      "last_run": {
       "date": "2026-12-09",
       "days": 7,
@@ -1293,24 +1293,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.96,
+      "dec": 5.5
      }
     },
     {
      "horse": "Leannespour",
      "trainer": "E Lynam",
      "jockey": "Chris Hayes",
-     "odds": "10/1",
+     "odds": "16/1",
      "cloth": 13,
      "form": "485740",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 8,
+     "result": "8th",
      "last_run": {
       "date": "2026-12-09",
       "days": 7,
@@ -1328,24 +1328,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.96,
+      "dec": 17.0
      }
     },
     {
      "horse": "Liamo",
      "trainer": "Brendan Walsh",
      "jockey": "Jimmy Dalton",
-     "odds": "8/1",
+     "odds": "15/2",
      "cloth": 14,
      "form": "205643",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-09",
       "days": 7,
@@ -1363,10 +1363,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.96,
+      "dec": 8.5
      }
     }
    ]
@@ -1528,14 +1528,14 @@
  ],
  "bank": {
   "start": 5.68,
-  "end": 6.26,
-  "pnl": 0.58,
-  "settled": 17,
+  "end": 5.96,
+  "pnl": 0.28,
+  "settled": 22,
   "wins": 5,
-  "pending": 19,
-  "staked": 0.95,
+  "pending": 14,
+  "staked": 1.25,
   "returned": 1.53,
-  "roi": 61.1,
+  "roi": 22.4,
   "next_stake": 0.06,
   "next": {
    "horse": "Mystic Unicorn",
