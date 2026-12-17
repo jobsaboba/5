@@ -38,11 +38,11 @@
  "banks": {
   "2026-12-17": {
    "start": 5.96,
-   "end": 5.74,
-   "pnl": -0.22,
-   "settled": 9,
+   "end": 5.68,
+   "pnl": -0.28,
+   "settled": 10,
    "wins": 2,
-   "pending": 27
+   "pending": 26
   },
   "2026-12-16": {
    "start": 5.68,
@@ -159,7 +159,7 @@
  },
  "bank": {
   "start": 10.0,
-  "end": 5.74,
+  "end": 5.68,
   "next_stake": 0.06
  }
 }
