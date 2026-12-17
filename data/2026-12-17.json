@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-17",
- "generated": "2026-12-17T07:05:09+00:00",
+ "generated": "2026-12-17T13:01:35+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,20 +9,20 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 38,
-  "races": 23,
+  "horses": 36,
+  "races": 22,
   "meetings": 6,
-  "doubtful": 1,
+  "doubtful": 0,
   "by_day": {
    "1": 0,
-   "2": 1,
+   "2": 0,
    "3": 2,
    "4": 0,
    "5": 4,
    "6": 1,
    "7": 8,
    "8": 8,
-   "9": 14
+   "9": 13
   }
  },
  "races": [
@@ -155,21 +155,21 @@
    "class": "4",
    "age": "2YO only",
    "going": "Standard",
-   "runners_total": 11,
-   "settled": false,
+   "runners_total": 9,
+   "settled": true,
    "runners": [
     {
      "horse": "Marquis de Sade",
      "trainer": "Charlie Clover",
      "jockey": "Callum Shepherd",
-     "odds": "14/1",
+     "odds": "66/1",
      "cloth": 10,
      "form": "6",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 8,
+     "result": "8th",
      "last_run": {
       "date": "2026-12-08",
       "days": 9,
@@ -187,10 +187,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.9,
+      "dec": 67.0
      }
     }
    ]
@@ -245,55 +245,6 @@
    ]
   },
   {
-   "time": "12:34",
-   "meeting": "Catterick",
-   "country": "ENG",
-   "name": "Download The Raceday Ready App Now Juvenile Hurdle (GBB Race)",
-   "distance": "1m 7f 156y",
-   "class": "4",
-   "age": "3YO only",
-   "going": "Good",
-   "runners_total": 10,
-   "settled": false,
-   "runners": [
-    {
-     "horse": "Gwen's Girl",
-     "trainer": "M Walford",
-     "jockey": "Jamie Hamilton",
-     "odds": "50/1",
-     "cloth": 10,
-     "form": "5",
-     "days": 9,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-08",
-      "days": 9,
-      "meeting": "Southwell",
-      "time": "13:25",
-      "distance": "7f 14y",
-      "race": "All-Weather Championship Is Back Amateur Jockeys' Handicap",
-      "class": "6",
-      "going": "Standard",
-      "odds": "40/1",
-      "pos": 11,
-      "runners": 14,
-      "result": "11th",
-      "comment": "Mid-division, pushed along 2f out, no response"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 51.0
-     }
-    }
-   ]
-  },
-  {
    "time": "12:40",
    "meeting": "Lingfield",
    "country": "ENG",
@@ -303,20 +254,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Yellow Mission",
      "trainer": "R Hughes",
      "jockey": "Billy Loughnane",
-     "odds": "11/4",
+     "odds": "85/40",
      "cloth": 4,
      "form": "5541",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-10",
       "days": 7,
@@ -334,24 +285,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.75
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.9,
+      "dec": 3.12
      }
     },
     {
      "horse": "Palms Oasis",
      "trainer": "R Varian",
      "jockey": "Ross Coakley",
-     "odds": "15/8",
+     "odds": "1/1",
      "cloth": 3,
      "form": "42142",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-08",
       "days": 9,
@@ -369,10 +320,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.88
+      "status": "won",
+      "pnl": 0.06,
+      "bank": 5.9,
+      "dec": 2.0
      }
     }
    ]
@@ -393,7 +344,7 @@
      "horse": "Storm Cracker",
      "trainer": "Ben Clarke",
      "jockey": "Rex Dingle",
-     "odds": "14/1",
+     "odds": "80/1",
      "cloth": 14,
      "form": "92-3P",
      "days": 9,
@@ -421,7 +372,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 15.0
+      "dec": 81.0
      }
     }
    ]
@@ -490,7 +441,7 @@
     {
      "horse": "Namrood",
      "trainer": "Ollie Sangster",
-     "jockey": "S Donohoe",
+     "jockey": "Rowan Scott",
      "odds": "100/1",
      "cloth": 1,
      "form": "87",
@@ -715,44 +666,9 @@
    "class": "5",
    "age": "3YO only",
    "going": "Standard",
-   "runners_total": 6,
+   "runners_total": 5,
    "settled": false,
    "runners": [
-    {
-     "horse": "Reader",
-     "trainer": "Adam Kirby",
-     "jockey": "",
-     "odds": "33/1",
-     "cloth": 2,
-     "form": "345200",
-     "days": 2,
-     "runs_window": 1,
-     "status": "DOUBTFUL",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-15",
-      "days": 2,
-      "meeting": "Wolverhampton",
-      "time": "18:00",
-      "distance": "7f 36y",
-      "race": "AW Trials Day - Lingfield 2nd January Handicap",
-      "class": "5",
-      "going": "Standard",
-      "odds": "50/1",
-      "pos": 10,
-      "runners": 10,
-      "result": "10th",
-      "comment": "Towards rear, well beaten final 2f"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 34.0
-     }
-    },
     {
      "horse": "Credit Forgedd It",
      "trainer": "A W Carroll",
@@ -1682,14 +1598,14 @@
  ],
  "bank": {
   "start": 5.96,
-  "end": 5.96,
-  "pnl": 0.0,
-  "settled": 0,
-  "wins": 0,
-  "pending": 38,
-  "staked": 0.0,
-  "returned": 0.0,
-  "roi": 0.0,
+  "end": 5.9,
+  "pnl": -0.06,
+  "settled": 3,
+  "wins": 1,
+  "pending": 33,
+  "staked": 0.18,
+  "returned": 0.12,
+  "roi": -33.3,
   "next_stake": 0.06,
   "next": {
    "horse": "Deep Sleep",
