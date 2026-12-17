@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-17",
- "generated": "2026-12-17T20:01:27+00:00",
+ "generated": "2026-12-17T21:01:49+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1485,21 +1485,21 @@
    "class": "5",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 10,
-   "settled": false,
+   "runners_total": 9,
+   "settled": true,
    "runners": [
     {
      "horse": "Exotic Baby",
      "trainer": "Ian Williams",
      "jockey": "Edward Greatrex",
-     "odds": "13/8",
+     "odds": "7/4",
      "cloth": 1,
      "form": "093511",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-10",
       "days": 7,
@@ -1517,24 +1517,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.62
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.98,
+      "dec": 2.75
      }
     },
     {
      "horse": "Solanna",
      "trainer": "J Butler",
      "jockey": "D Egan",
-     "odds": "14/1",
+     "odds": "10/1",
      "cloth": 2,
      "form": "165327",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-10",
       "days": 7,
@@ -1552,24 +1552,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0
+      "status": "won",
+      "pnl": 0.6,
+      "bank": 5.98,
+      "dec": 11.0
      }
     },
     {
      "horse": "Train In Vain",
      "trainer": "M Botti",
      "jockey": "H Crouch",
-     "odds": "9/4",
+     "odds": "5/4",
      "cloth": 8,
      "form": "56592",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-10",
       "days": 7,
@@ -1587,10 +1587,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.25
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.98,
+      "dec": 2.25
      }
     }
    ]
@@ -1598,14 +1598,14 @@
  ],
  "bank": {
   "start": 5.96,
-  "end": 5.5,
-  "pnl": -0.46,
-  "settled": 13,
-  "wins": 2,
-  "pending": 23,
-  "staked": 0.78,
-  "returned": 0.32,
-  "roi": -59.0,
+  "end": 5.98,
+  "pnl": 0.02,
+  "settled": 16,
+  "wins": 3,
+  "pending": 20,
+  "staked": 0.96,
+  "returned": 0.98,
+  "roi": 2.1,
   "next_stake": 0.06,
   "next": {
    "horse": "Deep Sleep",
