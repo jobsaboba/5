@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-17",
- "generated": "2026-12-17T13:31:39+00:00",
+ "generated": "2026-12-17T14:31:51+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -667,20 +667,20 @@
    "age": "3YO only",
    "going": "Standard",
    "runners_total": 5,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Credit Forgedd It",
      "trainer": "A W Carroll",
      "jockey": "Cieren Fallon",
-     "odds": "9/2",
+     "odds": "5/2",
      "cloth": 6,
      "form": "302315",
      "days": 5,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-12",
       "days": 5,
@@ -698,24 +698,24 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.5
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.8,
+      "dec": 3.5
      }
     },
     {
      "horse": "Musical Soldier",
      "trainer": "Ollie Sangster",
      "jockey": "Billy Loughnane",
-     "odds": "4/1",
+     "odds": "9/4",
      "cloth": 3,
      "form": "112286",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-10",
       "days": 7,
@@ -733,10 +733,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.0
+      "status": "won",
+      "pnl": 0.14,
+      "bank": 5.8,
+      "dec": 3.25
      }
     }
    ]
@@ -1598,14 +1598,14 @@
  ],
  "bank": {
   "start": 5.96,
-  "end": 5.72,
-  "pnl": -0.24,
-  "settled": 6,
-  "wins": 1,
-  "pending": 30,
-  "staked": 0.36,
-  "returned": 0.12,
-  "roi": -66.7,
+  "end": 5.8,
+  "pnl": -0.16,
+  "settled": 8,
+  "wins": 2,
+  "pending": 28,
+  "staked": 0.48,
+  "returned": 0.32,
+  "roi": -33.3,
   "next_stake": 0.06,
   "next": {
    "horse": "Deep Sleep",
