@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-18",
- "generated": "2026-12-18T18:01:35+00:00",
+ "generated": "2026-12-18T18:31:41+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -681,20 +681,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Frankies Dream",
      "trainer": "J Candlish",
      "jockey": "Jason Hart",
-     "odds": "11/4",
+     "odds": "6/5",
      "cloth": 5,
      "form": "420113",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-12",
       "days": 6,
@@ -712,10 +712,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.75
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.56,
+      "dec": 2.2
      }
     }
    ]
@@ -730,20 +730,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 14,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Cleasai",
      "trainer": "R O'Brien",
      "jockey": "Billy Lee",
-     "odds": "25/1",
+     "odds": "16/1",
      "cloth": 1,
      "form": "5",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-11",
       "days": 7,
@@ -761,17 +761,17 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 26.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.7,
+      "dec": 17.0
      }
     },
     {
      "horse": "Transatlantico",
      "trainer": "N Lupini",
      "jockey": "Ben Coen",
-     "odds": "10/1",
+     "odds": "14/1",
      "cloth": 7,
      "form": "64",
      "days": 7,
@@ -799,21 +799,21 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 11.0
+      "dec": 15.0
      }
     },
     {
      "horse": "My Shayla",
      "trainer": "D Marnane",
      "jockey": "Robbie Colgan",
-     "odds": "6/1",
+     "odds": "10/3",
      "cloth": 11,
      "form": "6263",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-09",
       "days": 9,
@@ -831,10 +831,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.0
+      "status": "won",
+      "pnl": 0.2,
+      "bank": 5.7,
+      "dec": 4.33
      }
     }
    ]
@@ -1094,14 +1094,14 @@
  ],
  "bank": {
   "start": 5.98,
-  "end": 5.62,
-  "pnl": -0.36,
-  "settled": 6,
-  "wins": 0,
-  "pending": 18,
-  "staked": 0.36,
-  "returned": 0.0,
-  "roi": -100.0,
+  "end": 5.7,
+  "pnl": -0.28,
+  "settled": 9,
+  "wins": 1,
+  "pending": 15,
+  "staked": 0.54,
+  "returned": 0.26,
+  "roi": -51.9,
   "next_stake": 0.06,
   "next": {
    "horse": "Boombox Baby",
