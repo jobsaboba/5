@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-18",
- "generated": "2026-12-18T07:05:09+00:00",
+ "generated": "2026-12-18T13:01:34+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,20 +9,20 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 28,
-  "races": 17,
+  "horses": 24,
+  "races": 16,
   "meetings": 4,
   "doubtful": 1,
   "by_day": {
-   "1": 2,
-   "2": 2,
+   "1": 1,
+   "2": 1,
    "3": 0,
    "4": 0,
    "5": 1,
    "6": 3,
-   "7": 10,
+   "7": 9,
    "8": 1,
-   "9": 9
+   "9": 8
   }
  },
  "races": [
@@ -72,55 +72,6 @@
       "bank": null,
       "dec": 151.0,
       "next": true
-     }
-    }
-   ]
-  },
-  {
-   "time": "13:58",
-   "meeting": "Southwell",
-   "country": "ENG",
-   "name": "AWC Season 14 Handicap",
-   "distance": "1m 3f 23y",
-   "class": "5",
-   "age": "3YO only",
-   "going": "Standard",
-   "runners_total": 9,
-   "settled": false,
-   "runners": [
-    {
-     "horse": "Exotic Baby",
-     "trainer": "Ian Williams",
-     "jockey": "Ryan Kavanagh",
-     "odds": "5/2",
-     "cloth": 5,
-     "form": "935114",
-     "days": 1,
-     "runs_window": 2,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-17",
-      "days": 1,
-      "meeting": "Chelmsford City",
-      "time": "20:30",
-      "distance": "1m 2f",
-      "race": "Midnite It's Actually Pretty Good Handicap",
-      "class": "5",
-      "going": "Standard",
-      "odds": "7/4",
-      "pos": 4,
-      "runners": 9,
-      "result": "4th",
-      "comment": "Chased leaders, lost place on inside over 5f out, headway over 1f out, no impression"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.5
      }
     }
    ]
@@ -281,7 +232,7 @@
    "class": "",
    "age": "2YO only",
    "going": "Standard",
-   "runners_total": 17,
+   "runners_total": 14,
    "settled": false,
    "runners": [
     {
@@ -379,44 +330,9 @@
    "class": "",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 16,
+   "runners_total": 14,
    "settled": false,
    "runners": [
-    {
-     "horse": "Dancing Steve",
-     "trainer": "A McGuinness",
-     "jockey": "Reserve 1",
-     "odds": "16/1",
-     "cloth": 15,
-     "form": "062577",
-     "days": 7,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-11",
-      "days": 7,
-      "meeting": "Dundalk",
-      "time": "20:15",
-      "distance": "1m 4f",
-      "race": "Happy Christmas From All At Dundalk Stadium Handicap",
-      "class": "",
-      "going": "Standard",
-      "odds": "10/1",
-      "pos": 7,
-      "runners": 14,
-      "result": "7th",
-      "comment": "Tracked leaders, ridden in 4th 2f out, 4th 1f out, no impression"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 17.0
-     }
-    },
     {
      "horse": "Palmezzano",
      "trainer": "D Hogan",
@@ -547,44 +463,9 @@
    "class": "",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 14,
+   "runners_total": 12,
    "settled": false,
    "runners": [
-    {
-     "horse": "Send Harry",
-     "trainer": "Miss E McCutcheon",
-     "jockey": "Rory Mulligan",
-     "odds": "3/1",
-     "cloth": 2,
-     "form": "281022",
-     "days": 2,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-16",
-      "days": 2,
-      "meeting": "Dundalk",
-      "time": "17:30",
-      "distance": "7f",
-      "race": "BAR 1 Betting Best Odds Overnight Handicap",
-      "class": "",
-      "going": "Standard",
-      "odds": "10/3",
-      "pos": 2,
-      "runners": 8,
-      "result": "2nd",
-      "comment": "Led, pushed along over 2f out, ridden over 1f out, no extra and headed over 100 yards out, kept on one pace"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
-     }
-    },
     {
      "horse": "Blue Anthem",
      "trainer": "A McGuinness",
@@ -631,7 +512,7 @@
    "class": "5",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 9,
+   "runners_total": 8,
    "settled": false,
    "runners": [
     {
@@ -667,41 +548,6 @@
       "pnl": null,
       "bank": null,
       "dec": 4.5
-     }
-    },
-    {
-     "horse": "Up The Anti",
-     "trainer": "A W Carroll",
-     "jockey": "Myla Coppins",
-     "odds": "14/1",
-     "cloth": 8,
-     "form": "P92228",
-     "days": 9,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-09",
-      "days": 9,
-      "meeting": "Kempton",
-      "time": "20:30",
-      "distance": "7f",
-      "race": "Try Unibet's New Improved Acca Boosts Handicap",
-      "class": "6",
-      "going": "Standard / Slow",
-      "odds": "22/1",
-      "pos": 8,
-      "runners": 11,
-      "result": "8th",
-      "comment": "Awkward start, towards rear, ridden 2f out, never in contention"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0
      }
     }
    ]
@@ -883,7 +729,7 @@
    "class": "",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 17,
+   "runners_total": 14,
    "settled": false,
    "runners": [
     {
@@ -1252,7 +1098,7 @@
   "pnl": 0.0,
   "settled": 0,
   "wins": 0,
-  "pending": 28,
+  "pending": 24,
   "staked": 0.0,
   "returned": 0.0,
   "roi": 0.0,
