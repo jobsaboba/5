@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-18",
- "generated": "2026-12-18T17:31:37+00:00",
+ "generated": "2026-12-18T18:01:35+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -513,20 +513,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Starsong",
      "trainer": "M Appleby",
      "jockey": "Harry Davies",
-     "odds": "7/2",
+     "odds": "4/1",
      "cloth": 9,
      "form": "520412",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-11",
       "days": 7,
@@ -544,10 +544,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.5
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.62,
+      "dec": 5.0
      }
     }
    ]
@@ -1094,12 +1094,12 @@
  ],
  "bank": {
   "start": 5.98,
-  "end": 5.68,
-  "pnl": -0.3,
-  "settled": 5,
+  "end": 5.62,
+  "pnl": -0.36,
+  "settled": 6,
   "wins": 0,
-  "pending": 19,
-  "staked": 0.3,
+  "pending": 18,
+  "staked": 0.36,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.06,
