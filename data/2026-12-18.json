@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-18",
- "generated": "2026-12-18T18:31:41+00:00",
+ "generated": "2026-12-18T19:02:14+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -763,7 +763,7 @@
       "stake": 0.06,
       "status": "lost",
       "pnl": -0.06,
-      "bank": 5.7,
+      "bank": 5.64,
       "dec": 17.0
      }
     },
@@ -777,8 +777,8 @@
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 11,
+     "result": "11th",
      "last_run": {
       "date": "2026-12-11",
       "days": 7,
@@ -796,9 +796,9 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.64,
       "dec": 15.0
      }
     },
@@ -833,7 +833,7 @@
       "stake": 0.06,
       "status": "won",
       "pnl": 0.2,
-      "bank": 5.7,
+      "bank": 5.64,
       "dec": 4.33
      }
     }
@@ -1094,14 +1094,14 @@
  ],
  "bank": {
   "start": 5.98,
-  "end": 5.7,
-  "pnl": -0.28,
-  "settled": 9,
+  "end": 5.64,
+  "pnl": -0.34,
+  "settled": 10,
   "wins": 1,
-  "pending": 15,
-  "staked": 0.54,
+  "pending": 14,
+  "staked": 0.6,
   "returned": 0.26,
-  "roi": -51.9,
+  "roi": -56.7,
   "next_stake": 0.06,
   "next": {
    "horse": "Boombox Baby",
