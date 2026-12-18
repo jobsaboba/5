@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-18",
- "generated": "2026-12-18T17:01:31+00:00",
+ "generated": "2026-12-18T17:31:37+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -343,8 +343,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 14,
+     "result": "14th",
      "last_run": {
       "date": "2026-12-09",
       "days": 9,
@@ -362,9 +362,9 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.74,
       "dec": 19.0
      }
     },
@@ -399,7 +399,7 @@
       "stake": 0.06,
       "status": "lost",
       "pnl": -0.06,
-      "bank": 5.8,
+      "bank": 5.74,
       "dec": 11.0
      }
     }
@@ -464,20 +464,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Blue Anthem",
      "trainer": "A McGuinness",
      "jockey": "Rory Cleary",
-     "odds": "12/1",
+     "odds": "9/1",
      "cloth": 14,
      "form": "584436",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-11",
       "days": 7,
@@ -495,10 +495,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 13.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.68,
+      "dec": 10.0
      }
     }
    ]
@@ -1094,12 +1094,12 @@
  ],
  "bank": {
   "start": 5.98,
-  "end": 5.8,
-  "pnl": -0.18,
-  "settled": 3,
+  "end": 5.68,
+  "pnl": -0.3,
+  "settled": 5,
   "wins": 0,
-  "pending": 21,
-  "staked": 0.18,
+  "pending": 19,
+  "staked": 0.3,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.06,
