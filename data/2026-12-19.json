@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-19",
- "generated": "2026-12-19T07:05:10+00:00",
+ "generated": "2026-12-19T13:01:35+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,7 +9,7 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 35,
+  "horses": 34,
   "races": 22,
   "meetings": 6,
   "doubtful": 1,
@@ -20,7 +20,7 @@
    "4": 3,
    "5": 3,
    "6": 5,
-   "7": 12,
+   "7": 11,
    "8": 6,
    "9": 2
   }
@@ -218,21 +218,21 @@
    "class": "",
    "age": "5YO plus",
    "going": "Good-good to yielding in places",
-   "runners_total": 19,
-   "settled": false,
+   "runners_total": 15,
+   "settled": true,
    "runners": [
     {
      "horse": "Toor Khov",
      "trainer": "Ms M Flynn",
      "jockey": "Liam Quinlan",
-     "odds": "20/1",
+     "odds": "10/1",
      "cloth": 8,
      "form": "24-0P09",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
      "pos": 0,
-     "result": "",
+     "result": "BD",
      "last_run": {
       "date": "2026-12-13",
       "days": 6,
@@ -250,10 +250,10 @@
      },
      "bet": {
       "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 21.0
+      "status": "lost",
+      "pnl": -0.06,
+      "bank": 5.58,
+      "dec": 11.0
      }
     }
    ]
@@ -449,7 +449,7 @@
    "class": "6",
    "age": "2YO only",
    "going": "Standard",
-   "runners_total": 11,
+   "runners_total": 10,
    "settled": false,
    "runners": [
     {
@@ -694,7 +694,7 @@
    "class": "5",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 9,
+   "runners_total": 8,
    "settled": false,
    "runners": [
     {
@@ -995,7 +995,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 8,
+   "runners_total": 7,
    "settled": false,
    "runners": [
     {
@@ -1101,41 +1101,6 @@
       "pnl": null,
       "bank": null,
       "dec": 13.0
-     }
-    },
-    {
-     "horse": "Tasever",
-     "trainer": "P Morris",
-     "jockey": "D Nolan",
-     "odds": "8/1",
-     "cloth": 8,
-     "form": "077724",
-     "days": 7,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-12",
-      "days": 7,
-      "meeting": "Newcastle",
-      "time": "19:15",
-      "distance": "1m 5y",
-      "race": "AWC Finals Day At Newcastle 'Hands And Heels' Apprentice Handicap",
-      "class": "5",
-      "going": "Standard",
-      "odds": "6/1",
-      "pos": 4,
-      "runners": 9,
-      "result": "4th",
-      "comment": "Led, pushed along well over 1f out, headed over 1f out and one pace"
-     },
-     "bet": {
-      "stake": 0.06,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
      }
     },
     {
@@ -1450,7 +1415,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 14,
+   "runners_total": 13,
    "settled": false,
    "runners": [
     {
@@ -1563,14 +1528,14 @@
  ],
  "bank": {
   "start": 5.64,
-  "end": 5.64,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 5.58,
+  "pnl": -0.06,
+  "settled": 1,
   "wins": 0,
-  "pending": 35,
-  "staked": 0.0,
+  "pending": 33,
+  "staked": 0.06,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.06,
   "next": {
    "horse": "Mount Frisco",
