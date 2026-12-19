@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-19",
- "generated": "2026-12-19T15:01:34+00:00",
+ "generated": "2026-12-19T15:31:40+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -646,20 +646,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Golspie",
      "trainer": "P Morris",
      "jockey": "Dylan Hogan",
-     "odds": "6/1",
+     "odds": "7/2",
      "cloth": 6,
      "form": "421214",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-12",
       "days": 7,
@@ -677,10 +677,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.41,
+      "dec": 4.5
      }
     }
    ]
@@ -695,20 +695,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Alondra",
      "trainer": "S Dixon",
      "jockey": "Christian Howarth",
-     "odds": "12/1",
+     "odds": "10/1",
      "cloth": 4,
      "form": "107D77",
      "days": 2,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-17",
       "days": 2,
@@ -726,24 +726,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 13.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.31,
+      "dec": 11.0
      }
     },
     {
      "horse": "Beauzon",
      "trainer": "Ian Williams",
      "jockey": "L Morris",
-     "odds": "33/1",
+     "odds": "50/1",
      "cloth": 9,
      "form": "006008",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-12",
       "days": 7,
@@ -761,10 +761,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 34.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.31,
+      "dec": 51.0
      }
     }
    ]
@@ -1528,12 +1528,12 @@
  ],
  "bank": {
   "start": 5.64,
-  "end": 5.46,
-  "pnl": -0.18,
-  "settled": 3,
+  "end": 5.31,
+  "pnl": -0.33,
+  "settled": 6,
   "wins": 0,
-  "pending": 31,
-  "staked": 0.18,
+  "pending": 28,
+  "staked": 0.33,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.05,
