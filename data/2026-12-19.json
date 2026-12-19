@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-19",
- "generated": "2026-12-19T14:31:38+00:00",
+ "generated": "2026-12-19T15:01:34+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -735,7 +735,7 @@
     {
      "horse": "Beauzon",
      "trainer": "Ian Williams",
-     "jockey": "William Cox",
+     "jockey": "L Morris",
      "odds": "33/1",
      "cloth": 9,
      "form": "006008",
