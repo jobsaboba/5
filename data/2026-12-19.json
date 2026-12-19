@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-19",
- "generated": "2026-12-19T18:01:41+00:00",
+ "generated": "2026-12-19T18:31:38+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1283,20 +1283,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Candy Warhol",
      "trainer": "S Dixon",
      "jockey": "Christian Howarth",
-     "odds": "8/1",
+     "odds": "12/1",
      "cloth": 7,
      "form": "600756",
      "days": 4,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 8,
+     "result": "8th",
      "last_run": {
       "date": "2026-12-15",
       "days": 4,
@@ -1314,24 +1314,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.14,
+      "dec": 13.0
      }
     },
     {
      "horse": "Ardaddy",
      "trainer": "M Appleby",
      "jockey": "Alistair Rawlinson",
-     "odds": "3/1",
+     "odds": "2/1",
      "cloth": 5,
      "form": "730625",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-12",
       "days": 7,
@@ -1349,10 +1349,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.14,
+      "dec": 3.0
      }
     }
    ]
@@ -1528,14 +1528,14 @@
  ],
  "bank": {
   "start": 5.64,
-  "end": 5.24,
-  "pnl": -0.4,
-  "settled": 16,
+  "end": 5.14,
+  "pnl": -0.5,
+  "settled": 18,
   "wins": 3,
-  "pending": 18,
-  "staked": 0.83,
+  "pending": 16,
+  "staked": 0.93,
   "returned": 0.43,
-  "roi": -48.2,
+  "roi": -53.8,
   "next_stake": 0.05,
   "next": {
    "horse": "Mount Frisco",
