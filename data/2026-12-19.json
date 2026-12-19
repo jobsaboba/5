@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-19",
- "generated": "2026-12-19T18:31:38+00:00",
+ "generated": "2026-12-19T19:01:42+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1367,20 +1367,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 11,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Lumenbourg",
      "trainer": "K Scott",
      "jockey": "Rhys Elliott",
-     "odds": "7/1",
+     "odds": "10/3",
      "cloth": 6,
      "form": "230334",
      "days": 1,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-18",
       "days": 1,
@@ -1398,10 +1398,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 8.0
+      "status": "won",
+      "pnl": 0.17,
+      "bank": 5.31,
+      "dec": 4.33
      }
     }
    ]
@@ -1528,14 +1528,14 @@
  ],
  "bank": {
   "start": 5.64,
-  "end": 5.14,
-  "pnl": -0.5,
-  "settled": 18,
-  "wins": 3,
-  "pending": 16,
-  "staked": 0.93,
-  "returned": 0.43,
-  "roi": -53.8,
+  "end": 5.31,
+  "pnl": -0.33,
+  "settled": 19,
+  "wins": 4,
+  "pending": 15,
+  "staked": 0.98,
+  "returned": 0.65,
+  "roi": -33.7,
   "next_stake": 0.05,
   "next": {
    "horse": "Mount Frisco",
