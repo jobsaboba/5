@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-19",
- "generated": "2026-12-19T17:01:34+00:00",
+ "generated": "2026-12-19T17:31:58+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -877,20 +877,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 13,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Blue Hill",
      "trainer": "Adam Kirby",
      "jockey": "Shay Farmer",
-     "odds": "7/2",
+     "odds": "3/1",
      "cloth": 1,
      "form": "734351",
      "days": 5,
      "runs_window": 2,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-14",
       "days": 5,
@@ -908,24 +908,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.5
+      "status": "won",
+      "pnl": 0.15,
+      "bank": 5.41,
+      "dec": 4.0
      }
     },
     {
      "horse": "Shielas Well",
      "trainer": "Ian Williams",
      "jockey": "Ryan Kavanagh",
-     "odds": "13/2",
+     "odds": "15/2",
      "cloth": 11,
      "form": "300632",
      "days": 5,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-14",
       "days": 5,
@@ -943,24 +943,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.5
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.41,
+      "dec": 8.5
      }
     },
     {
      "horse": "Magic Runner",
      "trainer": "Mrs R Carr",
      "jockey": "L Morris",
-     "odds": "8/1",
+     "odds": "10/1",
      "cloth": 12,
      "form": "893432",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-12",
       "days": 7,
@@ -978,10 +978,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.41,
+      "dec": 11.0
      }
     }
    ]
@@ -996,20 +996,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Dragonflame",
      "trainer": "R Menzies",
      "jockey": "Kaiya Fraser",
-     "odds": "9/2",
+     "odds": "13/8",
      "cloth": 6,
      "form": "060711",
      "days": 1,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-18",
       "days": 1,
@@ -1027,24 +1027,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.5
+      "status": "won",
+      "pnl": 0.08,
+      "bank": 5.34,
+      "dec": 2.62
      }
     },
     {
      "horse": "Bajan Bandit",
      "trainer": "P Morris",
      "jockey": "Dylan Hogan",
-     "odds": "10/1",
+     "odds": "15/2",
      "cloth": 2,
      "form": "321245",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-12",
       "days": 7,
@@ -1062,24 +1062,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.34,
+      "dec": 8.5
      }
     },
     {
      "horse": "Made All",
      "trainer": "S England",
      "jockey": "O J Orr",
-     "odds": "12/1",
+     "odds": "20/1",
      "cloth": 4,
      "form": "365904",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-12",
       "days": 7,
@@ -1097,24 +1097,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 13.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.34,
+      "dec": 21.0
      }
     },
     {
      "horse": "Spent All Me Money",
      "trainer": "H Palmer",
      "jockey": "C Lee",
-     "odds": "9/4",
+     "odds": "6/4",
      "cloth": 7,
      "form": "003021",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-11",
       "days": 8,
@@ -1132,10 +1132,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.25
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.34,
+      "dec": 2.5
      }
     }
    ]
@@ -1528,14 +1528,14 @@
  ],
  "bank": {
   "start": 5.64,
-  "end": 5.36,
-  "pnl": -0.28,
-  "settled": 7,
-  "wins": 1,
-  "pending": 27,
-  "staked": 0.38,
-  "returned": 0.1,
-  "roi": -73.7,
+  "end": 5.34,
+  "pnl": -0.3,
+  "settled": 14,
+  "wins": 3,
+  "pending": 20,
+  "staked": 0.73,
+  "returned": 0.43,
+  "roi": -41.1,
   "next_stake": 0.05,
   "next": {
    "horse": "Mount Frisco",
