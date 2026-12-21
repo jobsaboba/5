@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-21",
- "generated": "2026-12-21T18:00:59+00:00",
+ "generated": "2026-12-21T19:01:20+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -617,21 +617,21 @@
    "class": "4",
    "age": "2YO only",
    "going": "Standard",
-   "runners_total": 11,
-   "settled": false,
+   "runners_total": 9,
+   "settled": true,
    "runners": [
     {
      "horse": "Backstage Pass",
      "trainer": "E Bethell",
      "jockey": "David Probert",
-     "odds": "66/1",
+     "odds": "50/1",
      "cloth": 2,
      "form": "46",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-12",
       "days": 9,
@@ -649,10 +649,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 67.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.9,
+      "dec": 51.0
      }
     }
    ]
@@ -1031,12 +1031,12 @@
  ],
  "bank": {
   "start": 5.3,
-  "end": 4.95,
-  "pnl": -0.35,
-  "settled": 7,
+  "end": 4.9,
+  "pnl": -0.4,
+  "settled": 8,
   "wins": 0,
-  "pending": 16,
-  "staked": 0.35,
+  "pending": 15,
+  "staked": 0.4,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.05,
