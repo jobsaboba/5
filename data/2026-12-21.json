@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-21",
- "generated": "2026-12-21T14:31:21+00:00",
+ "generated": "2026-12-21T17:01:11+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -366,20 +366,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Cavalry Call",
      "trainer": "P Morris",
      "jockey": "Paddy Bradley",
-     "odds": "5/1",
+     "odds": "10/3",
      "cloth": 10,
      "form": "083212",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-15",
       "days": 6,
@@ -397,24 +397,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.1,
+      "dec": 4.33
      }
     },
     {
      "horse": "Saxophonic",
      "trainer": "D M Simcock",
      "jockey": "Rowan Scott",
-     "odds": "6/1",
+     "odds": "7/1",
      "cloth": 8,
      "form": "131412",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-14",
       "days": 7,
@@ -432,24 +432,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.1,
+      "dec": 8.0
      }
     },
     {
      "horse": "Pulsar Star",
      "trainer": "T Faulkner",
      "jockey": "Marco Ghiani",
-     "odds": "4/1",
+     "odds": "6/1",
      "cloth": 2,
      "form": "685682",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 9,
+     "result": "9th",
      "last_run": {
       "date": "2026-12-12",
       "days": 9,
@@ -467,10 +467,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.1,
+      "dec": 7.0
      }
     }
    ]
@@ -1031,12 +1031,12 @@
  ],
  "bank": {
   "start": 5.3,
-  "end": 5.25,
-  "pnl": -0.05,
-  "settled": 1,
+  "end": 5.1,
+  "pnl": -0.2,
+  "settled": 4,
   "wins": 0,
-  "pending": 22,
-  "staked": 0.05,
+  "pending": 19,
+  "staked": 0.2,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.05,
