@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-21",
- "generated": "2026-12-21T19:31:35+00:00",
+ "generated": "2026-12-21T20:31:21+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -800,20 +800,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Book Of Life",
      "trainer": "P Morris",
      "jockey": "Paddy Bradley",
-     "odds": "2/1",
+     "odds": "6/5",
      "cloth": 1,
      "form": "443342",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-15",
       "days": 6,
@@ -831,10 +831,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.0
+      "status": "won",
+      "pnl": 0.06,
+      "bank": 4.9,
+      "dec": 2.2
      }
     },
     {
@@ -847,8 +847,8 @@
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-15",
       "days": 6,
@@ -866,9 +866,9 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.9,
       "dec": 2.62
      }
     }
@@ -1031,14 +1031,14 @@
  ],
  "bank": {
   "start": 5.3,
-  "end": 4.89,
-  "pnl": -0.41,
-  "settled": 10,
-  "wins": 1,
-  "pending": 13,
-  "staked": 0.5,
-  "returned": 0.09,
-  "roi": -82.0,
+  "end": 4.9,
+  "pnl": -0.4,
+  "settled": 12,
+  "wins": 2,
+  "pending": 11,
+  "staked": 0.6,
+  "returned": 0.2,
+  "roi": -66.7,
   "next_stake": 0.05,
   "next": {
    "horse": "Glance At Me",
