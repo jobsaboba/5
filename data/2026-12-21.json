@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-21",
- "generated": "2026-12-21T19:01:20+00:00",
+ "generated": "2026-12-21T19:31:35+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -667,20 +667,20 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Azure Zain",
      "trainer": "R A Fahey",
      "jockey": "O J Orr",
-     "odds": "5/1",
+     "odds": "7/2",
      "cloth": 2,
      "form": "637752",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-14",
       "days": 7,
@@ -698,24 +698,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.89,
+      "dec": 4.5
      }
     },
     {
      "horse": "Freddie's Star",
      "trainer": "R A Teal",
      "jockey": "Marco Ghiani",
-     "odds": "7/4",
+     "odds": "8/11",
      "cloth": 1,
      "form": "475151",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-14",
       "days": 7,
@@ -733,10 +733,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.75
+      "status": "won",
+      "pnl": 0.04,
+      "bank": 4.89,
+      "dec": 1.73
      }
     }
    ]
@@ -1031,14 +1031,14 @@
  ],
  "bank": {
   "start": 5.3,
-  "end": 4.9,
-  "pnl": -0.4,
-  "settled": 8,
-  "wins": 0,
-  "pending": 15,
-  "staked": 0.4,
-  "returned": 0.0,
-  "roi": -100.0,
+  "end": 4.89,
+  "pnl": -0.41,
+  "settled": 10,
+  "wins": 1,
+  "pending": 13,
+  "staked": 0.5,
+  "returned": 0.09,
+  "roi": -82.0,
   "next_stake": 0.05,
   "next": {
    "horse": "Glance At Me",
