@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-21",
- "generated": "2026-12-21T20:31:21+00:00",
+ "generated": "2026-12-21T21:01:12+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -884,20 +884,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Age Of Time",
      "trainer": "A W Carroll",
      "jockey": "Darragh O'Sullivan",
-     "odds": "5/1",
+     "odds": "11/2",
      "cloth": 3,
      "form": "856094",
      "days": 2,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-19",
       "days": 2,
@@ -915,24 +915,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.92,
+      "dec": 6.5
      }
     },
     {
      "horse": "Cy Twombly",
      "trainer": "J Mackie",
      "jockey": "Lewis Edmunds",
-     "odds": "10/1",
+     "odds": "10/3",
      "cloth": 2,
      "form": "837365",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-15",
       "days": 6,
@@ -950,24 +950,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
+      "status": "won",
+      "pnl": 0.17,
+      "bank": 4.92,
+      "dec": 4.33
      }
     },
     {
      "horse": "Miss Gold",
      "trainer": "D Flood",
      "jockey": "Shay Farmer",
-     "odds": "50/1",
+     "odds": "100/1",
      "cloth": 8,
      "form": "988905",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-15",
       "days": 6,
@@ -985,24 +985,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 51.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.92,
+      "dec": 101.0
      }
     },
     {
      "horse": "Blue Samuna",
      "trainer": "James Owen",
      "jockey": "Cieren Fallon",
-     "odds": "7/4",
+     "odds": "9/4",
      "cloth": 1,
      "form": "045622",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-14",
       "days": 7,
@@ -1020,10 +1020,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.75
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.92,
+      "dec": 3.25
      }
     }
    ]
@@ -1031,14 +1031,14 @@
  ],
  "bank": {
   "start": 5.3,
-  "end": 4.9,
-  "pnl": -0.4,
-  "settled": 12,
-  "wins": 2,
-  "pending": 11,
-  "staked": 0.6,
-  "returned": 0.2,
-  "roi": -66.7,
+  "end": 4.92,
+  "pnl": -0.38,
+  "settled": 16,
+  "wins": 3,
+  "pending": 7,
+  "staked": 0.8,
+  "returned": 0.42,
+  "roi": -47.5,
   "next_stake": 0.05,
   "next": {
    "horse": "Glance At Me",
