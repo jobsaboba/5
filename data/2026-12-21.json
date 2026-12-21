@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-21",
- "generated": "2026-12-21T13:01:20+00:00",
+ "generated": "2026-12-21T14:31:21+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -135,20 +135,20 @@
    "age": "4YO plus",
    "going": "Good",
    "runners_total": 13,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Saucats",
      "trainer": "S Hosie",
      "jockey": "Callum Pritchard",
-     "odds": "20/1",
+     "odds": "11/1",
      "cloth": 7,
      "form": "371406",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
      "pos": 0,
-     "result": "",
+     "result": "PU",
      "last_run": {
       "date": "2026-12-13",
       "days": 8,
@@ -166,10 +166,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 21.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.25,
+      "dec": 12.0
      }
     }
    ]
@@ -1031,14 +1031,14 @@
  ],
  "bank": {
   "start": 5.3,
-  "end": 5.3,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 5.25,
+  "pnl": -0.05,
+  "settled": 1,
   "wins": 0,
-  "pending": 23,
-  "staked": 0.0,
+  "pending": 22,
+  "staked": 0.05,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.05,
   "next": {
    "horse": "Glance At Me",
