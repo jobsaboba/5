@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-21",
- "generated": "2026-12-21T17:01:11+00:00",
+ "generated": "2026-12-21T17:31:27+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -485,20 +485,20 @@
    "age": "3YO only",
    "going": "Standard",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Mooncoin",
      "trainer": "Jack Jones",
      "jockey": "Cieren Fallon",
-     "odds": "3/1",
+     "odds": "10/3",
      "cloth": 8,
      "form": "909323",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-14",
       "days": 7,
@@ -516,24 +516,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.0,
+      "dec": 4.33
      }
     },
     {
      "horse": "Palliser",
      "trainer": "A Watson",
      "jockey": "L Morris",
-     "odds": "7/2",
+     "odds": "4/1",
      "cloth": 7,
      "form": "402221",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-12",
       "days": 9,
@@ -551,10 +551,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.5
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 5.0,
+      "dec": 5.0
      }
     }
    ]
@@ -1031,12 +1031,12 @@
  ],
  "bank": {
   "start": 5.3,
-  "end": 5.1,
-  "pnl": -0.2,
-  "settled": 4,
+  "end": 5.0,
+  "pnl": -0.3,
+  "settled": 6,
   "wins": 0,
-  "pending": 19,
-  "staked": 0.2,
+  "pending": 17,
+  "staked": 0.3,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.05,
