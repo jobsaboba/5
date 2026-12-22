@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-22",
- "generated": "2026-12-22T13:00:59+00:00",
+ "generated": "2026-12-22T17:01:01+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -219,20 +219,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Mohave Desert",
      "trainer": "I Furtado",
      "jockey": "Elle-May Croot",
-     "odds": "25/1",
+     "odds": "80/1",
      "cloth": 4,
      "form": "6",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-15",
       "days": 7,
@@ -250,10 +250,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 26.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.87,
+      "dec": 81.0
      }
     }
    ]
@@ -849,14 +849,14 @@
  ],
  "bank": {
   "start": 4.92,
-  "end": 4.92,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 4.87,
+  "pnl": -0.05,
+  "settled": 1,
   "wins": 0,
-  "pending": 19,
-  "staked": 0.0,
+  "pending": 18,
+  "staked": 0.05,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.05,
   "next": {
    "horse": "Cuzco Du Mathan",
