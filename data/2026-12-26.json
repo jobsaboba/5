@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-26",
- "generated": "2026-12-26T16:32:22+00:00",
+ "generated": "2026-12-26T17:32:02+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1268,7 +1268,7 @@
      "horse": "King's Code",
      "trainer": "P D Evans",
      "jockey": "J F Egan",
-     "odds": "8/1",
+     "odds": "6/1",
      "cloth": 5,
      "form": "887396",
      "days": 6,
@@ -1296,7 +1296,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 9.0
+      "dec": 7.0
      }
     }
    ]
