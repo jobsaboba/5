@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-26",
- "generated": "2026-12-26T14:32:22+00:00",
+ "generated": "2026-12-26T15:01:56+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -779,20 +779,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Aqua Bear",
      "trainer": "Ian Williams",
      "jockey": "Edward Greatrex",
-     "odds": "11/4",
+     "odds": "5/1",
      "cloth": 6,
      "form": "300081",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-18",
       "days": 8,
@@ -810,10 +810,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.75
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.6,
+      "dec": 6.0
      }
     }
    ]
@@ -1423,14 +1423,14 @@
  ],
  "bank": {
   "start": 4.82,
-  "end": 4.65,
-  "pnl": -0.17,
-  "settled": 10,
+  "end": 4.6,
+  "pnl": -0.22,
+  "settled": 11,
   "wins": 1,
-  "pending": 21,
-  "staked": 0.5,
+  "pending": 20,
+  "staked": 0.55,
   "returned": 0.33,
-  "roi": -34.0,
+  "roi": -40.0,
   "next_stake": 0.05,
   "next": {
    "horse": "Miss Bo Peep",
