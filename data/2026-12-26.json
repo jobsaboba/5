@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-26",
- "generated": "2026-12-26T17:32:02+00:00",
+ "generated": "2026-12-26T18:02:14+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1262,7 +1262,7 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "King's Code",
@@ -1274,8 +1274,8 @@
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-20",
       "days": 6,
@@ -1293,9 +1293,9 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 4.36,
       "dec": 7.0
      }
     }
@@ -1311,20 +1311,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Beaming Light",
      "trainer": "D Loughnane",
      "jockey": "Cieren Fallon",
-     "odds": "5/1",
+     "odds": "10/3",
      "cloth": 8,
      "form": "047372",
      "days": 5,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-21",
       "days": 5,
@@ -1342,24 +1342,24 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 4.24,
+      "dec": 4.33
      }
     },
     {
      "horse": "Perfect Judgement",
      "trainer": "H Palmer",
      "jockey": "Jason Watson",
-     "odds": "9/2",
+     "odds": "5/1",
      "cloth": 4,
      "form": "025885",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-19",
       "days": 7,
@@ -1377,24 +1377,24 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.5
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 4.24,
+      "dec": 6.0
      }
     },
     {
      "horse": "Shielas Well",
      "trainer": "Ian Williams",
      "jockey": "C Lee",
-     "odds": "15/2",
+     "odds": "13/2",
      "cloth": 9,
      "form": "006323",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-19",
       "days": 7,
@@ -1412,10 +1412,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 8.5
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 4.24,
+      "dec": 7.5
      }
     }
    ]
@@ -1423,14 +1423,14 @@
  ],
  "bank": {
   "start": 4.82,
-  "end": 4.4,
-  "pnl": -0.42,
-  "settled": 20,
+  "end": 4.24,
+  "pnl": -0.58,
+  "settled": 24,
   "wins": 3,
-  "pending": 11,
-  "staked": 0.97,
+  "pending": 7,
+  "staked": 1.13,
   "returned": 0.55,
-  "roi": -43.3,
+  "roi": -51.3,
   "next_stake": 0.04,
   "next": {
    "horse": "Miss Bo Peep",
