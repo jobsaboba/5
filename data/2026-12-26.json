@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-26",
- "generated": "2026-12-26T07:05:18+00:00",
+ "generated": "2026-12-26T13:02:05+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,8 +9,8 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 33,
-  "races": 23,
+  "horses": 31,
+  "races": 22,
   "meetings": 9,
   "doubtful": 0,
   "by_day": {
@@ -21,8 +21,8 @@
    "5": 4,
    "6": 4,
    "7": 7,
-   "8": 4,
-   "9": 13
+   "8": 3,
+   "9": 12
   }
  },
  "races": [
@@ -196,55 +196,6 @@
    ]
   },
   {
-   "time": "11:52",
-   "meeting": "Wetherby",
-   "country": "ENG",
-   "name": "Boyle Sports We're Open In Wetherby Mares' Maiden Hurdle (GBB Race)",
-   "distance": "2m 3f 154y",
-   "class": "4",
-   "age": "4YO plus",
-   "going": "Good-good to soft in places",
-   "runners_total": 13,
-   "settled": false,
-   "runners": [
-    {
-     "horse": "Stevies Dream",
-     "trainer": "M Walford",
-     "jockey": "Jamie Hamilton",
-     "odds": "100/1",
-     "cloth": 12,
-     "form": "9P",
-     "days": 9,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-17",
-      "days": 9,
-      "meeting": "Catterick",
-      "time": "13:04",
-      "distance": "2m 3f 66y",
-      "race": "Every Race Live On Racing TV Novices' Hurdle (GBB Race)",
-      "class": "4",
-      "going": "Good",
-      "odds": "125/1",
-      "pos": 0,
-      "runners": 5,
-      "result": "PU",
-      "comment": "Untidy throughout, towards rear, struggling 7th, tailed off when pulled up before 2 out"
-     },
-     "bet": {
-      "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 101.0
-     }
-    }
-   ]
-  },
-  {
    "time": "12:05",
    "meeting": "Leopardstown",
    "country": "IRE",
@@ -253,21 +204,21 @@
    "class": "",
    "age": "4YO only",
    "going": "Hurdle: yielding; chase: good-good to yielding in places",
-   "runners_total": 21,
-   "settled": false,
+   "runners_total": 20,
+   "settled": true,
    "runners": [
     {
      "horse": "Deralo Ir",
      "trainer": "A J Martin",
      "jockey": "Daniel King",
-     "odds": "50/1",
+     "odds": "200/1",
      "cloth": 4,
      "form": "87",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-19",
       "days": 7,
@@ -285,10 +236,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 51.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.77,
+      "dec": 201.0
      }
     }
    ]
@@ -400,21 +351,21 @@
    "class": "5",
    "age": "4YO plus",
    "going": "Good-good to soft in places",
-   "runners_total": 11,
-   "settled": false,
+   "runners_total": 9,
+   "settled": true,
    "runners": [
     {
      "horse": "Big Jon",
      "trainer": "R Menzies",
      "jockey": "Ben Godfrey",
-     "odds": "20/1",
+     "odds": "28/1",
      "cloth": 11,
      "form": "7007-0F",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-17",
       "days": 9,
@@ -432,10 +383,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 21.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.72,
+      "dec": 29.0
      }
     }
    ]
@@ -1058,44 +1009,9 @@
    "class": "5",
    "age": "3YO plus",
    "going": "Good-good to soft in places",
-   "runners_total": 14,
+   "runners_total": 10,
    "settled": false,
    "runners": [
-    {
-     "horse": "Ned Broy",
-     "trainer": "I Jardine",
-     "jockey": "Nathan Moscrop",
-     "odds": "16/1",
-     "cloth": 9,
-     "form": "068-8",
-     "days": 8,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-18",
-      "days": 8,
-      "meeting": "Uttoxeter",
-      "time": "14:42",
-      "distance": "1m 7f 168y",
-      "race": "APB Group Novices' Limited Handicap Hurdle",
-      "class": "5",
-      "going": "Soft",
-      "odds": "16/1",
-      "pos": 8,
-      "runners": 13,
-      "result": "8th",
-      "comment": "Chased leaders, hampered and no extra 3 out"
-     },
-     "bet": {
-      "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 17.0
-     }
-    },
     {
      "horse": "Avandra",
      "trainer": "Miss J E Foster",
@@ -1507,14 +1423,14 @@
  ],
  "bank": {
   "start": 4.82,
-  "end": 4.82,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 4.72,
+  "pnl": -0.1,
+  "settled": 2,
   "wins": 0,
-  "pending": 33,
-  "staked": 0.0,
+  "pending": 29,
+  "staked": 0.1,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.05,
   "next": {
    "horse": "Madame De Sevigne",
