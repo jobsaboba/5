@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-26",
- "generated": "2026-12-26T16:02:18+00:00",
+ "generated": "2026-12-26T16:32:22+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -1092,7 +1092,7 @@
       "stake": 0.05,
       "status": "won",
       "pnl": 0.07,
-      "bank": 4.53,
+      "bank": 4.48,
       "dec": 2.38
      }
     },
@@ -1127,7 +1127,7 @@
       "stake": 0.05,
       "status": "lost",
       "pnl": -0.05,
-      "bank": 4.53,
+      "bank": 4.48,
       "dec": 6.5
      }
     },
@@ -1141,8 +1141,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-17",
       "days": 9,
@@ -1160,9 +1160,9 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.48,
       "dec": 8.5
      }
     }
@@ -1208,10 +1208,10 @@
       "comment": "Raced in rear, ridden over 1f out, kept on and headway inside final furlong, no extra towards finish"
      },
      "bet": {
-      "stake": 0.05,
+      "stake": 0.04,
       "status": "lost",
-      "pnl": -0.05,
-      "bank": 4.43,
+      "pnl": -0.04,
+      "bank": 4.4,
       "dec": 2.5
      }
     },
@@ -1243,10 +1243,10 @@
       "comment": "Very slowly away, joined main group after 1f out, headway on outer over 3f out, every chance inside final furlong, nearest finish"
      },
      "bet": {
-      "stake": 0.05,
+      "stake": 0.04,
       "status": "lost",
-      "pnl": -0.05,
-      "bank": 4.43,
+      "pnl": -0.04,
+      "bank": 4.4,
       "dec": 9.5
      }
     }
@@ -1423,14 +1423,14 @@
  ],
  "bank": {
   "start": 4.82,
-  "end": 4.43,
-  "pnl": -0.39,
-  "settled": 19,
+  "end": 4.4,
+  "pnl": -0.42,
+  "settled": 20,
   "wins": 3,
-  "pending": 12,
-  "staked": 0.94,
+  "pending": 11,
+  "staked": 0.97,
   "returned": 0.55,
-  "roi": -41.5,
+  "roi": -43.3,
   "next_stake": 0.04,
   "next": {
    "horse": "Miss Bo Peep",
