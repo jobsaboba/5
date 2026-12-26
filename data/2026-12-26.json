@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-26",
- "generated": "2026-12-26T14:01:56+00:00",
+ "generated": "2026-12-26T14:32:22+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -583,20 +583,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Dapper Guest",
      "trainer": "G G Margarson",
      "jockey": "Connor Planas",
-     "odds": "10/1",
+     "odds": "18/1",
      "cloth": 5,
      "form": "004634",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-19",
       "days": 7,
@@ -614,10 +614,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.75,
+      "dec": 19.0
      }
     }
    ]
@@ -632,20 +632,20 @@
    "age": "4YO plus",
    "going": "Good-good to firm in places on chase course",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Storm Cracker",
      "trainer": "Ben Clarke",
      "jockey": "Jack Stenhouse",
-     "odds": "66/1",
+     "odds": "25/1",
      "cloth": 8,
      "form": "92-3P9",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-17",
       "days": 9,
@@ -663,10 +663,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 67.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.7,
+      "dec": 26.0
      }
     }
    ]
@@ -730,20 +730,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Valdoro",
      "trainer": "Dylan Cunha",
      "jockey": "Cieren Fallon",
-     "odds": "3/1",
+     "odds": "7/2",
      "cloth": 4,
      "form": "349152",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-19",
       "days": 7,
@@ -761,10 +761,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.65,
+      "dec": 4.5
      }
     }
    ]
@@ -1423,14 +1423,14 @@
  ],
  "bank": {
   "start": 4.82,
-  "end": 4.8,
-  "pnl": -0.02,
-  "settled": 7,
+  "end": 4.65,
+  "pnl": -0.17,
+  "settled": 10,
   "wins": 1,
-  "pending": 24,
-  "staked": 0.35,
+  "pending": 21,
+  "staked": 0.5,
   "returned": 0.33,
-  "roi": -5.7,
+  "roi": -34.0,
   "next_stake": 0.05,
   "next": {
    "horse": "Miss Bo Peep",
