@@ -1,0 +1,1527 @@
+{
+ "app": "5",
+ "date": "2026-12-26",
+ "generated": "2026-12-26T07:05:18+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 9,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 33,
+  "races": 23,
+  "meetings": 9,
+  "doubtful": 0,
+  "by_day": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 1,
+   "5": 4,
+   "6": 4,
+   "7": 7,
+   "8": 4,
+   "9": 13
+  }
+ },
+ "races": [
+  {
+   "time": "11:15",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "ARC All Weather Bonus Handicap",
+   "distance": "1m 1y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Madame De Sevigne",
+     "trainer": "D Donovan",
+     "jockey": "David Probert",
+     "odds": "10/3",
+     "cloth": 3,
+     "form": "904441",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 5,
+      "meeting": "Wolverhampton",
+      "time": "19:30",
+      "distance": "1m 142y",
+      "race": "AWC Season 14 Fillies' Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "5/2",
+      "pos": 1,
+      "runners": 6,
+      "result": "1st",
+      "comment": "Held up in rear, switched right final bend, ran on well inside final furlong, led towards finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 4.33,
+      "next": true
+     }
+    },
+    {
+     "horse": "This Farh",
+     "trainer": "D Loughnane",
+     "jockey": "Rowan Scott",
+     "odds": "16/1",
+     "cloth": 1,
+     "form": "666195",
+     "days": 6,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-20",
+      "days": 6,
+      "meeting": "Lingfield",
+      "time": "14:03",
+      "distance": "7f 1y",
+      "race": "All-Weather Championship Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "16/1",
+      "pos": 5,
+      "runners": 8,
+      "result": "5th",
+      "comment": "Led, ridden and headed over 1f out, weakened inside final 110yds, lost three places towards finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 17.0
+     }
+    },
+    {
+     "horse": "Mini Mac",
+     "trainer": "James Owen",
+     "jockey": "Marco Ghiani",
+     "odds": "9/2",
+     "cloth": 7,
+     "form": "411116",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-18",
+      "days": 8,
+      "meeting": "Southwell",
+      "time": "16:40",
+      "distance": "7f 14y",
+      "race": "ARC AW Bonus Is One Of A Kind Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "5/2",
+      "pos": 6,
+      "runners": 9,
+      "result": "6th",
+      "comment": "Keen towards rear, chased along to lead after 1f, headed and ridden over 2f out, carried right and hampered towards finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 5.5
+     }
+    }
+   ]
+  },
+  {
+   "time": "11:45",
+   "meeting": "Down Royal",
+   "country": "NIR",
+   "name": "Irish Stallion Farms EBF Maiden Hurdle",
+   "distance": "2m 4f 15y",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Hurdle: yielding-good to yielding in places; chase: good-good to yielding in places",
+   "runners_total": 19,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Miss Bo Peep",
+     "trainer": "C A McBratney",
+     "jockey": "Rian Lane",
+     "odds": "100/1",
+     "cloth": 18,
+     "form": "0P",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Punchestown",
+      "time": "14:27",
+      "distance": "2m 3f 136y",
+      "race": "Watch The Matchbook Cheltenham Trail Maiden Hurdle",
+      "class": "",
+      "going": "Yielding to Soft (Soft in places)",
+      "odds": "100/1",
+      "pos": 0,
+      "runners": 13,
+      "result": "PU",
+      "comment": "Always towards rear, never a factor, well behind and pulled up after 5 out"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 101.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "11:52",
+   "meeting": "Wetherby",
+   "country": "ENG",
+   "name": "Boyle Sports We're Open In Wetherby Mares' Maiden Hurdle (GBB Race)",
+   "distance": "2m 3f 154y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good-good to soft in places",
+   "runners_total": 13,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Stevies Dream",
+     "trainer": "M Walford",
+     "jockey": "Jamie Hamilton",
+     "odds": "100/1",
+     "cloth": 12,
+     "form": "9P",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Catterick",
+      "time": "13:04",
+      "distance": "2m 3f 66y",
+      "race": "Every Race Live On Racing TV Novices' Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good",
+      "odds": "125/1",
+      "pos": 0,
+      "runners": 5,
+      "result": "PU",
+      "comment": "Untidy throughout, towards rear, struggling 7th, tailed off when pulled up before 2 out"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 101.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:05",
+   "meeting": "Leopardstown",
+   "country": "IRE",
+   "name": "TRI Equestrian Maiden Hurdle",
+   "distance": "2m",
+   "class": "",
+   "age": "4YO only",
+   "going": "Hurdle: yielding; chase: good-good to yielding in places",
+   "runners_total": 21,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Deralo Ir",
+     "trainer": "A J Martin",
+     "jockey": "Daniel King",
+     "odds": "50/1",
+     "cloth": 4,
+     "form": "87",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-19",
+      "days": 7,
+      "meeting": "Thurles",
+      "time": "13:52",
+      "distance": "1m 7f 165y",
+      "race": "William Hill Challenge Series Maiden Hurdle (Div 1)",
+      "class": "",
+      "going": "Good (Good to Yielding in places)",
+      "odds": "25/1",
+      "pos": 7,
+      "runners": 16,
+      "result": "7th",
+      "comment": "Mid-division, 8th at 4th, 6th 3 out no impression when mistake 2 out"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 51.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:20",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "All-Weather Championship EBF Fillies' Novice Stakes (GBB Race) (Div 2)",
+   "distance": "6f 1y",
+   "class": "4",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Empowered",
+     "trainer": "Dylan Cunha",
+     "jockey": "Edward Greatrex",
+     "odds": "66/1",
+     "cloth": 3,
+     "form": "9",
+     "days": 6,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-20",
+      "days": 6,
+      "meeting": "Lingfield",
+      "time": "12:33",
+      "distance": "6f 1y",
+      "race": "AWC Finals Day At Newcastle 26th March EBF Restricted Novice Stakes (GBB Race)",
+      "class": "5",
+      "going": "Standard",
+      "odds": "80/1",
+      "pos": 9,
+      "runners": 9,
+      "result": "9th",
+      "comment": "Detached in rear throughout, never in contention"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 67.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:25",
+   "meeting": "Limerick",
+   "country": "IRE",
+   "name": "Aqua Process Solutions Ltd 3-Y-O Maiden Hurdle",
+   "distance": "2m",
+   "class": "",
+   "age": "3YO only",
+   "going": "Yielding to soft-soft in places on hurdle course",
+   "runners_total": 14,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Pilbara Kid",
+     "trainer": "Ian Donoghue",
+     "jockey": "Caragh Monaghan",
+     "odds": "100/1",
+     "cloth": 13,
+     "form": "00",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Punchestown",
+      "time": "12:27",
+      "distance": "1m 7f 170y",
+      "race": "Matchbook Backing Irish Racing 3-Y-O Maiden Hurdle",
+      "class": "",
+      "going": "Yielding to Soft (Soft in places)",
+      "odds": "300/1",
+      "pos": 10,
+      "runners": 15,
+      "result": "10th",
+      "comment": "Rear of mid-division, pushed along approaching straight and kept on one pace, never a factor"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 101.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:27",
+   "meeting": "Wetherby",
+   "country": "ENG",
+   "name": "Boyle Sports Novices' Handicap Chase",
+   "distance": "2m 3f 85y",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Good-good to soft in places",
+   "runners_total": 11,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Big Jon",
+     "trainer": "R Menzies",
+     "jockey": "Ben Godfrey",
+     "odds": "20/1",
+     "cloth": 11,
+     "form": "7007-0F",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Catterick",
+      "time": "13:34",
+      "distance": "2m 3f 51y",
+      "race": "Support The Injured Jockeys Fund Novices' Handicap Chase",
+      "class": "5",
+      "going": "Good",
+      "odds": "40/1",
+      "pos": 0,
+      "runners": 7,
+      "result": "F",
+      "comment": "In rear, fell 3rd"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 21.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:48",
+   "meeting": "Down Royal",
+   "country": "NIR",
+   "name": "Adare Manor Opportunity Handicap Hurdle (0-100)",
+   "distance": "2m 1f 53y",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Hurdle: yielding-good to yielding in places; chase: good-good to yielding in places",
+   "runners_total": 15,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Zaryagle",
+     "trainer": "P J Rothwell",
+     "jockey": "Ross Sugrue",
+     "odds": "7/1",
+     "cloth": 12,
+     "form": "6P-08P3",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Punchestown",
+      "time": "13:57",
+      "distance": "1m 7f 170y",
+      "race": "Overround LIVE Sponsored By Matchbook Handicap Hurdle (0-100)",
+      "class": "",
+      "going": "Yielding to Soft (Soft in places)",
+      "odds": "16/1",
+      "pos": 3,
+      "runners": 16,
+      "result": "3rd",
+      "comment": "Mid-division, 5th 3 out, 4th 3 out, 3rd and pushed along approaching last, ridden and no impression run-in"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 8.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:53",
+   "meeting": "Wincanton",
+   "country": "ENG",
+   "name": "fitzdares.com Conditional Jockeys' Handicap Hurdle",
+   "distance": "1m 7f 50y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Good-good to firm in places on chase course",
+   "runners_total": 8,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Mach Ten",
+     "trainer": "S Hosie",
+     "jockey": "Chad Bament",
+     "odds": "15/2",
+     "cloth": 7,
+     "form": "88P9-14",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 5,
+      "meeting": "Taunton",
+      "time": "14:00",
+      "distance": "2m 104y",
+      "race": "Mavis Brownson Memorial Handicap Hurdle",
+      "class": "5",
+      "going": "Good",
+      "odds": "7/2",
+      "pos": 4,
+      "runners": 13,
+      "result": "4th",
+      "comment": "Towards rear, pushed along 3 out and improved, no impression from 2 out, jumped right and not fluent last"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 8.5
+     }
+    },
+    {
+     "horse": "Western Soldier",
+     "trainer": "J W Mullins",
+     "jockey": "Elliott England",
+     "odds": "12/1",
+     "cloth": 8,
+     "form": "P45426",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Exeter",
+      "time": "15:45",
+      "distance": "2m 5f 137y",
+      "race": "Corinthian Spirit Amateur Jockeys' Handicap Hurdle",
+      "class": "5",
+      "going": "Good (Good to Firm in places)",
+      "odds": "7/1",
+      "pos": 6,
+      "runners": 8,
+      "result": "6th",
+      "comment": "Took keen hold, held up in rear, never involved"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 13.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:25",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "5f 6y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Forager",
+     "trainer": "S Pearce",
+     "jockey": "Paddy Bradley",
+     "odds": "8/1",
+     "cloth": 1,
+     "form": "414645",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-19",
+      "days": 7,
+      "meeting": "Wolverhampton",
+      "time": "15:55",
+      "distance": "5f 21y",
+      "race": "Midnite Built Different Handicap",
+      "class": "2",
+      "going": "Standard",
+      "odds": "28/1",
+      "pos": 5,
+      "runners": 8,
+      "result": "5th",
+      "comment": "Prominent, taken towards centre and chased leaders over 1f out, all inside final 110yds, no extra towards finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 9.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:50",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "All Weather Championships Handicap",
+   "distance": "7f 36y",
+   "class": "3",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Dapper Guest",
+     "trainer": "G G Margarson",
+     "jockey": "Connor Planas",
+     "odds": "10/1",
+     "cloth": 5,
+     "form": "004634",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-19",
+      "days": 7,
+      "meeting": "Wolverhampton",
+      "time": "16:30",
+      "distance": "7f 36y",
+      "race": "AW Trials Day - Lingfield 2nd January Handicap",
+      "class": "4",
+      "going": "Standard",
+      "odds": "33/1",
+      "pos": 4,
+      "runners": 8,
+      "result": "4th",
+      "comment": "Held up in rear, detached by a length early, pushed along over 1f out, headway inside final 110yds, kept on"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 11.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:03",
+   "meeting": "Wincanton",
+   "country": "ENG",
+   "name": "Fitzdares Mares' Novices' Hurdle (GBB Race)",
+   "distance": "1m 7f 50y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good-good to firm in places on chase course",
+   "runners_total": 9,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Storm Cracker",
+     "trainer": "Ben Clarke",
+     "jockey": "Jack Stenhouse",
+     "odds": "66/1",
+     "cloth": 8,
+     "form": "92-3P9",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Ffos Las",
+      "time": "12:51",
+      "distance": "1m 7f 182y",
+      "race": "Mickey Bowen Racing Mares' 'National Hunt' Maiden Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good to Soft (Soft in places)",
+      "odds": "80/1",
+      "pos": 9,
+      "runners": 15,
+      "result": "9th",
+      "comment": "In touch with leaders, went right and mistake 5th, outpaced after 3 out, weakened before last"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 67.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:22",
+   "meeting": "Market Rasen",
+   "country": "ENG",
+   "name": "Rand Farm Park Yule Be Sorry Handicap Chase",
+   "distance": "2m 7f 191y",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Good to soft",
+   "runners_total": 9,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Shuil Rocco",
+     "trainer": "M Bowen",
+     "jockey": "Shane Fenelon",
+     "odds": "16/1",
+     "cloth": 5,
+     "form": "704-67F",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Ffos Las",
+      "time": "14:21",
+      "distance": "3m 1f 60y",
+      "race": "Adept GRP Cabinets Handicap Chase",
+      "class": "5",
+      "going": "Good to Soft (Soft in places)",
+      "odds": "28/1",
+      "pos": 0,
+      "runners": 18,
+      "result": "F",
+      "comment": "Towards rear when fell 1st"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 17.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:25",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "AWC Finals Day - Newcastle 26th March Nursery",
+   "distance": "7f 36y",
+   "class": "4",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Valdoro",
+     "trainer": "Dylan Cunha",
+     "jockey": "Cieren Fallon",
+     "odds": "3/1",
+     "cloth": 4,
+     "form": "349152",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-19",
+      "days": 7,
+      "meeting": "Newcastle",
+      "time": "16:45",
+      "distance": "6f",
+      "race": "AWC Season 14 Has Begun Nursery",
+      "class": "4",
+      "going": "Standard",
+      "odds": "5/2",
+      "pos": 2,
+      "runners": 5,
+      "result": "2nd",
+      "comment": "Led, pushed along well over 2f out, kept on, ridden over 1f out, headed 110yds out, no extra"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 4.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:35",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "AWC Trials Day - Lingfield 2nd Jan 2027 Handicap",
+   "distance": "1m 1y",
+   "class": "3",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Aqua Bear",
+     "trainer": "Ian Williams",
+     "jockey": "Edward Greatrex",
+     "odds": "11/4",
+     "cloth": 6,
+     "form": "300081",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-18",
+      "days": 8,
+      "meeting": "Newcastle",
+      "time": "15:55",
+      "distance": "7f 14y",
+      "race": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "9/4",
+      "pos": 1,
+      "runners": 5,
+      "result": "1st",
+      "comment": "Dwelt slightly, soon led and made rest, pushed along over 2f out, stayed on strongly, unchallenged"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.75
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:52",
+   "meeting": "Fontwell",
+   "country": "ENG",
+   "name": "betting.bet Horse Racing Tips Handicap Chase",
+   "distance": "2m 1f 165y",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Chase: soft-good to soft in places; hurdle: good to soft-good in places",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Valirann Gold",
+     "trainer": "H Brown",
+     "jockey": "Harry Kimber",
+     "odds": "14/1",
+     "cloth": 7,
+     "form": "2-55449",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Ffos Las",
+      "time": "14:21",
+      "distance": "3m 1f 60y",
+      "race": "Adept GRP Cabinets Handicap Chase",
+      "class": "5",
+      "going": "Good to Soft (Soft in places)",
+      "odds": "14/1",
+      "pos": 9,
+      "runners": 18,
+      "result": "9th",
+      "comment": "In touch with leaders, outpaced from 3 out, weakened before last"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 15.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:59",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "AWC Season 14 EBF Novice Stakes (GBB Race)",
+   "distance": "5f 21y",
+   "class": "4",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 5,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Scenic Blue",
+     "trainer": "Dylan Cunha",
+     "jockey": "L Morris",
+     "odds": "33/1",
+     "cloth": 2,
+     "form": "96",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-18",
+      "days": 8,
+      "meeting": "Southwell",
+      "time": "13:28",
+      "distance": "4f 214y",
+      "race": "AWC Finals Day At Newcastle 26th March Restricted Novice Stakes (GBB Race)",
+      "class": "5",
+      "going": "Standard",
+      "odds": "11/1",
+      "pos": 6,
+      "runners": 6,
+      "result": "6th",
+      "comment": "Chased along and detached in rear throughout, never a factor"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 34.0
+     }
+    },
+    {
+     "horse": "Cuban Cloud",
+     "trainer": "R Hannon",
+     "jockey": "Joe Leavy",
+     "odds": "15/8",
+     "cloth": 4,
+     "form": "3",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Lingfield",
+      "time": "13:10",
+      "distance": "5f 6y",
+      "race": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB Race)",
+      "class": "4",
+      "going": "Standard",
+      "odds": "11/2",
+      "pos": 3,
+      "runners": 6,
+      "result": "3rd",
+      "comment": "Slowly into stride in rear, ridden over 2f out, headway inside final furlong, soon every chance, no extra close home"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 2.88
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:09",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite A Next Generation Betting App Handicap",
+   "distance": "6f 1y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Freddie's Star",
+     "trainer": "R A Teal",
+     "jockey": "Marco Ghiani",
+     "odds": "6/4",
+     "cloth": 1,
+     "form": "751511",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 5,
+      "meeting": "Wolverhampton",
+      "time": "19:00",
+      "distance": "6f 20y",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "8/11",
+      "pos": 1,
+      "runners": 9,
+      "result": "1st",
+      "comment": "Chased leaders, ridden on inside over 1f out, challenged inside final furlong, led towards finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 2.5
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:17",
+   "meeting": "Wetherby",
+   "country": "ENG",
+   "name": "Boyle Sports Back Yourself Handicap Hurdle",
+   "distance": "2m",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Good-good to soft in places",
+   "runners_total": 14,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Ned Broy",
+     "trainer": "I Jardine",
+     "jockey": "Nathan Moscrop",
+     "odds": "16/1",
+     "cloth": 9,
+     "form": "068-8",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-18",
+      "days": 8,
+      "meeting": "Uttoxeter",
+      "time": "14:42",
+      "distance": "1m 7f 168y",
+      "race": "APB Group Novices' Limited Handicap Hurdle",
+      "class": "5",
+      "going": "Soft",
+      "odds": "16/1",
+      "pos": 8,
+      "runners": 13,
+      "result": "8th",
+      "comment": "Chased leaders, hampered and no extra 3 out"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 17.0
+     }
+    },
+    {
+     "horse": "Avandra",
+     "trainer": "Miss J E Foster",
+     "jockey": "Mr Felix Foster",
+     "odds": "33/1",
+     "cloth": 13,
+     "form": "40700P",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Catterick",
+      "time": "14:04",
+      "distance": "2m 3f 66y",
+      "race": "racingtv.com Mares' Handicap Hurdle",
+      "class": "5",
+      "going": "Good",
+      "odds": "80/1",
+      "pos": 0,
+      "runners": 8,
+      "result": "PU",
+      "comment": "Chased leader, led before 2nd, went clear after 3rd, reduced lead 6th, joined 3 out, soon headed and weakened quickly"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 34.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:29",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+   "distance": "5f 21y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Macanudo",
+     "trainer": "Ian Williams",
+     "jockey": "Billy Loughnane",
+     "odds": "15/8",
+     "cloth": 2,
+     "form": "323331",
+     "days": 4,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-22",
+      "days": 4,
+      "meeting": "Wolverhampton",
+      "time": "18:00",
+      "distance": "6f 20y",
+      "race": "Midnite Built Different Handicap (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "11/4",
+      "pos": 1,
+      "runners": 8,
+      "result": "1st",
+      "comment": "Raced keenly, made all, hung left over 1f out, soon clear, kept on well"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 2.88
+     }
+    },
+    {
+     "horse": "Gustav Graves",
+     "trainer": "D Shaw",
+     "jockey": "Joanna Mason",
+     "odds": "6/1",
+     "cloth": 6,
+     "form": "853532",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-19",
+      "days": 7,
+      "meeting": "Newcastle",
+      "time": "19:15",
+      "distance": "5f",
+      "race": "Midnite A Next Generation Betting App Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "15/2",
+      "pos": 2,
+      "runners": 13,
+      "result": "2nd",
+      "comment": "Went to post early, rear mid-division, pushed along and good headway approaching final furlong, went second near line, nearest finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 7.0
+     }
+    },
+    {
+     "horse": "Level Up",
+     "trainer": "P D Evans",
+     "jockey": "Alexandra Egan",
+     "odds": "6/1",
+     "cloth": 4,
+     "form": "638673",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Chelmsford City",
+      "time": "20:00",
+      "distance": "5f",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "15/2",
+      "pos": 3,
+      "runners": 10,
+      "result": "3rd",
+      "comment": "Led, driven over 1f out, headed inside final furlong, no extra towards finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 7.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:39",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap",
+   "distance": "1m 4f",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Caledonian",
+     "trainer": "D M Simcock",
+     "jockey": "Taryn Langley",
+     "odds": "9/4",
+     "cloth": 3,
+     "form": "513613",
+     "days": 6,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-20",
+      "days": 6,
+      "meeting": "Lingfield",
+      "time": "15:03",
+      "distance": "1m 2f",
+      "race": "Midnite Built Different Handicap (GBBPlus Race)",
+      "class": "4",
+      "going": "Standard",
+      "odds": "15/2",
+      "pos": 3,
+      "runners": 7,
+      "result": "3rd",
+      "comment": "Raced in rear, ridden over 1f out, kept on and headway inside final furlong, no extra towards finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.25
+     }
+    },
+    {
+     "horse": "Raintown",
+     "trainer": "J S Moore",
+     "jockey": "David Probert",
+     "odds": "4/1",
+     "cloth": 7,
+     "form": "237754",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Lingfield",
+      "time": "11:10",
+      "distance": "1m 4f",
+      "race": "Midnite A Next Generation Betting App 'Hands And Heels' Apprentice Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "11/2",
+      "pos": 4,
+      "runners": 8,
+      "result": "4th",
+      "comment": "Very slowly away, joined main group after 1f out, headway on outer over 3f out, every chance inside final furlong, nearest finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 5.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:00",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite Built Different Handicap",
+   "distance": "1m 1f 104y",
+   "class": "3",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "King's Code",
+     "trainer": "P D Evans",
+     "jockey": "J F Egan",
+     "odds": "8/1",
+     "cloth": 5,
+     "form": "887396",
+     "days": 6,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-20",
+      "days": 6,
+      "meeting": "Lingfield",
+      "time": "15:03",
+      "distance": "1m 2f",
+      "race": "Midnite Built Different Handicap (GBBPlus Race)",
+      "class": "4",
+      "going": "Standard",
+      "odds": "9/2",
+      "pos": 6,
+      "runners": 7,
+      "result": "6th",
+      "comment": "Close up with leaders, shaken up over 2f out, weakened quickly inside final furlong"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 9.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite A Next Generation Betting App Handicap",
+   "distance": "1m 1f 104y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Beaming Light",
+     "trainer": "D Loughnane",
+     "jockey": "Cieren Fallon",
+     "odds": "5/1",
+     "cloth": 8,
+     "form": "047372",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 5,
+      "meeting": "Wolverhampton",
+      "time": "20:00",
+      "distance": "1m 142y",
+      "race": "ARC 1M Bonus Handicap (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "7/2",
+      "pos": 2,
+      "runners": 9,
+      "result": "2nd",
+      "comment": "Held up in mid-division, headway over 5f out, chased winner over 1f out, unable to challenge, kept on"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 6.0
+     }
+    },
+    {
+     "horse": "Perfect Judgement",
+     "trainer": "H Palmer",
+     "jockey": "Jason Watson",
+     "odds": "9/2",
+     "cloth": 4,
+     "form": "025885",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-19",
+      "days": 7,
+      "meeting": "Wolverhampton",
+      "time": "17:00",
+      "distance": "1m 1f 104y",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "7/2",
+      "pos": 5,
+      "runners": 13,
+      "result": "5th",
+      "comment": "Midfield, chased leaders over 2f out, taken wide over 1f out, took third inside final furlong, weakened and lost two places towards finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 5.5
+     }
+    },
+    {
+     "horse": "Shielas Well",
+     "trainer": "Ian Williams",
+     "jockey": "C Lee",
+     "odds": "15/2",
+     "cloth": 9,
+     "form": "006323",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-19",
+      "days": 7,
+      "meeting": "Wolverhampton",
+      "time": "17:00",
+      "distance": "1m 1f 104y",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "15/2",
+      "pos": 3,
+      "runners": 13,
+      "result": "3rd",
+      "comment": "Held up towards rear, pushed along 2f out, steady headway from 1f out, hung left and stayed on to take third towards finish"
+     },
+     "bet": {
+      "stake": 0.05,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 8.5
+     }
+    }
+   ]
+  }
+ ],
+ "bank": {
+  "start": 4.82,
+  "end": 4.82,
+  "pnl": 0.0,
+  "settled": 0,
+  "wins": 0,
+  "pending": 33,
+  "staked": 0.0,
+  "returned": 0.0,
+  "roi": 0.0,
+  "next_stake": 0.05,
+  "next": {
+   "horse": "Madame De Sevigne",
+   "time": "11:15",
+   "meeting": "Lingfield",
+   "odds": "10/3",
+   "stake": 0.05
+  }
+ }
+}
