@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-26",
- "generated": "2026-12-26T15:32:22+00:00",
+ "generated": "2026-12-26T16:02:18+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -889,8 +889,8 @@
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-18",
       "days": 8,
@@ -908,9 +908,9 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.5,
       "dec": 51.0
      }
     },
@@ -945,7 +945,7 @@
       "stake": 0.05,
       "status": "lost",
       "pnl": -0.05,
-      "bank": 4.55,
+      "bank": 4.5,
       "dec": 7.0
      }
     }
@@ -961,20 +961,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Freddie's Star",
      "trainer": "R A Teal",
      "jockey": "Marco Ghiani",
-     "odds": "6/4",
+     "odds": "11/8",
      "cloth": 1,
      "form": "751511",
      "days": 5,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-21",
       "days": 5,
@@ -991,11 +991,11 @@
       "comment": "Chased leaders, ridden on inside over 1f out, challenged inside final furlong, led towards finish"
      },
      "bet": {
-      "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.5
+      "stake": 0.04,
+      "status": "won",
+      "pnl": 0.06,
+      "bank": 4.56,
+      "dec": 2.38
      }
     }
    ]
@@ -1010,7 +1010,7 @@
    "age": "3YO plus",
    "going": "Good-good to soft in places",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Avandra",
@@ -1022,8 +1022,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-17",
       "days": 9,
@@ -1041,9 +1041,9 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.51,
       "dec": 101.0
      }
     }
@@ -1059,20 +1059,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Macanudo",
      "trainer": "Ian Williams",
      "jockey": "Billy Loughnane",
-     "odds": "15/8",
+     "odds": "11/8",
      "cloth": 2,
      "form": "323331",
      "days": 4,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-22",
       "days": 4,
@@ -1090,24 +1090,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.88
+      "status": "won",
+      "pnl": 0.07,
+      "bank": 4.53,
+      "dec": 2.38
      }
     },
     {
      "horse": "Gustav Graves",
      "trainer": "D Shaw",
      "jockey": "Joanna Mason",
-     "odds": "6/1",
+     "odds": "11/2",
      "cloth": 6,
      "form": "853532",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-19",
       "days": 7,
@@ -1125,17 +1125,17 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 7.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.53,
+      "dec": 6.5
      }
     },
     {
      "horse": "Level Up",
      "trainer": "P D Evans",
      "jockey": "Alexandra Egan",
-     "odds": "6/1",
+     "odds": "15/2",
      "cloth": 4,
      "form": "638673",
      "days": 9,
@@ -1163,7 +1163,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 7.0
+      "dec": 8.5
      }
     }
    ]
@@ -1178,20 +1178,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Caledonian",
      "trainer": "D M Simcock",
      "jockey": "Taryn Langley",
-     "odds": "9/4",
+     "odds": "6/4",
      "cloth": 3,
      "form": "513613",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-20",
       "days": 6,
@@ -1209,24 +1209,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.25
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.43,
+      "dec": 2.5
      }
     },
     {
      "horse": "Raintown",
      "trainer": "J S Moore",
      "jockey": "David Probert",
-     "odds": "4/1",
+     "odds": "17/2",
      "cloth": 7,
      "form": "237754",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-17",
       "days": 9,
@@ -1244,10 +1244,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.43,
+      "dec": 9.5
      }
     }
    ]
@@ -1292,7 +1292,7 @@
       "comment": "Close up with leaders, shaken up over 2f out, weakened quickly inside final furlong"
      },
      "bet": {
-      "stake": 0.05,
+      "stake": 0.04,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1341,7 +1341,7 @@
       "comment": "Held up in mid-division, headway over 5f out, chased winner over 1f out, unable to challenge, kept on"
      },
      "bet": {
-      "stake": 0.05,
+      "stake": 0.04,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1376,7 +1376,7 @@
       "comment": "Midfield, chased leaders over 2f out, taken wide over 1f out, took third inside final furlong, weakened and lost two places towards finish"
      },
      "bet": {
-      "stake": 0.05,
+      "stake": 0.04,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1411,7 +1411,7 @@
       "comment": "Held up towards rear, pushed along 2f out, steady headway from 1f out, hung left and stayed on to take third towards finish"
      },
      "bet": {
-      "stake": 0.05,
+      "stake": 0.04,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -1423,15 +1423,15 @@
  ],
  "bank": {
   "start": 4.82,
-  "end": 4.55,
-  "pnl": -0.27,
-  "settled": 12,
-  "wins": 1,
-  "pending": 19,
-  "staked": 0.6,
-  "returned": 0.33,
-  "roi": -45.0,
-  "next_stake": 0.05,
+  "end": 4.43,
+  "pnl": -0.39,
+  "settled": 19,
+  "wins": 3,
+  "pending": 12,
+  "staked": 0.94,
+  "returned": 0.55,
+  "roi": -41.5,
+  "next_stake": 0.04,
   "next": {
    "horse": "Miss Bo Peep",
    "time": "11:45",
