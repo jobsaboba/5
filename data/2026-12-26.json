@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-26",
- "generated": "2026-12-26T13:32:09+00:00",
+ "generated": "2026-12-26T14:01:56+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -534,20 +534,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Forager",
      "trainer": "S Pearce",
      "jockey": "Paddy Bradley",
-     "odds": "8/1",
+     "odds": "5/2",
      "cloth": 1,
      "form": "414645",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-19",
       "days": 7,
@@ -565,10 +565,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.8,
+      "dec": 3.5
      }
     }
    ]
@@ -1423,14 +1423,14 @@
  ],
  "bank": {
   "start": 4.82,
-  "end": 4.85,
-  "pnl": 0.03,
-  "settled": 6,
+  "end": 4.8,
+  "pnl": -0.02,
+  "settled": 7,
   "wins": 1,
-  "pending": 25,
-  "staked": 0.3,
+  "pending": 24,
+  "staked": 0.35,
   "returned": 0.33,
-  "roi": 10.0,
+  "roi": -5.7,
   "next_stake": 0.05,
   "next": {
    "horse": "Miss Bo Peep",
