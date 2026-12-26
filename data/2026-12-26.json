@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-26",
- "generated": "2026-12-26T15:01:56+00:00",
+ "generated": "2026-12-26T15:32:22+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -877,13 +877,13 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 5,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Scenic Blue",
      "trainer": "Dylan Cunha",
      "jockey": "L Morris",
-     "odds": "33/1",
+     "odds": "50/1",
      "cloth": 2,
      "form": "96",
      "days": 8,
@@ -911,21 +911,21 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 34.0
+      "dec": 51.0
      }
     },
     {
      "horse": "Cuban Cloud",
      "trainer": "R Hannon",
      "jockey": "Joe Leavy",
-     "odds": "15/8",
+     "odds": "6/1",
      "cloth": 4,
      "form": "3",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-17",
       "days": 9,
@@ -943,10 +943,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 2.88
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.55,
+      "dec": 7.0
      }
     }
    ]
@@ -1016,7 +1016,7 @@
      "horse": "Avandra",
      "trainer": "Miss J E Foster",
      "jockey": "Mr Felix Foster",
-     "odds": "33/1",
+     "odds": "100/1",
      "cloth": 13,
      "form": "40700P",
      "days": 9,
@@ -1044,7 +1044,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 34.0
+      "dec": 101.0
      }
     }
    ]
@@ -1423,14 +1423,14 @@
  ],
  "bank": {
   "start": 4.82,
-  "end": 4.6,
-  "pnl": -0.22,
-  "settled": 11,
+  "end": 4.55,
+  "pnl": -0.27,
+  "settled": 12,
   "wins": 1,
-  "pending": 20,
-  "staked": 0.55,
+  "pending": 19,
+  "staked": 0.6,
   "returned": 0.33,
-  "roi": -40.0,
+  "roi": -45.0,
   "next_stake": 0.05,
   "next": {
    "horse": "Miss Bo Peep",
