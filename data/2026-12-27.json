@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-27",
- "generated": "2026-12-27T15:01:38+00:00",
+ "generated": "2026-12-27T17:31:58+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -429,20 +429,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Spent All Me Money",
      "trainer": "H Palmer",
      "jockey": "H Crouch",
-     "odds": "7/2",
+     "odds": "8/11",
      "cloth": 2,
      "form": "030212",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-19",
       "days": 8,
@@ -460,24 +460,24 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.5
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.96,
+      "dec": 1.73
      }
     },
     {
      "horse": "African Spirit",
      "trainer": "Ian Williams",
      "jockey": "Charles Bishop",
-     "odds": "10/1",
+     "odds": "16/1",
      "cloth": 11,
      "form": "331733",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-18",
       "days": 9,
@@ -495,10 +495,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.96,
+      "dec": 17.0
      }
     }
    ]
@@ -604,12 +604,12 @@
  ],
  "bank": {
   "start": 4.24,
-  "end": 4.04,
-  "pnl": -0.2,
-  "settled": 5,
+  "end": 3.96,
+  "pnl": -0.28,
+  "settled": 7,
   "wins": 0,
-  "pending": 7,
-  "staked": 0.2,
+  "pending": 5,
+  "staked": 0.28,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.04,
