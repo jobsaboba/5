@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-27",
- "generated": "2026-12-27T07:05:09+00:00",
+ "generated": "2026-12-27T13:01:51+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,12 +9,12 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 13,
-  "races": 12,
+  "horses": 12,
+  "races": 11,
   "meetings": 5,
   "doubtful": 1,
   "by_day": {
-   "1": 2,
+   "1": 1,
    "2": 0,
    "3": 0,
    "4": 0,
@@ -27,56 +27,6 @@
  },
  "races": [
   {
-   "time": "12:15",
-   "meeting": "Leopardstown",
-   "country": "IRE",
-   "name": "Paddy Power I Have No Idea What Day It Is 3-Y-O Maiden Hurdle",
-   "distance": "2m",
-   "class": "",
-   "age": "3YO only",
-   "going": "Hurdle: yielding; chase: good to yielding",
-   "runners_total": 23,
-   "settled": false,
-   "runners": [
-    {
-     "horse": "Extravagant",
-     "trainer": "D Hogan",
-     "jockey": "Philip Donovan",
-     "odds": "16/1",
-     "cloth": 5,
-     "form": "5",
-     "days": 1,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-26",
-      "days": 1,
-      "meeting": "Limerick",
-      "time": "12:25",
-      "distance": "2m",
-      "race": "Aqua Process Solutions Ltd 3-Y-O Maiden Hurdle",
-      "class": "",
-      "going": "Soft to Heavy",
-      "odds": "33/1",
-      "pos": 5,
-      "runners": 13,
-      "result": "5th",
-      "comment": "Tracked leaders, 5th halfway, pushed along and no impression approaching 2 out, soon no extra"
-     },
-     "bet": {
-      "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 17.0,
-      "next": true
-     }
-    }
-   ]
-  },
-  {
    "time": "12:20",
    "meeting": "Hereford",
    "country": "ENG",
@@ -86,20 +36,20 @@
    "age": "4YO plus",
    "going": "Good to soft-good in places on chase course",
    "runners_total": 14,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Doagh",
      "trainer": "M Bowen",
      "jockey": "Shane Fenelon",
-     "odds": "25/1",
+     "odds": "250/1",
      "cloth": 4,
      "form": "154",
      "days": 5,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 12,
+     "result": "12th",
      "last_run": {
       "date": "2026-12-22",
       "days": 5,
@@ -117,10 +67,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 26.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 4.2,
+      "dec": 251.0
      }
     }
    ]
@@ -169,7 +119,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 11.0
+      "dec": 11.0,
+      "next": true
      }
     }
    ]
@@ -183,7 +134,7 @@
    "class": "4",
    "age": "3YO only",
    "going": "Good",
-   "runners_total": 10,
+   "runners_total": 9,
    "settled": false,
    "runners": [
     {
@@ -232,7 +183,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 10,
+   "runners_total": 9,
    "settled": false,
    "runners": [
     {
@@ -330,7 +281,7 @@
    "class": "5",
    "age": "3YO plus",
    "going": "Good to soft-good in places on chase course",
-   "runners_total": 14,
+   "runners_total": 13,
    "settled": false,
    "runners": [
     {
@@ -653,20 +604,20 @@
  ],
  "bank": {
   "start": 4.24,
-  "end": 4.24,
-  "pnl": 0.0,
-  "settled": 0,
+  "end": 4.2,
+  "pnl": -0.04,
+  "settled": 1,
   "wins": 0,
-  "pending": 13,
-  "staked": 0.0,
+  "pending": 11,
+  "staked": 0.04,
   "returned": 0.0,
-  "roi": 0.0,
+  "roi": -100.0,
   "next_stake": 0.04,
   "next": {
-   "horse": "Extravagant",
-   "time": "12:15",
-   "meeting": "Leopardstown",
-   "odds": "16/1",
+   "horse": "Dundaniel",
+   "time": "13:02",
+   "meeting": "Limerick",
+   "odds": "10/1",
    "stake": 0.04
   }
  }
