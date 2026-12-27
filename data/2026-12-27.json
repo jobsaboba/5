@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-27",
- "generated": "2026-12-27T13:31:37+00:00",
+ "generated": "2026-12-27T14:01:50+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -184,20 +184,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Habrdi",
      "trainer": "Mrs R Carr",
      "jockey": "Joanna Mason",
-     "odds": "7/2",
+     "odds": "11/4",
      "cloth": 1,
      "form": "234221",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-19",
       "days": 8,
@@ -215,10 +215,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.5
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 4.12,
+      "dec": 3.75
      }
     }
    ]
@@ -604,12 +604,12 @@
  ],
  "bank": {
   "start": 4.24,
-  "end": 4.16,
-  "pnl": -0.08,
-  "settled": 2,
+  "end": 4.12,
+  "pnl": -0.12,
+  "settled": 3,
   "wins": 0,
-  "pending": 10,
-  "staked": 0.08,
+  "pending": 9,
+  "staked": 0.12,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.04,
