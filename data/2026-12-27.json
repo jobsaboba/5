@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-27",
- "generated": "2026-12-27T13:01:51+00:00",
+ "generated": "2026-12-27T13:31:37+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -135,7 +135,7 @@
    "age": "3YO only",
    "going": "Good",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Bumaan",
@@ -147,8 +147,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-18",
       "days": 9,
@@ -166,9 +166,9 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 4.16,
       "dec": 15.0
      }
     }
@@ -428,7 +428,7 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 13,
+   "runners_total": 12,
    "settled": false,
    "runners": [
     {
@@ -604,12 +604,12 @@
  ],
  "bank": {
   "start": 4.24,
-  "end": 4.2,
-  "pnl": -0.04,
-  "settled": 1,
+  "end": 4.16,
+  "pnl": -0.08,
+  "settled": 2,
   "wins": 0,
-  "pending": 11,
-  "staked": 0.04,
+  "pending": 10,
+  "staked": 0.08,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.04,
