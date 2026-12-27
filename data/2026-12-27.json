@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-27",
- "generated": "2026-12-27T14:01:50+00:00",
+ "generated": "2026-12-27T15:01:38+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -233,20 +233,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Hal'way The Lads",
      "trainer": "G Tutty",
      "jockey": "Joanna Mason",
-     "odds": "33/1",
+     "odds": "66/1",
      "cloth": 2,
      "form": "04",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-19",
       "days": 8,
@@ -264,10 +264,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 34.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 4.08,
+      "dec": 67.0
      }
     }
    ]
@@ -282,20 +282,20 @@
    "age": "3YO plus",
    "going": "Good to soft-good in places on chase course",
    "runners_total": 13,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Quinta Brigada",
      "trainer": "Mrs C Williams",
      "jockey": "Conor Ring",
-     "odds": "14/1",
+     "odds": "16/1",
      "cloth": 13,
      "form": "8841-F5",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-18",
       "days": 9,
@@ -313,10 +313,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 4.04,
+      "dec": 17.0
      }
     }
    ]
@@ -604,12 +604,12 @@
  ],
  "bank": {
   "start": 4.24,
-  "end": 4.12,
-  "pnl": -0.12,
-  "settled": 3,
+  "end": 4.04,
+  "pnl": -0.2,
+  "settled": 5,
   "wins": 0,
-  "pending": 9,
-  "staked": 0.12,
+  "pending": 7,
+  "staked": 0.2,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.04,
