@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-28",
- "generated": "2026-12-28T13:31:28+00:00",
+ "generated": "2026-12-28T14:01:34+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -36,20 +36,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 13,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Concert Party",
      "trainer": "H Palmer",
      "jockey": "H Crouch",
-     "odds": "15/2",
+     "odds": "3/1",
      "cloth": 12,
      "form": "509032",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-21",
       "days": 7,
@@ -67,25 +67,24 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 8.5,
-      "next": true
+      "status": "won",
+      "pnl": 0.12,
+      "bank": 3.92,
+      "dec": 4.0
      }
     },
     {
      "horse": "Jack Andrea",
      "trainer": "D Donovan",
      "jockey": "David Probert",
-     "odds": "66/1",
+     "odds": "40/1",
      "cloth": 3,
      "form": "113130",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 13,
+     "result": "13th",
      "last_run": {
       "date": "2026-12-21",
       "days": 7,
@@ -103,24 +102,24 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 67.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.92,
+      "dec": 41.0
      }
     },
     {
      "horse": "Crimson Rambler",
      "trainer": "M Crawley",
      "jockey": "Callum Shepherd",
-     "odds": "11/2",
+     "odds": "11/4",
      "cloth": 2,
      "form": "553651",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-20",
       "days": 8,
@@ -138,10 +137,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.5
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.92,
+      "dec": 3.75
      }
     }
    ]
@@ -190,7 +189,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 26.0
+      "dec": 26.0,
+      "next": true
      }
     }
    ]
@@ -660,20 +660,20 @@
  ],
  "bank": {
   "start": 3.88,
-  "end": 3.88,
-  "pnl": 0.0,
-  "settled": 0,
-  "wins": 0,
-  "pending": 14,
-  "staked": 0.0,
-  "returned": 0.0,
-  "roi": 0.0,
+  "end": 3.92,
+  "pnl": 0.04,
+  "settled": 3,
+  "wins": 1,
+  "pending": 11,
+  "staked": 0.12,
+  "returned": 0.16,
+  "roi": 33.3,
   "next_stake": 0.04,
   "next": {
-   "horse": "Concert Party",
-   "time": "13:38",
-   "meeting": "Southwell",
-   "odds": "15/2",
+   "horse": "Sir Allen",
+   "time": "13:40",
+   "meeting": "Limerick",
+   "odds": "25/1",
    "stake": 0.04
   }
  }
