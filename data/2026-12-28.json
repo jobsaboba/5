@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-28",
- "generated": "2026-12-28T18:31:57+00:00",
+ "generated": "2026-12-28T19:01:19+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -618,20 +618,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Blue Deveron",
      "trainer": "D Shaw",
      "jockey": "Joanna Mason",
-     "odds": "3/1",
+     "odds": "15/2",
      "cloth": 1,
      "form": "333582",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-21",
       "days": 7,
@@ -649,10 +649,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.68,
+      "dec": 8.5
      }
     }
    ]
@@ -660,14 +660,14 @@
  ],
  "bank": {
   "start": 3.88,
-  "end": 3.72,
-  "pnl": -0.16,
-  "settled": 8,
+  "end": 3.68,
+  "pnl": -0.2,
+  "settled": 9,
   "wins": 1,
-  "pending": 6,
-  "staked": 0.32,
+  "pending": 5,
+  "staked": 0.36,
   "returned": 0.16,
-  "roi": -50.0,
+  "roi": -55.6,
   "next_stake": 0.04,
   "next": {
    "horse": "Sir Allen",
