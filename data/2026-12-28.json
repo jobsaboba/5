@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-28",
- "generated": "2026-12-28T14:01:34+00:00",
+ "generated": "2026-12-28T15:01:36+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -254,20 +254,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Ay Up Duck",
      "trainer": "M Appleby",
      "jockey": "David Probert",
-     "odds": "11/2",
+     "odds": "7/2",
      "cloth": 7,
      "form": "710645",
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-19",
       "days": 9,
@@ -285,10 +285,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.5
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.88,
+      "dec": 4.5
      }
     }
    ]
@@ -660,14 +660,14 @@
  ],
  "bank": {
   "start": 3.88,
-  "end": 3.92,
-  "pnl": 0.04,
-  "settled": 3,
+  "end": 3.88,
+  "pnl": 0.0,
+  "settled": 4,
   "wins": 1,
-  "pending": 11,
-  "staked": 0.12,
+  "pending": 10,
+  "staked": 0.16,
   "returned": 0.16,
-  "roi": 33.3,
+  "roi": 0.0,
   "next_stake": 0.04,
   "next": {
    "horse": "Sir Allen",
