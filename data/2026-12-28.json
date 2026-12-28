@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-28",
- "generated": "2026-12-28T13:01:36+00:00",
+ "generated": "2026-12-28T13:31:28+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,13 +9,13 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 15,
+  "horses": 14,
   "races": 10,
   "meetings": 4,
   "doubtful": 0,
   "by_day": {
    "1": 1,
-   "2": 2,
+   "2": 1,
    "3": 0,
    "4": 0,
    "5": 0,
@@ -617,44 +617,9 @@
    "class": "6",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 10,
+   "runners_total": 8,
    "settled": false,
    "runners": [
-    {
-     "horse": "Son Of Astar",
-     "trainer": "A W Carroll",
-     "jockey": "David Probert",
-     "odds": "10/1",
-     "cloth": 5,
-     "form": "071256",
-     "days": 2,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-26",
-      "days": 2,
-      "meeting": "Wolverhampton",
-      "time": "15:29",
-      "distance": "5f 21y",
-      "race": "Midnite Ain't Your Grandad's Bookie Handicap",
-      "class": "5",
-      "going": "Standard",
-      "odds": "14/1",
-      "pos": 6,
-      "runners": 6,
-      "result": "6th",
-      "comment": "Reared slightly start, in rear and always outpaced, weakened inside final furlong"
-     },
-     "bet": {
-      "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
-     }
-    },
     {
      "horse": "Blue Deveron",
      "trainer": "D Shaw",
@@ -699,7 +664,7 @@
   "pnl": 0.0,
   "settled": 0,
   "wins": 0,
-  "pending": 15,
+  "pending": 14,
   "staked": 0.0,
   "returned": 0.0,
   "roi": 0.0,
