@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-28",
- "generated": "2026-12-28T16:01:24+00:00",
+ "generated": "2026-12-28T16:31:49+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -485,20 +485,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "East Mouse",
      "trainer": "J Channon",
      "jockey": "Rose Dawes",
-     "odds": "66/1",
+     "odds": "250/1",
      "cloth": 7,
      "form": "88",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 10,
+     "result": "10th",
      "last_run": {
       "date": "2026-12-20",
       "days": 8,
@@ -516,10 +516,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 67.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.8,
+      "dec": 251.0
      }
     }
    ]
@@ -660,14 +660,14 @@
  ],
  "bank": {
   "start": 3.88,
-  "end": 3.84,
-  "pnl": -0.04,
-  "settled": 5,
+  "end": 3.8,
+  "pnl": -0.08,
+  "settled": 6,
   "wins": 1,
-  "pending": 9,
-  "staked": 0.2,
+  "pending": 8,
+  "staked": 0.24,
   "returned": 0.16,
-  "roi": -20.0,
+  "roi": -33.3,
   "next_stake": 0.04,
   "next": {
    "horse": "Sir Allen",
