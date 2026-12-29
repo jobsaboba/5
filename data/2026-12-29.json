@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-29",
- "generated": "2026-12-29T07:05:10+00:00",
+ "generated": "2026-12-29T13:01:35+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,12 +9,12 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 14,
-  "races": 9,
-  "meetings": 3,
-  "doubtful": 2,
+  "horses": 13,
+  "races": 8,
+  "meetings": 2,
+  "doubtful": 1,
   "by_day": {
-   "1": 3,
+   "1": 2,
    "2": 3,
    "3": 3,
    "4": 0,
@@ -26,56 +26,6 @@
   }
  },
  "races": [
-  {
-   "time": "12:43",
-   "meeting": "Newbury",
-   "country": "ENG",
-   "name": "Play Coral's Free 'Racing-Super-Series' Mares' Handicap Hurdle",
-   "distance": "2m 69y",
-   "class": "3",
-   "age": "3YO plus",
-   "going": "Hurdle: good to soft-soft in places; chase: good",
-   "runners_total": 11,
-   "settled": false,
-   "runners": [
-    {
-     "horse": "Madame Luna",
-     "trainer": "Harry Derham",
-     "jockey": "",
-     "odds": "14/1",
-     "cloth": 10,
-     "form": "11/10-0",
-     "days": 1,
-     "runs_window": 1,
-     "status": "DOUBTFUL",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-28",
-      "days": 1,
-      "meeting": "Chepstow",
-      "time": "12:35",
-      "distance": "2m 16y",
-      "race": "Coral Racing Club Handicap Hurdle",
-      "class": "4",
-      "going": "Good (Good to Soft in places)",
-      "odds": "18/1",
-      "pos": 14,
-      "runners": 18,
-      "result": "14th",
-      "comment": "Towards rear, tailed off when hampered 2 out, never on terms"
-     },
-     "bet": {
-      "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 15.0,
-      "next": true
-     }
-    }
-   ]
-  },
   {
    "time": "12:50",
    "meeting": "Limerick",
@@ -120,7 +70,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 9.0
+      "dec": 9.0,
+      "next": true
      }
     },
     {
@@ -386,7 +337,7 @@
    "class": "5",
    "age": "2YO only",
    "going": "Standard",
-   "runners_total": 10,
+   "runners_total": 9,
    "settled": false,
    "runners": [
     {
@@ -603,7 +554,7 @@
    "class": "5",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 8,
+   "runners_total": 7,
    "settled": false,
    "runners": [
     {
@@ -650,16 +601,16 @@
   "pnl": 0.0,
   "settled": 0,
   "wins": 0,
-  "pending": 14,
+  "pending": 13,
   "staked": 0.0,
   "returned": 0.0,
   "roi": 0.0,
   "next_stake": 0.04,
   "next": {
-   "horse": "Madame Luna",
-   "time": "12:43",
-   "meeting": "Newbury",
-   "odds": "14/1",
+   "horse": "Depalma",
+   "time": "12:50",
+   "meeting": "Limerick",
+   "odds": "8/1",
    "stake": 0.04
   }
  }
