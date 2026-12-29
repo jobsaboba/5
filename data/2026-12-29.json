@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-29",
- "generated": "2026-12-29T17:31:25+00:00",
+ "generated": "2026-12-29T18:31:40+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -232,20 +232,20 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Raslan",
      "trainer": "G Boughey",
      "jockey": "Billy Loughnane",
-     "odds": "9/4",
+     "odds": "4/11",
      "cloth": 2,
      "form": "7641",
      "days": 3,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-26",
       "days": 3,
@@ -263,25 +263,24 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 3.25,
-      "next": true
+      "status": "won",
+      "pnl": 0.01,
+      "bank": 3.65,
+      "dec": 1.36
      }
     },
     {
      "horse": "Cosmocrat",
      "trainer": "S Dixon",
      "jockey": "K T O'Neill",
-     "odds": "10/1",
+     "odds": "33/1",
      "cloth": 10,
      "form": "625832",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-21",
       "days": 8,
@@ -299,10 +298,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.65,
+      "dec": 34.0
      }
     }
    ]
@@ -351,7 +350,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 8.0
+      "dec": 8.0,
+      "next": true
      }
     },
     {
@@ -492,20 +492,20 @@
  ],
  "bank": {
   "start": 3.68,
-  "end": 3.68,
-  "pnl": 0.0,
-  "settled": 4,
-  "wins": 1,
-  "pending": 6,
-  "staked": 0.16,
-  "returned": 0.16,
-  "roi": 0.0,
+  "end": 3.65,
+  "pnl": -0.03,
+  "settled": 6,
+  "wins": 2,
+  "pending": 4,
+  "staked": 0.24,
+  "returned": 0.21,
+  "roi": -12.5,
   "next_stake": 0.04,
   "next": {
-   "horse": "Raslan",
-   "time": "18:00",
+   "horse": "Kipp Kelly",
+   "time": "19:30",
    "meeting": "Wolverhampton",
-   "odds": "9/4",
+   "odds": "7/1",
    "stake": 0.04
   }
  }
