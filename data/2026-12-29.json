@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-29",
- "generated": "2026-12-29T18:31:40+00:00",
+ "generated": "2026-12-29T20:01:17+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -322,7 +322,7 @@
      "horse": "Kipp Kelly",
      "trainer": "D Shaw",
      "jockey": "Joanna Mason",
-     "odds": "7/1",
+     "odds": "5/1",
      "cloth": 6,
      "form": "565163",
      "days": 7,
@@ -350,7 +350,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 8.0,
+      "dec": 6.0,
       "next": true
      }
     },
@@ -358,7 +358,7 @@
      "horse": "Macarone",
      "trainer": "G Harris",
      "jockey": "K T O'Neill",
-     "odds": "11/2",
+     "odds": "5/2",
      "cloth": 3,
      "form": "111672",
      "days": 7,
@@ -386,7 +386,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 6.5
+      "dec": 3.5
      }
     }
    ]
@@ -505,7 +505,7 @@
    "horse": "Kipp Kelly",
    "time": "19:30",
    "meeting": "Wolverhampton",
-   "odds": "7/1",
+   "odds": "5/1",
    "stake": 0.04
   }
  }
