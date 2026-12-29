@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-29",
- "generated": "2026-12-29T13:01:35+00:00",
+ "generated": "2026-12-29T16:01:57+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -9,13 +9,13 @@
   "scope": "UK & Ireland"
  },
  "counts": {
-  "horses": 13,
+  "horses": 10,
   "races": 8,
   "meetings": 2,
-  "doubtful": 1,
+  "doubtful": 0,
   "by_day": {
-   "1": 2,
-   "2": 3,
+   "1": 0,
+   "2": 2,
    "3": 3,
    "4": 0,
    "5": 0,
@@ -35,127 +35,21 @@
    "class": "",
    "age": "3YO plus",
    "going": "Soft to heavy",
-   "runners_total": 20,
-   "settled": false,
+   "runners_total": 16,
+   "settled": true,
    "runners": [
-    {
-     "horse": "Depalma",
-     "trainer": "M K Flannery",
-     "jockey": "Reserve 1",
-     "odds": "8/1",
-     "cloth": 19,
-     "form": "12320P",
-     "days": 1,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-28",
-      "days": 1,
-      "meeting": "Limerick",
-      "time": "15:20",
-      "distance": "2m 5f 146y",
-      "race": "Vision Contracting Handicap Hurdle (0-100)",
-      "class": "",
-      "going": "Soft to Heavy",
-      "odds": "40/1",
-      "pos": 0,
-      "runners": 17,
-      "result": "PU",
-      "comment": "Tracked leaders, 6th halfway, pushed along and lost place after 3 out, soon no extra, behind and pulled up before 2 out"
-     },
-     "bet": {
-      "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0,
-      "next": true
-     }
-    },
-    {
-     "horse": "Jonzac",
-     "trainer": "G Elliott",
-     "jockey": "Reserve 2",
-     "odds": "4/1",
-     "cloth": 20,
-     "form": "09P-P11",
-     "days": 1,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-28",
-      "days": 1,
-      "meeting": "Limerick",
-      "time": "15:20",
-      "distance": "2m 5f 146y",
-      "race": "Vision Contracting Handicap Hurdle (0-100)",
-      "class": "",
-      "going": "Soft to Heavy",
-      "odds": "4/5",
-      "pos": 1,
-      "runners": 17,
-      "result": "1st",
-      "comment": "Mid-division, headway on outer after 3 out and 3rd approaching next, pushed along and progress to lead last, ridden and kept on well run-in"
-     },
-     "bet": {
-      "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.0
-     }
-    },
-    {
-     "horse": "Atlantic Gamble",
-     "trainer": "P J Gilligan",
-     "jockey": "",
-     "odds": "8/1",
-     "cloth": 3,
-     "form": "7-6709F",
-     "days": 2,
-     "runs_window": 1,
-     "status": "DOUBTFUL",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-27",
-      "days": 2,
-      "meeting": "Limerick",
-      "time": "14:47",
-      "distance": "2m",
-      "race": "Ei Electronics Handicap Hurdle",
-      "class": "",
-      "going": "Soft to Heavy",
-      "odds": "11/1",
-      "pos": 0,
-      "runners": 14,
-      "result": "F",
-      "comment": "Tracked leaders, 4th halfway, progress on inner to go 3rd 2 out, headway to dispute when fell last"
-     },
-     "bet": {
-      "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 9.0
-     }
-    },
     {
      "horse": "Ahellofaman",
      "trainer": "J J Hanlon",
      "jockey": "Gary Noonan",
-     "odds": "10/1",
+     "odds": "18/1",
      "cloth": 12,
      "form": "56-F34P",
      "days": 3,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 9,
+     "result": "9th",
      "last_run": {
       "date": "2026-12-26",
       "days": 3,
@@ -173,10 +67,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.64,
+      "dec": 19.0
      }
     }
    ]
@@ -190,21 +84,21 @@
    "class": "",
    "age": "3YO plus",
    "going": "Soft to heavy",
-   "runners_total": 19,
-   "settled": false,
+   "runners_total": 18,
+   "settled": true,
    "runners": [
     {
      "horse": "Bloomhill",
      "trainer": "T Cleary",
      "jockey": "Tiernan Power Roche",
-     "odds": "20/1",
+     "odds": "66/1",
      "cloth": 8,
      "form": "P2-P77U",
      "days": 3,
      "runs_window": 1,
      "status": "RUNNER",
      "pos": 0,
-     "result": "",
+     "result": "PU",
      "last_run": {
       "date": "2026-12-26",
       "days": 3,
@@ -222,10 +116,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 21.0
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.6,
+      "dec": 67.0
      }
     }
    ]
@@ -240,20 +134,20 @@
    "age": "4YO plus",
    "going": "Soft to heavy",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Krabat",
      "trainer": "M J McDonagh",
      "jockey": "Sean O'Keeffe",
-     "odds": "9/2",
+     "odds": "3/1",
      "cloth": 2,
      "form": "140-723",
      "days": 2,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-27",
       "days": 2,
@@ -271,10 +165,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.5
+      "status": "won",
+      "pnl": 0.12,
+      "bank": 3.72,
+      "dec": 4.0
      }
     }
    ]
@@ -323,7 +217,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 5.0
+      "dec": 5.0,
+      "next": true
      }
     }
    ]
@@ -597,20 +492,20 @@
  ],
  "bank": {
   "start": 3.68,
-  "end": 3.68,
-  "pnl": 0.0,
-  "settled": 0,
-  "wins": 0,
-  "pending": 13,
-  "staked": 0.0,
-  "returned": 0.0,
-  "roi": 0.0,
+  "end": 3.72,
+  "pnl": 0.04,
+  "settled": 3,
+  "wins": 1,
+  "pending": 7,
+  "staked": 0.12,
+  "returned": 0.16,
+  "roi": 33.3,
   "next_stake": 0.04,
   "next": {
-   "horse": "Depalma",
-   "time": "12:50",
-   "meeting": "Limerick",
-   "odds": "8/1",
+   "horse": "Saxophonic",
+   "time": "17:00",
+   "meeting": "Wolverhampton",
+   "odds": "4/1",
    "stake": 0.04
   }
  }
