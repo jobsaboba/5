@@ -1,0 +1,666 @@
+{
+ "app": "5",
+ "date": "2026-12-29",
+ "generated": "2026-12-29T07:05:10+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 9,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 14,
+  "races": 9,
+  "meetings": 3,
+  "doubtful": 2,
+  "by_day": {
+   "1": 3,
+   "2": 3,
+   "3": 3,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 2,
+   "8": 3,
+   "9": 0
+  }
+ },
+ "races": [
+  {
+   "time": "12:43",
+   "meeting": "Newbury",
+   "country": "ENG",
+   "name": "Play Coral's Free 'Racing-Super-Series' Mares' Handicap Hurdle",
+   "distance": "2m 69y",
+   "class": "3",
+   "age": "3YO plus",
+   "going": "Hurdle: good to soft-soft in places; chase: good",
+   "runners_total": 11,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Madame Luna",
+     "trainer": "Harry Derham",
+     "jockey": "",
+     "odds": "14/1",
+     "cloth": 10,
+     "form": "11/10-0",
+     "days": 1,
+     "runs_window": 1,
+     "status": "DOUBTFUL",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-28",
+      "days": 1,
+      "meeting": "Chepstow",
+      "time": "12:35",
+      "distance": "2m 16y",
+      "race": "Coral Racing Club Handicap Hurdle",
+      "class": "4",
+      "going": "Good (Good to Soft in places)",
+      "odds": "18/1",
+      "pos": 14,
+      "runners": 18,
+      "result": "14th",
+      "comment": "Towards rear, tailed off when hampered 2 out, never on terms"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 15.0,
+      "next": true
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:50",
+   "meeting": "Limerick",
+   "country": "IRE",
+   "name": "McMahons Builders Providers Handicap Hurdle (0-100) (Div 1)",
+   "distance": "2m 3f",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Soft to heavy",
+   "runners_total": 20,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Depalma",
+     "trainer": "M K Flannery",
+     "jockey": "Reserve 1",
+     "odds": "8/1",
+     "cloth": 19,
+     "form": "12320P",
+     "days": 1,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-28",
+      "days": 1,
+      "meeting": "Limerick",
+      "time": "15:20",
+      "distance": "2m 5f 146y",
+      "race": "Vision Contracting Handicap Hurdle (0-100)",
+      "class": "",
+      "going": "Soft to Heavy",
+      "odds": "40/1",
+      "pos": 0,
+      "runners": 17,
+      "result": "PU",
+      "comment": "Tracked leaders, 6th halfway, pushed along and lost place after 3 out, soon no extra, behind and pulled up before 2 out"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 9.0
+     }
+    },
+    {
+     "horse": "Jonzac",
+     "trainer": "G Elliott",
+     "jockey": "Reserve 2",
+     "odds": "4/1",
+     "cloth": 20,
+     "form": "09P-P11",
+     "days": 1,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-28",
+      "days": 1,
+      "meeting": "Limerick",
+      "time": "15:20",
+      "distance": "2m 5f 146y",
+      "race": "Vision Contracting Handicap Hurdle (0-100)",
+      "class": "",
+      "going": "Soft to Heavy",
+      "odds": "4/5",
+      "pos": 1,
+      "runners": 17,
+      "result": "1st",
+      "comment": "Mid-division, headway on outer after 3 out and 3rd approaching next, pushed along and progress to lead last, ridden and kept on well run-in"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 5.0
+     }
+    },
+    {
+     "horse": "Atlantic Gamble",
+     "trainer": "P J Gilligan",
+     "jockey": "",
+     "odds": "8/1",
+     "cloth": 3,
+     "form": "7-6709F",
+     "days": 2,
+     "runs_window": 1,
+     "status": "DOUBTFUL",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-27",
+      "days": 2,
+      "meeting": "Limerick",
+      "time": "14:47",
+      "distance": "2m",
+      "race": "Ei Electronics Handicap Hurdle",
+      "class": "",
+      "going": "Soft to Heavy",
+      "odds": "11/1",
+      "pos": 0,
+      "runners": 14,
+      "result": "F",
+      "comment": "Tracked leaders, 4th halfway, progress on inner to go 3rd 2 out, headway to dispute when fell last"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 9.0
+     }
+    },
+    {
+     "horse": "Ahellofaman",
+     "trainer": "J J Hanlon",
+     "jockey": "Gary Noonan",
+     "odds": "10/1",
+     "cloth": 12,
+     "form": "56-F34P",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-26",
+      "days": 3,
+      "meeting": "Down Royal",
+      "time": "12:48",
+      "distance": "2m 1f 53y",
+      "race": "Adare Manor Opportunity Handicap Hurdle (0-100)",
+      "class": "",
+      "going": "Yielding",
+      "odds": "16/1",
+      "pos": 0,
+      "runners": 14,
+      "result": "PU",
+      "comment": "Chased leader, joined leader after 4 out, pushed along before 3 out, soon weakened quickly, pulled up before 2 out"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 11.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:25",
+   "meeting": "Limerick",
+   "country": "IRE",
+   "name": "McMahons Builders Providers Handicap Hurdle (0-100) (Div 2)",
+   "distance": "2m 3f",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Soft to heavy",
+   "runners_total": 19,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Bloomhill",
+     "trainer": "T Cleary",
+     "jockey": "Tiernan Power Roche",
+     "odds": "20/1",
+     "cloth": 8,
+     "form": "P2-P77U",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-26",
+      "days": 3,
+      "meeting": "Down Royal",
+      "time": "13:58",
+      "distance": "2m 4f 130y",
+      "race": "BAR 1 Betting Handicap Chase (0-100)",
+      "class": "",
+      "going": "Good (Good to Yielding in places )",
+      "odds": "20/1",
+      "pos": 0,
+      "runners": 16,
+      "result": "UR",
+      "comment": "Mid-division, unseated rider 9th when disputing lead"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 21.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:30",
+   "meeting": "Limerick",
+   "country": "IRE",
+   "name": "Irish Wire Products Rated Novice Hurdle",
+   "distance": "2m 3f",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Soft to heavy",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Krabat",
+     "trainer": "M J McDonagh",
+     "jockey": "Sean O'Keeffe",
+     "odds": "9/2",
+     "cloth": 2,
+     "form": "140-723",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-27",
+      "days": 2,
+      "meeting": "Limerick",
+      "time": "13:02",
+      "distance": "2m 6f 120y",
+      "race": "Tim & Martin Molony Veterans Handicap Chase",
+      "class": "",
+      "going": "Soft",
+      "odds": "2/1",
+      "pos": 3,
+      "runners": 11,
+      "result": "3rd",
+      "comment": "Tracked leaders, 4th halfway, went 2nd entering straight, pushed along in 3rd approaching 2 out, soon ridden and no extra before last, kept on one pace"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 5.5
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:00",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite, A Next Generation Betting App Apprentice Handicap",
+   "distance": "1m 5f 219y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Saxophonic",
+     "trainer": "D M Simcock",
+     "jockey": "Jack Dace",
+     "odds": "4/1",
+     "cloth": 7,
+     "form": "314123",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 8,
+      "meeting": "Wolverhampton",
+      "time": "16:30",
+      "distance": "1m 4f 51y",
+      "race": "Midnite: Built For 2026 Not 2006 Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "7/1",
+      "pos": 3,
+      "runners": 12,
+      "result": "3rd",
+      "comment": "In touch, ridden over 2f out, not much room over 1f out, third and held inside final furlong, kept on"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 5.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "18:00",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "All Weather Championships Season 14 Nursery",
+   "distance": "6f 20y",
+   "class": "5",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Raslan",
+     "trainer": "G Boughey",
+     "jockey": "Billy Loughnane",
+     "odds": "9/4",
+     "cloth": 2,
+     "form": "7641",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-26",
+      "days": 3,
+      "meeting": "Wolverhampton",
+      "time": "14:59",
+      "distance": "5f 21y",
+      "race": "AWC Season 14 EBF Novice Stakes (GBB Race)",
+      "class": "4",
+      "going": "Standard",
+      "odds": "1/1",
+      "pos": 1,
+      "runners": 5,
+      "result": "1st",
+      "comment": "Soon raced in close second, travelled strongly and led 2f out, soon went clear, ran on strongly, ridden out, easily"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.25
+     }
+    },
+    {
+     "horse": "Cosmocrat",
+     "trainer": "S Dixon",
+     "jockey": "K T O'Neill",
+     "odds": "10/1",
+     "cloth": 10,
+     "form": "625832",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 8,
+      "meeting": "Wolverhampton",
+      "time": "17:30",
+      "distance": "5f 21y",
+      "race": "All Weather Championship Nursery",
+      "class": "6",
+      "going": "Standard",
+      "odds": "4/1",
+      "pos": 2,
+      "runners": 7,
+      "result": "2nd",
+      "comment": "Carried right start, towards rear, effort and edged left over 1f out, kept on, went second towards finish, no chance with winner"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 11.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "19:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+   "distance": "5f 21y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Kipp Kelly",
+     "trainer": "D Shaw",
+     "jockey": "Joanna Mason",
+     "odds": "7/1",
+     "cloth": 6,
+     "form": "565163",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-22",
+      "days": 7,
+      "meeting": "Wolverhampton",
+      "time": "20:00",
+      "distance": "5f 21y",
+      "race": "Midnite: Built For 2026 Not 2006 Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "12/1",
+      "pos": 3,
+      "runners": 9,
+      "result": "3rd",
+      "comment": "Held up rear of mid-division, headway and switched left over 1f out, soon went third, kept on, no threat to front pair"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 8.0
+     }
+    },
+    {
+     "horse": "Macarone",
+     "trainer": "G Harris",
+     "jockey": "K T O'Neill",
+     "odds": "11/2",
+     "cloth": 3,
+     "form": "111672",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-22",
+      "days": 7,
+      "meeting": "Wolverhampton",
+      "time": "18:00",
+      "distance": "6f 20y",
+      "race": "Midnite Built Different Handicap (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "4/1",
+      "pos": 2,
+      "runners": 8,
+      "result": "2nd",
+      "comment": "Chased leaders on outside, ridden 2f out, kept on inside final furlong, no impression on winner"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 6.5
+     }
+    }
+   ]
+  },
+  {
+   "time": "20:00",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "ARC 1M Bonus Fillies' Handicap",
+   "distance": "1m 142y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Hasita",
+     "trainer": "G Boughey",
+     "jockey": "Billy Loughnane",
+     "odds": "2/1",
+     "cloth": 5,
+     "form": "454334",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 8,
+      "meeting": "Wolverhampton",
+      "time": "19:30",
+      "distance": "1m 142y",
+      "race": "AWC Season 14 Fillies' Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "7/2",
+      "pos": 4,
+      "runners": 6,
+      "result": "4th",
+      "comment": "Prominent, keen early, led over 1f out, edged right and headed well inside final furlong, held close home"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "20:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "1m 1f 104y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Serious Look",
+     "trainer": "T Faulkner",
+     "jockey": "Zoe Lewis",
+     "odds": "14/1",
+     "cloth": 5,
+     "form": "587246",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-27",
+      "days": 2,
+      "meeting": "Wolverhampton",
+      "time": "17:15",
+      "distance": "1m 1f 104y",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "11/1",
+      "pos": 6,
+      "runners": 11,
+      "result": "6th",
+      "comment": "Midfield, ridden over 2f, kept on well inside final furlong, never on terms to challenge"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 15.0
+     }
+    }
+   ]
+  }
+ ],
+ "bank": {
+  "start": 3.68,
+  "end": 3.68,
+  "pnl": 0.0,
+  "settled": 0,
+  "wins": 0,
+  "pending": 14,
+  "staked": 0.0,
+  "returned": 0.0,
+  "roi": 0.0,
+  "next_stake": 0.04,
+  "next": {
+   "horse": "Madame Luna",
+   "time": "12:43",
+   "meeting": "Newbury",
+   "odds": "14/1",
+   "stake": 0.04
+  }
+ }
+}
