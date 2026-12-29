@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2026-12-29",
- "generated": "2026-12-29T16:01:57+00:00",
+ "generated": "2026-12-29T17:31:25+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -183,20 +183,20 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Saxophonic",
      "trainer": "D M Simcock",
      "jockey": "Jack Dace",
-     "odds": "4/1",
+     "odds": "5/2",
      "cloth": 7,
      "form": "314123",
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-21",
       "days": 8,
@@ -214,11 +214,10 @@
      },
      "bet": {
       "stake": 0.04,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.0,
-      "next": true
+      "status": "lost",
+      "pnl": -0.04,
+      "bank": 3.68,
+      "dec": 3.5
      }
     }
    ]
@@ -267,7 +266,8 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 3.25
+      "dec": 3.25,
+      "next": true
      }
     },
     {
@@ -492,20 +492,20 @@
  ],
  "bank": {
   "start": 3.68,
-  "end": 3.72,
-  "pnl": 0.04,
-  "settled": 3,
+  "end": 3.68,
+  "pnl": 0.0,
+  "settled": 4,
   "wins": 1,
-  "pending": 7,
-  "staked": 0.12,
+  "pending": 6,
+  "staked": 0.16,
   "returned": 0.16,
-  "roi": 33.3,
+  "roi": 0.0,
   "next_stake": 0.04,
   "next": {
-   "horse": "Saxophonic",
-   "time": "17:00",
+   "horse": "Raslan",
+   "time": "18:00",
    "meeting": "Wolverhampton",
-   "odds": "4/1",
+   "odds": "9/4",
    "stake": 0.04
   }
  }
