@@ -1,0 +1,281 @@
+{
+ "app": "5",
+ "date": "2026-12-30",
+ "generated": "2026-12-30T07:05:06+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 9,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 5,
+  "races": 4,
+  "meetings": 2,
+  "doubtful": 0,
+  "by_day": {
+   "1": 0,
+   "2": 0,
+   "3": 1,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 4
+  }
+ },
+ "races": [
+  {
+   "time": "13:00",
+   "meeting": "Taunton",
+   "country": "ENG",
+   "name": "Boyle Sports Novices' Hurdle (GBB Race)",
+   "distance": "2m 3f 1y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good",
+   "runners_total": 14,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Savvy Stellar",
+     "trainer": "N J Hawke",
+     "jockey": "James Best",
+     "odds": "66/1",
+     "cloth": 8,
+     "form": "85",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 9,
+      "meeting": "Taunton",
+      "time": "12:30",
+      "distance": "2m 104y",
+      "race": "RoR Horses For Courses Black Corton Maiden Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good",
+      "odds": "50/1",
+      "pos": 5,
+      "runners": 11,
+      "result": "5th",
+      "comment": "Mid-division, lost touch 5th, plugged on past beaten rivals"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 67.0,
+      "next": true
+     }
+    },
+    {
+     "horse": "West End Jeff",
+     "trainer": "B Lund",
+     "jockey": "Shane Quinlan",
+     "odds": "150/1",
+     "cloth": 12,
+     "form": "P5-857",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 9,
+      "meeting": "Taunton",
+      "time": "12:30",
+      "distance": "2m 104y",
+      "race": "RoR Horses For Courses Black Corton Maiden Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good",
+      "odds": "125/1",
+      "pos": 7,
+      "runners": 11,
+      "result": "7th",
+      "comment": "Went to post early, raced keenly early, chased leaders, lost position 5th, pushed along 3 out and found nil"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 151.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:35",
+   "meeting": "Taunton",
+   "country": "ENG",
+   "name": "Boyle Sports Handicap Hurdle",
+   "distance": "2m 7f 198y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Good",
+   "runners_total": 15,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Dalcassian Girl",
+     "trainer": "C Honour",
+     "jockey": "Jack Stenhouse",
+     "odds": "6/1",
+     "cloth": 14,
+     "form": "2-4P241",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 9,
+      "meeting": "Taunton",
+      "time": "15:00",
+      "distance": "2m 7f 198y",
+      "race": "Savanna Stevens Conditional Jockeys' Handicap Hurdle",
+      "class": "5",
+      "going": "Good",
+      "odds": "9/2",
+      "pos": 1,
+      "runners": 6,
+      "result": "1st",
+      "comment": "Chased leaders, mid-division by 2nd, cajoled along after 5th, towards rear 7th, closed 3 out, went third before 2 out, ridden before last, strong run over 110yds out run-in and led closing stages"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 7.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:45",
+   "meeting": "Taunton",
+   "country": "ENG",
+   "name": "Boyle Sports Conditional Jockeys' Training Series Handicap Hurdle",
+   "distance": "2m 3f 1y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Good",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Walkadina",
+     "trainer": "D Pipe",
+     "jockey": "Amber Jackson-Fennell",
+     "odds": "9/2",
+     "cloth": 1,
+     "form": "24/529-5",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-21",
+      "days": 9,
+      "meeting": "Taunton",
+      "time": "13:00",
+      "distance": "2m 3f 1y",
+      "race": "BoyleSports New Years Meeting 30 December Handicap Hurdle",
+      "class": "4",
+      "going": "Good",
+      "odds": "12/1",
+      "pos": 5,
+      "runners": 10,
+      "result": "5th",
+      "comment": "Rear mid-division, pushed along before 2 out and closed, ridden and one pace flat"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 5.5
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:25",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "ARC AW Horse Of The Month Bonus Handicap (Div 1)",
+   "distance": "7f 14y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Mythical Isle",
+     "trainer": "P Morris",
+     "jockey": "Billy Loughnane",
+     "odds": "9/4",
+     "cloth": 1,
+     "form": "232121",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-27",
+      "days": 3,
+      "meeting": "Wolverhampton",
+      "time": "16:45",
+      "distance": "1m 142y",
+      "race": "AWC Season 14 Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "9/4",
+      "pos": 1,
+      "runners": 12,
+      "result": "1st",
+      "comment": "Midfield, shaken up over 1f out, headway to lead inside final furlong, ran on towards finish, cosily"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 3.25
+     }
+    }
+   ]
+  }
+ ],
+ "bank": {
+  "start": 3.66,
+  "end": 3.66,
+  "pnl": 0.0,
+  "settled": 0,
+  "wins": 0,
+  "pending": 5,
+  "staked": 0.0,
+  "returned": 0.0,
+  "roi": 0.0,
+  "next_stake": 0.04,
+  "next": {
+   "horse": "Savvy Stellar",
+   "time": "13:00",
+   "meeting": "Taunton",
+   "odds": "66/1",
+   "stake": 0.04
+  }
+ }
+}
