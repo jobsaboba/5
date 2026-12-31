@@ -1,0 +1,246 @@
+{
+ "app": "5",
+ "date": "2026-12-31",
+ "generated": "2026-12-31T07:05:06+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 9,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 4,
+  "races": 4,
+  "meetings": 3,
+  "doubtful": 0,
+  "by_day": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 1,
+   "5": 1,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 2
+  }
+ },
+ "races": [
+  {
+   "time": "12:40",
+   "meeting": "Warwick",
+   "country": "ENG",
+   "name": "Moore & Tibbits, Solicitors Of Warwick EBF Mares' 'National Hunt' Novices' Hurdle (GBB Race)",
+   "distance": "2m 5f 5y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good to soft-good in places",
+   "runners_total": 18,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Queens Glance",
+     "trainer": "M G Rimell",
+     "jockey": "Caoilin Quinn",
+     "odds": "50/1",
+     "cloth": 15,
+     "form": "47508",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-22",
+      "days": 9,
+      "meeting": "Lingfield",
+      "time": "13:30",
+      "distance": "2m 3f 110y",
+      "race": "Jim Wilds Little Christmas Cracker Mares' Maiden Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Soft",
+      "odds": "250/1",
+      "pos": 8,
+      "runners": 10,
+      "result": "8th",
+      "comment": "Held up in rear, always behind"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 51.0,
+      "next": true
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:31",
+   "meeting": "Punchestown",
+   "country": "IRE",
+   "name": "Download The Tote App 3-Y-O Maiden Hurdle",
+   "distance": "2m 105y",
+   "class": "",
+   "age": "3YO only",
+   "going": "Hurdle: yielding-yielding to soft in places; chase: yielding to soft",
+   "runners_total": 17,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Honouramongthieves",
+     "trainer": "C W J Farrell",
+     "jockey": "Ricky Doyle",
+     "odds": "16/1",
+     "cloth": 4,
+     "form": "7",
+     "days": 4,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-27",
+      "days": 4,
+      "meeting": "Leopardstown",
+      "time": "12:15",
+      "distance": "2m",
+      "race": "Paddy Power I Have No Idea What Day It Is 3-Y-O Maiden Hurdle",
+      "class": "",
+      "going": "Good to Yielding",
+      "odds": "50/1",
+      "pos": 7,
+      "runners": 19,
+      "result": "7th",
+      "comment": "Tracked leaders, 5th halfway, ridden and no impression early straight, kept on one pace run-in"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 17.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:35",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "AWC Finals Day At Newcastle 26th March Handicap",
+   "distance": "7f 1y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Giorgio M",
+     "trainer": "D M Loughnane",
+     "jockey": "Hope Regan",
+     "odds": "6/1",
+     "cloth": 6,
+     "form": "911222",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-22",
+      "days": 9,
+      "meeting": "Wolverhampton",
+      "time": "19:30",
+      "distance": "7f 36y",
+      "race": "AW Trials Day - Lingfield 2nd January Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "15/2",
+      "pos": 2,
+      "runners": 9,
+      "result": "2nd",
+      "comment": "Soon prominent, challenged inside final furlong, led briefly towards finish, kept on, just held"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 7.0
+     }
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "meeting": "Punchestown",
+   "country": "IRE",
+   "name": "Adare Manor Opportunity Handicap Hurdle (0-100)",
+   "distance": "2m 105y",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Hurdle: yielding-yielding to soft in places; chase: yielding to soft",
+   "runners_total": 23,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Chesterbaylad",
+     "trainer": "Ms H P Markham",
+     "jockey": "Reserve 1",
+     "odds": "20/1",
+     "cloth": 23,
+     "form": "070397",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-26",
+      "days": 5,
+      "meeting": "Down Royal",
+      "time": "12:48",
+      "distance": "2m 1f 53y",
+      "race": "Adare Manor Opportunity Handicap Hurdle (0-100)",
+      "class": "",
+      "going": "Yielding",
+      "odds": "20/1",
+      "pos": 7,
+      "runners": 14,
+      "result": "7th",
+      "comment": "Mid-division, not fluent 4 out, pushed along after next, weakened before 2 out"
+     },
+     "bet": {
+      "stake": 0.04,
+      "status": "pending",
+      "pnl": null,
+      "bank": null,
+      "dec": 21.0
+     }
+    }
+   ]
+  }
+ ],
+ "bank": {
+  "start": 3.53,
+  "end": 3.53,
+  "pnl": 0.0,
+  "settled": 0,
+  "wins": 0,
+  "pending": 4,
+  "staked": 0.0,
+  "returned": 0.0,
+  "roi": 0.0,
+  "next_stake": 0.04,
+  "next": {
+   "horse": "Queens Glance",
+   "time": "12:40",
+   "meeting": "Warwick",
+   "odds": "50/1",
+   "stake": 0.04
+  }
+ }
+}
