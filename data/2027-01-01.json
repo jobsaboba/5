@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2027-01-01",
- "generated": "2027-01-01T15:31:48+00:00",
+ "generated": "2027-01-01T16:01:42+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -380,20 +380,20 @@
    "age": "3YO only",
    "going": "Standard",
    "runners_total": 5,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Angel Sense",
      "trainer": "M Botti",
      "jockey": "L Morris",
-     "odds": "10/1",
+     "odds": "12/1",
      "cloth": 2,
      "form": "361825",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-26",
       "days": 6,
@@ -411,10 +411,10 @@
      },
      "bet": {
       "stake": 0.03,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 11.0
+      "status": "lost",
+      "pnl": -0.03,
+      "bank": 3.38,
+      "dec": 13.0
      }
     }
    ]
@@ -429,20 +429,20 @@
    "age": "5YO plus",
    "going": "Soft-soft to heavy in places on hurdle course (prec inspection 8am)",
    "runners_total": 14,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Revolut Ned",
      "trainer": "William P Murphy",
      "jockey": "Mr B M Coonan",
-     "odds": "9/2",
+     "odds": "7/1",
      "cloth": 4,
      "form": "706112",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-26",
       "days": 6,
@@ -460,10 +460,10 @@
      },
      "bet": {
       "stake": 0.03,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.5
+      "status": "lost",
+      "pnl": -0.03,
+      "bank": 3.35,
+      "dec": 8.0
      }
     }
    ]
@@ -478,20 +478,20 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 11,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Aurora Majesty",
      "trainer": "A Watson",
      "jockey": "L Morris",
-     "odds": "5/1",
+     "odds": "2/1",
      "cloth": 2,
      "form": "731611",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-26",
       "days": 6,
@@ -509,24 +509,24 @@
      },
      "bet": {
       "stake": 0.03,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 6.0
+      "status": "lost",
+      "pnl": -0.03,
+      "bank": 3.92,
+      "dec": 3.0
      }
     },
     {
      "horse": "Dapper Guest",
      "trainer": "G G Margarson",
      "jockey": "Connor Planas",
-     "odds": "12/1",
+     "odds": "20/1",
      "cloth": 12,
      "form": "046343",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-26",
       "days": 6,
@@ -544,10 +544,10 @@
      },
      "bet": {
       "stake": 0.03,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 13.0
+      "status": "won",
+      "pnl": 0.6,
+      "bank": 3.92,
+      "dec": 21.0
      }
     }
    ]
@@ -592,7 +592,7 @@
       "comment": "Midfield, ridden over 2f out, weakened over 1f out"
      },
      "bet": {
-      "stake": 0.03,
+      "stake": 0.04,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -641,7 +641,7 @@
       "comment": "Slowly away, held up in rear, headway entering final furlong, went second inside final 110 yards, kept on, not trouble winner"
      },
      "bet": {
-      "stake": 0.03,
+      "stake": 0.04,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -690,7 +690,7 @@
       "comment": "Raced in touch with leaders, switched left and ridden inside final furlong, led and asserted towards finish, won going away"
      },
      "bet": {
-      "stake": 0.03,
+      "stake": 0.04,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -739,7 +739,7 @@
       "comment": "Raced centre, held up in mid-division, headway and switched left over 1f out, led entering final furlong, clear inside final 110 yards, readily"
      },
      "bet": {
-      "stake": 0.03,
+      "stake": 0.04,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -774,7 +774,7 @@
       "comment": "Raced stands side, prominent, led over 2f out, headed over 1f out, kept on inside final furlong, took second post"
      },
      "bet": {
-      "stake": 0.03,
+      "stake": 0.04,
       "status": "pending",
       "pnl": null,
       "bank": null,
@@ -786,15 +786,15 @@
  ],
  "bank": {
   "start": 3.43,
-  "end": 3.41,
-  "pnl": -0.02,
-  "settled": 3,
-  "wins": 1,
-  "pending": 13,
-  "staked": 0.09,
-  "returned": 0.07,
-  "roi": -22.2,
-  "next_stake": 0.03,
+  "end": 3.92,
+  "pnl": 0.49,
+  "settled": 7,
+  "wins": 2,
+  "pending": 9,
+  "staked": 0.21,
+  "returned": 0.7,
+  "roi": 233.3,
+  "next_stake": 0.04,
   "next": {
    "horse": "Minella Yoga",
    "time": "13:05",
