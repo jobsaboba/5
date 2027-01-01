@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2027-01-01",
- "generated": "2027-01-01T16:01:42+00:00",
+ "generated": "2027-01-01T16:31:59+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -568,7 +568,7 @@
      "horse": "Francesi",
      "trainer": "A W Carroll",
      "jockey": "Darragh O'Sullivan",
-     "odds": "20/1",
+     "odds": "15/2",
      "cloth": 1,
      "form": "743850",
      "days": 5,
@@ -596,7 +596,7 @@
       "status": "pending",
       "pnl": null,
       "bank": null,
-      "dec": 21.0
+      "dec": 8.5
      }
     }
    ]
