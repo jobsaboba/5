@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2027-01-01",
- "generated": "2027-01-01T13:01:37+00:00",
+ "generated": "2027-01-01T15:01:40+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -282,20 +282,20 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Titainium",
      "trainer": "Grant Tuer",
      "jockey": "Oliver Stammers",
-     "odds": "10/3",
+     "odds": "9/4",
      "cloth": 1,
      "form": "429533",
      "days": 2,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 9,
+     "result": "9th",
      "last_run": {
       "date": "2026-12-30",
       "days": 2,
@@ -313,10 +313,10 @@
      },
      "bet": {
       "stake": 0.03,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.33
+      "status": "lost",
+      "pnl": -0.03,
+      "bank": 3.37,
+      "dec": 3.25
      }
     }
    ]
@@ -786,12 +786,12 @@
  ],
  "bank": {
   "start": 3.43,
-  "end": 3.4,
-  "pnl": -0.03,
-  "settled": 1,
+  "end": 3.37,
+  "pnl": -0.06,
+  "settled": 2,
   "wins": 0,
-  "pending": 15,
-  "staked": 0.03,
+  "pending": 14,
+  "staked": 0.06,
   "returned": 0.0,
   "roi": -100.0,
   "next_stake": 0.03,
