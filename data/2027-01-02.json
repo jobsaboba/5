@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2027-01-02",
- "generated": "2027-01-02T13:31:14+00:00",
+ "generated": "2027-01-02T14:31:13+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -303,20 +303,20 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Naples",
      "trainer": "Steph Hollinshead",
      "jockey": "C Lee",
-     "odds": "9/2",
+     "odds": "7/2",
      "cloth": 5,
      "form": "000742-",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-27",
       "days": 6,
@@ -334,24 +334,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 5.5
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.76,
+      "dec": 4.5
      }
     },
     {
      "horse": "Oxford Circus",
      "trainer": "James Owen",
      "jockey": "T Eaves",
-     "odds": "3/1",
+     "odds": "11/4",
      "cloth": 1,
      "form": "113135-",
      "days": 6,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-27",
       "days": 6,
@@ -369,10 +369,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.76,
+      "dec": 3.75
      }
     }
    ]
@@ -1101,14 +1101,14 @@
  ],
  "bank": {
   "start": 4.39,
-  "end": 4.86,
-  "pnl": 0.47,
-  "settled": 3,
+  "end": 4.76,
+  "pnl": 0.37,
+  "settled": 5,
   "wins": 2,
-  "pending": 22,
-  "staked": 0.12,
+  "pending": 20,
+  "staked": 0.22,
   "returned": 0.59,
-  "roi": 391.7,
+  "roi": 168.2,
   "next_stake": 0.05,
   "next": {
    "horse": "Is Charlie Around",
