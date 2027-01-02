@@ -1,7 +1,7 @@
 {
  "app": "5",
  "date": "2027-01-02",
- "generated": "2027-01-02T15:31:15+00:00",
+ "generated": "2027-01-02T16:01:17+00:00",
  "source": "Sporting Life racecards via ult_store",
  "rule": {
   "min_days": 1,
@@ -674,20 +674,20 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "McMurray",
      "trainer": "G Boughey",
      "jockey": "Billy Loughnane",
-     "odds": "3/1",
+     "odds": "9/2",
      "cloth": 4,
      "form": "11/1072-",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-26",
       "days": 7,
@@ -705,24 +705,24 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 4.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.51,
+      "dec": 5.5
      }
     },
     {
      "horse": "Parlando",
      "trainer": "Ian Williams",
      "jockey": "Jack Nicholls",
-     "odds": "25/1",
+     "odds": "22/1",
      "cloth": 10,
      "form": "143526-",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-26",
       "days": 7,
@@ -740,10 +740,10 @@
      },
      "bet": {
       "stake": 0.05,
-      "status": "pending",
-      "pnl": null,
-      "bank": null,
-      "dec": 26.0
+      "status": "lost",
+      "pnl": -0.05,
+      "bank": 4.51,
+      "dec": 23.0
      }
     }
    ]
@@ -1101,14 +1101,14 @@
  ],
  "bank": {
   "start": 4.39,
-  "end": 4.61,
-  "pnl": 0.22,
-  "settled": 8,
+  "end": 4.51,
+  "pnl": 0.12,
+  "settled": 10,
   "wins": 2,
-  "pending": 17,
-  "staked": 0.37,
+  "pending": 15,
+  "staked": 0.47,
   "returned": 0.59,
-  "roi": 59.5,
+  "roi": 25.5,
   "next_stake": 0.05,
   "next": {
    "horse": "Is Charlie Around",
